@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "ses_d90e4c60cffeH95f7gYGux7cmT",
+  "adapter": {
+    "name": "opencode-v2",
+    "runtime": "opencode 2.2.7"
+  },
+  "template": {
+    "version": "0.3.1",
+    "commit": "e22de16",
+    "dirty": false
+  },
+  "client": "tui",
+  "label": null,
+  "started": "2026-12-13T11:13:05Z",
+  "ended": "2026-12-13T11:17:09Z",
+  "human_turns": 1,
+  "sessions": [
+    {
+      "id": "ses_d90e4c60cffeH95f7gYGux7cmT",
+      "parent": null,
+      "role": "onboarding",
+      "title": "Tailoring CAA argument map specs",
+      "outcome": "succeeded",
+      "started": "2026-12-13T11:13:05Z",
+      "ended": "2026-12-13T11:17:09Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 26,
+          "tokens": {
+            "input": 27445,
+            "output": 5407,
+            "reasoning": 1266,
+            "cache_read": 433664,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 26,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_d90e4abafffeWxOfO303qBmjje",
+      "parent": "ses_d90e4c60cffeH95f7gYGux7cmT",
+      "role": "research-assistant",
+      "title": "Corpus survey for onboarding",
+      "outcome": "succeeded",
+      "started": "2026-12-13T11:13:11Z",
+      "ended": "2026-12-13T11:13:25Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 16,
+          "tokens": {
+            "input": 25007,
+            "output": 1549,
+            "reasoning": 7,
+            "cache_read": 233472,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 15,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    }
+  ]
+}

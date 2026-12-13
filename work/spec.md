@@ -8,15 +8,7 @@ approve_breaking_changes: false  # true: breaking changes wait for principal app
 screening: {enabled: true}  # screens run in review via just all-screen (RFC 0012)
 ---
 
-<!--
-This boilerplate is a complete, valid specification (the "systematic"
-profile) — the project runs with it as shipped. To tailor it, run the
-optional onboarding agent before content work starts: it interviews the
-principal (onboard-project skill) and compiles their choices into this
-file and the project charter (work/rfcs/0000-project-charter.md). Once
-content work exists, spec
-changes go through the governance-steward's RFC route instead.
--->
+<!-- Tailored by onboarding; decisions and follow-ups in work/rfcs/0000-project-charter.md. Spec changes go through the governance-steward's RFC route. -->
 
 <!-- FRAMEWORK ZONE (onboarding-immutable): from here to the PROJECT
 SPECIFICATION heading, this file defines the formal framework — artifact
@@ -123,7 +115,7 @@ This project treats core arguments as aiming at deductively valid inferences in 
 An inference is considered correct if, after suitable reconstruction, the conclusion is a deductive consequence of the premises, and no premise is redundant.
 
 *Formalization coverage* (front matter `formalize`, typed in `method/schemas/spec.cue`)
-`selected`: which arguments are formalized follows the scale and exactness requirements below; formalization checks apply to every argument that carries formulas and skip the others. (`all` would require every reconstructed argument to be fully formalized.)
+`selected`: Formalization is optional for every argument. It is used where it clarifies: where validity is doubtful or disputed, where the inference has several steps, or where quantifiers, modality or scope are ambiguous. Formalization checks apply to every argument that carries formulas and skip the others. (`all` would require every reconstructed argument to be fully formalized.)
 
 
 ## Documentation
@@ -154,30 +146,34 @@ update them accordingly.
 *Scope of Annotations*
 - All primary texts shall be covered.
 - Arguments and claims are annotated as spans where they are mapped; the rest of the texts is covered by sections.
+- The "Debate" and "Source" parts of article files are context: they are covered with sections only.
 
 *Scope of Argument Map*
 - All arguments and claims directly or indirectly related to key issues and topics shall be mapped.
 - Argumentative material related to auxiliary topics may be omitted. 
 
 *Scope of Logical Reconstructions*
-- Main arguments in argument map are logically reconstructed.
-- Auxiliary arguments in map that are judged to be of minor relevance do not have to be reconstructed in standard form.
+- Every mapped argument that is annotated in at least one article shall be reconstructed.
+- Arguments found only in comments shall be reconstructed if they add a significant new consideration or objection.
+- Auxiliary arguments in the map that are judged to be of minor relevance do not have to be reconstructed in standard form.
 
 
 ## Scale Requirements
 
 *Scale of Annotations*
-- Annotated argumentative sections shall usually cover extended passages (e.g. several paragraphs).
-- Multi-sentence passages that develop a line of reasoning may be annotated as a single argument span, rather than being split into separate claims or subarguments.
-- Support and attack between spans are annotated at the granularity of the map.
+- Repetitions, paraphrases and mentions of essentially the same argument are one map node, within and across files; the same holds for claims.
+- Two passages present the same argument if they share the conclusion and core reasons, so that one reconstruction fits both.
+- Each passage that gives the argument's reasons gets its own annotation, carrying that node's label.
+- A passage that merely refers to an argument without giving a reason is not annotated as an argument.
 
 *Scale of Argument Map*
 - The map aims at a fine-scale representation of the key claims and central arguments.
 - More coarse-scale mapping and higher level of aggregation is permitted for other arguments.
 
 *Scale of Logical Reconstruction*
-- Fine-scale analysis is required for select key arguments, with intermediate conclusions where appropriate, and consistent formalizations.
-- More coarse-scale analysis without intermediate conclusions and formalizations is permitted for other reconstructed arguments.
+- Fine-scale analysis is required for select key arguments, with intermediate conclusions where appropriate.
+- More coarse-scale analysis without intermediate conclusions is permitted for other reconstructed arguments.
+- No formalization is required at any scale.
 
 
 ## Exactness Requirements (Precision)
@@ -189,8 +185,8 @@ update them accordingly.
 - Highly precise argument maps are required, with carefully worded gists and propositions, and a precise layout of attack and support relations.
 
 *Exactness of Logical Reconstructions*
-- High precision analyses for select key arguments are required, with careful formalizations and precisely worded gists, premises, and conclusions.
-- Less precise reconstructions of other arguments are acceptable.
+- Careful premises, conclusions and gists are required for all reconstructed arguments.
+- Formalizations are not required, but must be precise where given.
 
 
 ## Accuracy Requirements
