@@ -1,0 +1,24 @@
+/*
+  Logical reconstruction: <Individualized Assessment Works>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Converging practical argument (three independent strands: public safety,
+  fairness to individuals seeking redemption, business sense) for whole-person
+  assessment instead of rejection at the application stage. ONE reconstruction
+  covers three converging spans (batch-level decision). Supports
+  <Voluntary Not Mandated>: its premise (4) is this argument's conclusion.
+  No formalization (skipped under spec 'formalize: selected': the reconstruction stays clear without formalization).
+  Source: corpus/article-5-holden.md lines 13-19, spans A-employment-prevents,
+  A-individualized-assessment, A-reject-outset-stats.
+*/
+
+<Individualized Assessment Works> {implicit_premises: [5]}
+
+(1) Having a job can prevent individuals from getting caught up in the criminal justice system in the first place, and a job is vital in keeping people who have served their time from once again getting caught up in the system.
+(2) Capable and qualified individuals who want an opportunity to work hard and contribute to the community should not be rejected at the very beginning of the hiring process: rejecting an applicant without considering all factors, including any prior criminal record, in the context of the applicant's other life experiences, would be unfair to individuals seeking redemption for prior mistakes.
+(3) Rejecting an individual at the outset of the hiring process based on a past mistake is short-sighted from a business perspective: an estimated 70 million adults in the United States -- one in three -- have some type of criminal record, and the criminal justice system is imperfect.
+-- {"from": [1, 2, 3], "scheme": "converging: three independent strands favor considering the whole person"} --
+(4) Considering all factors, including any prior criminal record, in the context of the applicant's other life experiences -- instead of rejecting the applicant at the very beginning of the hiring process -- keeps communities safer by preventing (re-)entry into the criminal justice system, is fair to individuals seeking redemption, and makes business sense for the employer.
+(5) An employer should adopt the hiring practice that keeps communities safer, is fair to individuals seeking redemption, and makes business sense.  // implicit normative principle
+-- {"from": [4, 5], "scheme": "practical syllogism"} --
+(6) [Whole-Person Assessment]: An employer can best consider a criminal record in the context of the whole applicant instead of rejecting at the application stage.
+  +> <Voluntary Not Mandated>

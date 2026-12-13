@@ -1,0 +1,38 @@
+/*
+  Logical reconstruction: <Concealment Incentive>.
+  Owned by: reconstructor. Gist defined in map.argdown.
+  Pro-camp argument: the sources
+  attribute concealment to the punitive disclosure regime, not to box removal —
+  applicants conceal because early disclosure is punished with rejection
+  (Chowes: "to tell them at first, you will most probably never get the
+  position"; the rational response is to hide the record and reveal it only
+  after proving oneself), and covering prison time on the application takes a
+  lie that the regime then penalizes in turn (hankfromthebank). So it is the
+  conviction question together with punished disclosure that breeds the lying,
+  evidence for removing the question, parallel to <Post-Offer Rescission
+  Incentive> (application-stage punishment there: post-offer rescission here).
+  No formalization (skipped under spec 'formalize: selected': the
+  reconstruction stays clear without formalization).
+  Sources: corpus/comments-1-polk.md, span A-chowes-conceal (David Chowes);
+  corpus/comments-3-nunn.md, span C-hank-concealment (hankfromthebank).
+*/
+
+<Concealment Incentive> {implicit_premises: [4]}
+
+(1) Applicants who disclose their conviction record at the first opportunity are punished for it: to tell the employer at first means most probably never getting the position.
+(2) Applicants respond to that punishment by concealing their records: they do not check the box and stay silent at first, planning to reveal the record only after a few months, once they have proved themselves on the job and the company, finding out, is satisfied enough to keep them.
+(3) [Concealment Requires a Lie]: The only way to conceal a conviction record on an employment application is to lie about it: the ex-con must put down some lie to cover for the time in prison — and may then not be hired because he lied.
+{
+  annotation_ids:
+    work/annotations/comments-3-nunn.yml:
+      - "C-hank-concealment"
+}
+(4) A regime that punishes the early disclosure of conviction records gives applicants an incentive to conceal them, and applicants who conceal a conviction record on an employment application can conceal it only by lying.  // implicit bridging premise (practical inference)
+-- {"from": [1, 2, 3, 4], "scheme": "practical inference (incentives), linked"} --
+(5) [Disclosure Regime Induces Concealment]: The punitive disclosure regime — asking about convictions on the application while punishing their disclosure — induces applicants to conceal their records and lie about them: the conviction question breeds the very lying employers fear, instead of surfacing honest records.
+  +> [Remove the Box]
+
+// grounding declaration: (5) is the conclusion the map's support edge from
+// <Concealment Incentive> to [Remove the Box] rests on.
+[Disclosure Regime Induces Concealment]
+  +> [Remove the Box]

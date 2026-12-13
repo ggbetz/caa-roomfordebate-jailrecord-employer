@@ -1,0 +1,40 @@
+---
+source: corpus/article-2-duggan.md
+---
+- kind: section
+  id: S-debate
+  title: Debate
+  summary: "Title, author note and the Debate part: statement of the debate question and of what ban-the-box laws do. Context only."
+  regex: '^# Ban the Box Ignores Employers'
+- kind: section
+  id: S-article
+  title: Article
+  summary: "Con argument: small-business owners do all their own hiring and are willing to give second chances, but blanket bans deny them early knowledge of a criminal record, cost them lost time and lost income, and expose them to reputation risk in sensitive service businesses."
+  regex: '^## Article'
+  children:
+    - kind: argument
+      id: A-small-biz-hiring-time
+      regex: 'That means that when they go to hire.*?keep their business running\.'
+      labels: [Small Business Burden]
+    - kind: argument
+      id: A-right-to-know
+      regex: 'Recently, our monthly Small Business Optimism Index.*?long before they make a job offer\.'
+      labels: [Employer Right to Know Early]
+    - kind: argument
+      id: A-small-biz-lost-time
+      regex: 'Ban the box laws make it harder for employers to talk about a criminal record.*?going down the wrong road\.'
+      labels: [Small Business Burden]
+    - kind: argument
+      id: A-reputation-risk
+      regex: 'Not every business can take a risk.*?end of the business\.'
+      supports: [A-right-to-know]
+      labels: [Reputation Risk]
+    - kind: argument
+      id: A-right-to-know-final
+      regex: 'Blanket ban-the-box laws fail to acknowledge.*?at the beginning of the hiring process\.'
+      labels: [Employer Right to Know Early]
+- kind: section
+  id: S-source
+  title: Source
+  summary: "Source note: original URL and download date. Context only."
+  regex: '^## Source'

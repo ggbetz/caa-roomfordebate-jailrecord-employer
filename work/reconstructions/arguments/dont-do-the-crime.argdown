@@ -1,0 +1,52 @@
+/*
+  Logical reconstruction: <Dont Do the Crime>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Choice-based argument: criminal status is the chosen consequence of a chosen
+  crime, so ex-offenders forfeit the claim to an unexamined first impression and
+  employers may properly ask about convictions on initial applications.
+  Linked tailoring (coordinator decision: ONE reconstruction over eight spans,
+  one conclusion across many commenters): premise (1) carries the shared
+  chosen-status claim (Todd Fox "becoming a felon is a choice", Dennis "if you
+  can't do the time, don't do the crime"); premise (2) carries
+  lose-some-rights-by-committing-crime (Lynn); premises (4)-(5) carry the
+  employers' side — law-abiders' right to a safe environment and character
+  insight (Rahul, Me "records shed light on character") and the anti-paternalist
+  point that employers should be able to know about criminal backgrounds
+  (Clayboy, Lynn "bring the box back"). Cohan's Nunn case (A-cohan-nunn — Nunn
+  hides his conviction; a small-business owner would not hire him) is the
+  testimonial case behind premise (5), folded into it. Premise (6) is NOT an
+  implicit premise of the reconstruction but the commenters' attributed
+  assumption: it is false in context (background checks and a delayed inquiry
+  make knowledge possible without early questions), so it is marked as
+  attributed rather than licensed. No formalization (skipped under spec 'formalize: selected': the reconstruction stays clear without formalization).
+  Source: corpus/comments-1-polk.md, spans A-fox-choice, A-rahul-safety;
+  corpus/comments-3-nunn.md, spans A-clayboy-liberty, A-cohan-nunn,
+  A-lynn-crime, C-dennis-crime, A-me-character.
+*/
+
+<Dont Do the Crime> {implicit_premises: [2]}
+
+(1) [Chosen Status]: Criminal status is the chosen consequence of a chosen crime.
+{
+  annotation_ids:
+    work/annotations/comments-1-polk.yml:
+      - "C-rahul-crime"
+    work/annotations/comments-3-nunn.yml:
+      - "C-dennis-crime"
+}
+(2) A person who voluntarily commits a crime may properly bear the disadvantages of the status that choice brings: by committing a crime, one loses some of one's rights, including the claim to be treated as if one had none.  // implicit principle of choice-responsibility; Lynn: people who commit crimes should not expect equal treatment — you lose some of your rights
+-- {"from": [1, 2], "scheme": "practical syllogism: chosen crime imports the chosen consequences"} --
+(3) Because criminal status is the chosen consequence of a chosen crime, ex-offenders forfeit the claim to an unexamined first impression and are not owed a clean slate.
+(4) Employers are not charities: they have a legitimate interest in the character and conduct of the people they hire, and people who obey the laws have a right to live and work in a safe environment.
+(5) The state should not decide for every business whom it may question about a criminal background: employers should be able to know about the criminal backgrounds of the people they consider hiring.
+(6) An employer can know about an applicant's criminal background only if conviction questions are permissible at the initial application stage.  // attributed assumption of the employer-side commenters (Clayboy, Lynn, Cohan), not licensed by the reconstruction: an implicit bridging premise only if background checks or a delayed inquiry could not make knowledge possible — and in context they can, so it stands or falls on the commenters' own words
+-- {"from": [3, 4, 5, 6], "scheme": "practical syllogism: what the forfeiture and the employers' legitimate interest license at the application stage"} --
+(7) [Forfeit First Impression]: Because criminal status is the chosen consequence of a chosen crime, ex-offenders forfeit the claim to an unexamined first impression, are not owed a clean slate, and employers may properly ask about convictions on initial applications.
+  -> [Remove the Box]
+
+// grounding declarations: the chosen-status premise, together with the
+// choice-responsibility principle (2), yields the forfeiture conclusion;
+// as worded, one claim grants the unexamined first impression while the other
+// denies it and licenses the very questions the map claim would remove.
+[Chosen Status]
+  +> [Forfeit First Impression]

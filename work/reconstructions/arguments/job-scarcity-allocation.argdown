@@ -1,0 +1,26 @@
+/*
+  Logical reconstruction: <Job Scarcity Allocation>.
+  Owned by: reconstructor. Gist defined in map.argdown.
+  Two-sided trade-off argument: the author weighs the burden side (ex-offenders
+  should bear more of the scarcity) against the crime side (denied legal income,
+  they return to crime), and notes the present policy persists because it is
+  "supposedly cheaper in the short run". This reconstruction reconstructs the
+  burden side — the CON side of the trade-off, which favors keeping the box —
+  as the argument's conclusion; the crime side remains in the gist's framing.
+  No formalization (skipped under spec 'formalize: selected': the reconstruction stays clear without formalization).
+  Source: corpus/comments-2-duggan.md, span A-job-scarcity-allocation.
+*/
+
+<Job Scarcity Allocation> {implicit_premises: [2, 5]}
+
+(1) As long as jobs are scarce, applicants who have not been convicted should have a better shot at scarce jobs than applicants who have been convicted.
+(2) If applicants who have not been convicted should have a better shot at scarce jobs than those who have been convicted, then the burden of job scarcity should fall more heavily on the convicted.  // implicit conceptual bridge: unequal shots just are an unequal distribution of the scarcity burden
+-- {"from": [1, 2], "scheme": "conceptual consequence: unequal shots distribute the scarcity burden unequally"} --
+(3) As long as jobs are scarce, the burden of job scarcity should fall more heavily on the convicted.
+(4) Conviction questions on initial job applications give applicants who have not been convicted the better shot at scarce jobs that, as long as jobs are scarce, they should have.
+(5) A practice that gives applicants who have not been convicted the better shot at scarce jobs that, as long as jobs are scarce, they should have is justified as long as jobs are scarce.  // implicit normative linking principle
+-- {"from": [4, 5], "scheme": "practical syllogism: the questions are the means to the shot non-convicted applicants should have"} --
+(6) As long as jobs are scarce, conviction questions at the application stage are justified.
+-- {"from": [3, 6], "scheme": "conjunction of the burden strand and the justification strand"} --
+(7) [Scarcity Justifies The Question]: As long as jobs are scarce, the burden of scarcity should fall more heavily on the convicted, and conviction questions at the application stage that give applicants without convictions the better shot jobs should favor are justified.
+  -> [Remove the Box]

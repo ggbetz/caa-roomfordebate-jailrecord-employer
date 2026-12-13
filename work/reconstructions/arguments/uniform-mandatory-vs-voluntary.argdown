@@ -1,0 +1,31 @@
+/*
+  Logical reconstruction: <Uniform Mandatory vs Voluntary>.
+  Owned by: reconstructor. Gist defined in map.argdown.
+  Uniformity argument against voluntarism (Frea, replying to Holden): because
+  voluntary adoption leaves the box in place at unenlightened employers, the
+  ban should be uniform and mandatory rather than left to employer choice;
+  those who paid their dues should not be continually punished, since society
+  in the end pays the price through recidivism, poverty, welfare and other
+  societal ills. Serial tailoring: premises (1)-(3) ground the equal-rules
+  chain to the intermediate conclusion (4); premises (5)-(6) the
+  anti-punishment chain to (7); both feed the final conclusion (8).
+  No formalization (skipped under spec 'formalize: selected': the reconstruction stays clear without formalization).
+  Source: corpus/comments-5-holden.md, spans A-uniform-mandatory and
+  A-recidivism-costs (Frea).
+*/
+
+<Uniform Mandatory vs Voluntary> {implicit_premises: [2, 3]}
+
+(1) Everybody should have to play by the same rules.
+(2) Under voluntary employer choice, only some employers give up considering previous records: the box remains in place at unenlightened employers.  // implicit factual premise of the reply to voluntarism
+(3) A rule that some employers follow while others remain free not to is not the same rules for everybody.  // implicit: near-definitional link between voluntarism and unequal rules
+-- {"from": [1, 2, 3], "scheme": "subsumption: voluntary adoption fails the equal-rules requirement"} --
+(4) Voluntary employer choice does not have everybody play by the same rules; a ban left to employer choice fails the requirement that the rules be the same for all.
+(5) Those people have paid their dues to society; they should not be continually punished.
+(6) When the box remains in place, those who have paid their dues are continually punished through this continual discrimination, and society, in the end, pays the price for it through recidivism, poverty, welfare, or a great multitude of other societal ills.
+-- {"from": [5, 6], "scheme": "consequence: a box left in place punishes the rehabilitated at society's cost"} --
+(7) The box must not be left in place at any employer: leaving it in place continually punishes those who paid their dues, at society's cost.
+-- {"from": [4, 7], "scheme": "confluence of the equal-rules and anti-punishment considerations"} --
+(8) [Uniform Mandatory Conclusion]: Everybody should have to play by the same rules: the ban must be uniform and mandatory, not left to employer choice, because those who paid their dues should not be continually punished at society's cost.
+  +> [Ban-the-Box Mandate]
+  >< [Voluntary Choice Principle]

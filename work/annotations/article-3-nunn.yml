@@ -1,0 +1,31 @@
+---
+source: corpus/article-3-nunn.md
+---
+- kind: section
+  id: S-debate
+  title: Debate
+  summary: "Title, author note and the Debate part: statement of the debate question and of what ban-the-box laws do. Context only."
+  regex: '^# Ban the Box Keeps Families'
+- kind: section
+  id: S-article
+  title: Article
+  summary: "Pro-mandate argument: racialized criminal justice means the box blocks fair competition, exclusion keeps families and communities in poverty and drives recidivism; the ban-the-box movement's track record shows no crime waves followed its adoption."
+  regex: '^## Article'
+  children:
+    - kind: argument
+      id: A-racist-criminal-justice
+      regex: 'The American criminal justice system has been and continues to be fraught by racism.*?based on race\.'
+      labels: [Racist Criminal Justice]
+    - kind: argument
+      id: A-poverty-recidivism
+      regex: 'This unfair and ugly practice also functions to keep entire families.*?recidivism rate of around 67 percent\.'
+      labels: [Poverty and Recidivism]
+    - kind: argument
+      id: A-no-sky-falling
+      regex: 'Twenty-one states and 100 cities have banned the box.*?it''s just people working\.'
+      labels: [No Sky Falling]
+- kind: section
+  id: S-source
+  title: Source
+  summary: "Source note: original URL and download date. Context only."
+  regex: '^## Source'

@@ -1,0 +1,22 @@
+/*
+  Logical reconstruction: <Subjective Criteria Liability>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Object-level attack on <Fair Chance Exemplar>'s premise that mandated
+  individualized assessment simply works in practice: the model's criteria are
+  subjective and will inevitably be second-guessed in court, creating new
+  business liability. No formalization (skipped under spec 'formalize: selected': the reconstruction stays clear without formalization).
+  Source: corpus/article-6-sondik.md, span A-subjective-criteria.
+*/
+
+<Subjective Criteria Liability> {implicit_premises: [1]}
+
+(1) The individualized-assessment model that box bans mandate evaluates candidates by the age of the offense, the relationship of the individual's record to the job duties and responsibilities, and evidence of rehabilitation.  // implicit as a mandate: the criteria are stated (NELP), but that box bans mandate them is interpretive
+(2) These are highly subjective criteria, and their application in specific cases will inevitably be second-guessed in court, creating new cases of business liability.
+-- {"from": [1, 2], "scheme": "causal prediction"} --
+(3) A model whose mandated application inevitably creates new cases of business liability does not simply work in practice as a fair replacement for conviction questions.  // implicit evaluative premise
+-- {"from": [1, 2, 3], "scheme": "subsumption"} --
+(4) [Not Simply Works in Practice]: The individualized-assessment model that box bans mandate rests on highly subjective criteria (age of the offense, relationship of the record to job duties, evidence of rehabilitation) that will inevitably be second-guessed in court, creating new cases of business liability — it does not simply work in practice as a fair replacement for conviction questions.
+  -> <Fair Chance Exemplar>
+
+[Not Simply Works in Practice]
+  -> [Works in Practice]

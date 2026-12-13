@@ -1,0 +1,326 @@
+---
+source: corpus/comments-3-nunn.md
+---
+- kind: section
+  id: S-thread1
+  title: Thread 1 Joe — guessing and excluding innocents
+  summary: "Main con objection: employers will guess from appearance and err on the side of caution, excluding applicants without records. Abby adds a legal-compliance caveat, JR an employer right to know with dangerous-materials examples, Abby corrects the scope (application stage only), Regan DuCasse gives a warrants-for-tickets anecdote and asks whether late checking cancels out early asking."
+  regex: '^# Comments on "Ban the Box Keeps'
+  children:
+    - kind: argument
+      id: A-joe-guessing
+      regex: 'If I''m an employer, I now must guess based on appearance, attitude, etc\..*?eliminate many candidates who do not have a criminal record\.'
+      labels: [Statistical Discrimination Harm]
+    - kind: argument
+      id: A-jr-right-to-know
+      regex: 'We work with dangerous chemicals, drugs, regulated biological agents.*?which do not\.'
+      labels: [Employer Right to Know Early]
+    - kind: argument
+      id: A-regan-cancels-t1
+      regex: 'I think as JR is pointing out, MOST jobs make certain criminal histories impossible to accept\..*?cancels out the issue to begin with\.'
+      labels: [Checks Make Box Redundant]
+- kind: section
+  id: S-thread2
+  title: Thread 2 nyalman1 — crime-rate explanation
+  summary: "Con-camp crime-rate explanation of the racial disparity; Abby answers with arrest-rate bias, Ann with death-penalty research, Jerry escalates, Steve Gutterman cites FBI murder statistics, Frederic Schultz reattributes incarceration to victimless consensual crimes."
+  regex: '^## Thread 2: nyalman1'
+  children:
+    - kind: claim
+      id: C-crime-rate-nyalman1
+      regex: 'Isn''t the real problem that black men are committing crime at six times the rate \(or more\) than white men\?'
+      labels: [Higher Offending Rate]
+    - kind: argument
+      id: A-abby-arrest-bias
+      regex: 'Or that white men are not arrested, tried, and convicted for their crimes at the same rate as black men\?.*?contribute to black men committing crimes\?'
+      labels: [Systemic Discriminatory Enforcement]
+    - kind: argument
+      id: A-jerry-crime-rate
+      regex: 'No, actually they''re committing crimes at 15x the rate of white men\..*?black criminals are incarcerated\.'
+      labels: [Crime Rate Explanation]
+    - kind: argument
+      id: A-gutterman-crime-rate
+      regex: 'Let''s get real\. Simple evidence demonstrates that felony crimes.*?admit it exists\.'
+      labels: [Crime Rate Explanation]
+    - kind: argument
+      id: A-schultz-victimless-t2
+      regex: 'Not at all\. The vast majority of those enslaved in jail.*?That explains a lot\!'
+      labels: [Victimless Crime Legalization]
+- kind: section
+  id: S-thread3
+  title: Thread 3 Bruce Higgins — second chance plus responsibility
+  summary: "Mixed: second chances are right, but the person must take personal responsibility for turning life around."
+  regex: '^## Thread 3: Bruce Higgins'
+  children:
+    - kind: argument
+      id: A-bruce-second-chance
+      regex: 'Should people get a second chance after a mistake\? Absolutely\!.*?only you can decide\.'
+      labels: [Debt Paid Second Chance]
+- kind: section
+  id: S-thread4
+  title: Thread 4 Regan DuCasse — vetting tools needed
+  summary: "Con argument from vetting: employers need tools to vet trust (Uber anecdote, theft); Abby corrects the scope of ban the box; Regan concludes the application-stage ban cancels out the background check."
+  regex: '^## Thread 4: Regan DuCasse'
+  children:
+    - kind: argument
+      id: A-regan-cancels-t4
+      regex: 'Then one kind of cancels out the other, eventually doesn''t it\?.*?same result\?'
+      labels: [Checks Make Box Redundant]
+- kind: section
+  id: S-thread5
+  title: Thread 5 herbie212 — time-limit proposal
+  summary: "Compromise proposal: keep checks but time-limit them by offence class; Michael F replies that he is under no obligation to supply the job."
+  regex: '^## Thread 5: herbie212'
+  children:
+    - kind: argument
+      id: A-herbie-time-limit
+      regex: 'No, ban the box is not enough there should be a time limit for back ground checks.*?have a place to live\.'
+      labels: [Car Accident Analogy]
+- kind: section
+  id: S-thread6
+  title: Thread 6 Nancy — son's death after unemployability
+  summary: "Pro human-cost evidence: a record-blocked son slid into the underground economy and died of an overdose. Replies: Exnicios on competitive fairness, Nancy on an even chance, Jerry blames the son, Regan DuCasse on agency over circumstances."
+  regex: '^## Thread 6: Nancy'
+  children:
+    - kind: argument
+      id: A-nancy-son
+      regex: 'I have personal experience in this matter\..*?conspired to keep him down\.'
+      labels: [Debt Paid Second Chance]
+    - kind: argument
+      id: A-exnicios-fairness-t6
+      regex: 'While your story is sad, and the ending tragic.*?these "demons" you write about\?'
+      labels: [Employer Right to Know Early]
+    - kind: argument
+      id: A-nancy-even-chance
+      regex: 'I never thought he should have a competitive advantage, just an even chance\..*?play on an even playing field\.'
+      labels: [Debt Paid Second Chance]
+- kind: section
+  id: S-thread7
+  title: Thread 7 TDurk — employer indemnification scheme
+  summary: "Alternative remedy: keep the box for small businesses and fund a state employer-insurance and public-works jobs program for ex-cons; replies on funding source and wage-law feasibility."
+  regex: '^## Thread 7: TDurk'
+  children:
+    - kind: argument
+      id: A-tdurk-insurance
+      regex: 'I have a better idea\. Let''s modify the process.*?no eligibility for the afore\-mentioned program\.'
+      labels: [Employer Insurance Pool]
+- kind: section
+  id: S-thread8
+  title: Thread 8 HGNY — recidivism statistics justify the right to know
+  summary: "Con: BJA recidivism figures (67.8% rearrest within three years, 76.6% within five) justify the employer's right to know, while conceding treatment and poverty investments are needed."
+  regex: '^## Thread 8: HGNY'
+  children:
+    - kind: argument
+      id: A-hgny-recidivism
+      regex: 'Bureau of Justice statistics indicate that "Within three years of release.*?live with our biographies\.'
+      labels: [Recidivism Statistics Justify Screening]
+- kind: section
+  id: S-thread9
+  title: Thread 9 Earlonegoodman — crime-rate explanation with self-accountability
+  summary: "Con crime-rate variant calling for community self-reflection; replies from Moser (repair plan), Michael (capitalism critique), Matt (dual objection: racism and criminality), Jerry, Rogow, Gutterman (agency, norms)."
+  regex: '^## Thread 9: Earlonegoodman'
+  children:
+    - kind: argument
+      id: A-earl-crime-rate
+      regex: 'IM A BLACK MAN RAISED, lets be fully transparent\..*?WE DO NOT NEED MORE SELF PITY\!'
+      labels: [Crime Rate Explanation]
+- kind: section
+  id: S-thread10
+  title: Thread 10 AR Clayboy — liberty and no right to be excused
+  summary: "Con: the state should not decide for every business; criminals have no human right to be excused or forgiven; mass incarceration presumes society compels crime."
+  regex: '^## Thread 10: AR Clayboy'
+  children:
+    - kind: argument
+      id: A-clayboy-liberty
+      regex: 'Why has liberty become so small a factor in what we believe as Americans\?.*?employers should be able to know about criminal backgrounds\.'
+      labels: [Dont Do the Crime]
+- kind: section
+  id: S-thread11
+  title: Thread 11 gardener — agrees with Nunn, Clinton-era incarceration
+  summary: "Pro agreement citing Clinton-era mass incarceration policy and the destruction of prison programs; Michael F replies denying mass incarceration."
+  regex: '^## Thread 11: gardener'
+- kind: section
+  id: S-thread12
+  title: Thread 12 John A. Exnicios — right to full disclosure
+  summary: "Con rights framing: the employer has a right to choose the best employee and to full disclosure; the government may not conceal criminal history."
+  regex: '^## Thread 12: John A. Exnicios'
+  children:
+    - kind: argument
+      id: A-exnicios-disclosure
+      regex: 'It is the right of an employer to be able to chose the best available employee for his business\..*?conceal that history from a prospective employer\.'
+      labels: [Employer Right to Know Early]
+- kind: section
+  id: S-thread13
+  title: Thread 13 Migdia Chinea — academia and medicine blacklists
+  summary: "Digressive analogy: academia and medicine have their own blacklists for dissenters."
+  regex: '^## Thread 13: Migdia Chinea'
+- kind: section
+  id: S-thread14
+  title: Thread 14 Roy Brophy — crime rates and Nunn's conviction
+  summary: "Con: FBI crime statistics explain the prison disparity; Nunn's own murder conviction shows personal responsibility. LittleEiffel answers with drug-offence disproportionality; Mitchell holds the record should be job-relevant, not a clean slate."
+  regex: '^## Thread 14: Roy Brophy'
+  children:
+    - kind: argument
+      id: A-brophy-crime-rate
+      regex: 'According to FBI statistics 3% of the population.*?they commit the crimes\.'
+      labels: [Crime Rate Explanation]
+    - kind: argument
+      id: A-littleeiffel-drug-bias
+      regex: 'Whites and African Americans are equally likely to use and sell drugs, yet African Americans are disproportionately, stopped, searched, arrested, and convicted\..*?a chance at a life outside of prison\.'
+      labels: [Systemic Discriminatory Enforcement]
+- kind: section
+  id: S-thread15
+  title: Thread 15 Linda Robinson — arrest is not conviction
+  summary: "Pro scope argument: arrest questions are unconscionable since arrest implies no guilt, and bear on minorities. Michael Cohan corrects: the box asks about convictions."
+  regex: '^## Thread 15: Linda Robinson'
+  children:
+    - kind: argument
+      id: A-linda-arrests
+      regex: 'Employer inquiries regarding arrests should be prohibited across the board, period\..*?include this issue in the conversation\.'
+      labels: [Arrest Not Conviction]
+    - kind: claim
+      id: C-cohan-convictions-t15
+      regex: 'The inquiries are not based on arrests, they are based on convictions, which is entirely different\.'
+- kind: section
+  id: S-thread16
+  title: Thread 16 James — jail-inmate employment anecdote
+  summary: "Con anecdotal evidence: county-jail workers on a farm become erratic after sentencing and lack motivation."
+  regex: '^## Thread 16: James'
+- kind: section
+  id: S-thread17
+  title: Thread 17 casual observer — false convictions versus hiring the guilty
+  summary: "Con framing of the false-conviction trade-off: banning the box saves few innocents while many guilty are hired unknowing. Regan DuCasse answers that mistaken serious convictions are rare and cites California crime increases after reform."
+  regex: '^## Thread 17: casual observer'
+- kind: section
+  id: S-thread18
+  title: Thread 18 dan anderson — hidden issues are the bigger problem
+  summary: "Con: a checked box is one evaluation step; the bigger problem is an issue that cannot be addressed because it is hidden."
+  regex: '^## Thread 18: dan anderson'
+- kind: section
+  id: S-thread19
+  title: Thread 19 Michael Cohan — Nunn's murder conviction
+  summary: "Con, personal and substantive: Nunn was convicted of murder in an armed robbery, hides it, and takes no responsibility; a small-business owner would not hire him. gardener proposes ask-and-interview as a compromise; Frederic Schultz notes victimless-crime convictions dominate and the box applies only to the application stage."
+  regex: '^## Thread 19: Michael Cohan'
+  children:
+    - kind: argument
+      id: A-cohan-nunn
+      regex: 'Dorsey Nunn goes out of his way to hide what he was convicted of\..*?A thousand times, NO\.'
+      labels: [Dont Do the Crime]
+    - kind: argument
+      id: A-schultz-victimless-t19
+      regex: 'However, you miss the main point that the vast majority of convictions for "criminal" offenses.*?impossible for them to ever work legally again\.'
+      labels: [Victimless Crime Legalization]
+- kind: section
+  id: S-thread20
+  title: Thread 20 Lynn — don't do the crime
+  summary: "Con: committing a crime forfeits equal treatment; bring the box back."
+  regex: '^## Thread 20: Lynn'
+  children:
+    - kind: argument
+      id: A-lynn-crime
+      regex: 'People who commit crimes should not expect equal treatment\..*?bring the box back\!\!'
+      labels: [Dont Do the Crime]
+- kind: section
+  id: S-thread21
+  title: Thread 21 Frederic Schultz — victimless crime legalization
+  summary: "Pro-adjacent radical variant: the root cause is mass conviction for unconstitutional consensual crimes; juries and presidents should stop it."
+  regex: '^## Thread 21: Frederic Schultz, Esq.'
+  children:
+    - kind: argument
+      id: A-schultz-victimless-t21
+      regex: 'I commend your efforts, Mr\. Nunn, to "ban the box".*?pardon the innocents, NOW\!'
+      labels: [Victimless Crime Legalization]
+- kind: section
+  id: S-thread22
+  title: Thread 22 Dennis — don't do the crime
+  summary: "Con one-liner: if you can't do the time, don't do the crime."
+  regex: '^## Thread 22: Dennis'
+  children:
+    - kind: claim
+      id: C-dennis-crime
+      regex: 'If you can''t do the time \(and live with the repercussions\), don''t do the crime\.'
+      labels: [Chosen Status]
+- kind: section
+  id: S-thread23
+  title: Thread 23 bern — box-free application is irrational; Miranda — debt paid
+  summary: "Con: hiding convictions at application would end any rational hiring. Miranda replies that the debt has been paid, so punishment should not continue."
+  regex: '^## Thread 23: bern'
+  children:
+    - kind: argument
+      id: A-miranda-debt-paid
+      regex: 'HAS DONE THERE TIME\..*?won''t let us'
+      labels: [Debt Paid Second Chance]
+- kind: section
+  id: S-thread24
+  title: Thread 24 Me — record reveals character
+  summary: "Con: incarceration, bankruptcy and drug-use records all shed light on character; ignoring reality is insane."
+  regex: '^## Thread 24: Me'
+  children:
+    - kind: argument
+      id: A-me-character
+      regex: 'The fact there is even a debate on this topic.*?ignore reality is insanity\.'
+      labels: [Dont Do the Crime]
+- kind: section
+  id: S-thread25
+  title: Thread 25 lefty442 — consideration, not first
+  summary: "Con-moderate: the record should not be the first impression, but certainly a consideration."
+  regex: '^## Thread 25: lefty442'
+- kind: section
+  id: S-thread26
+  title: Thread 26 David Jonas — victimless crime legalization and prison profit
+  summary: "Pro-adjacent: take the profit out of prison, legalize victimless crimes and treat rather than imprison; crime is grown for money."
+  regex: '^## Thread 26: David Jonas'
+  children:
+    - kind: argument
+      id: A-jonas-victimless
+      regex: 'Take the profit out of prison\..*?millions of lives\.'
+      labels: [Victimless Crime Legalization]
+- kind: section
+  id: S-thread27
+  title: Thread 27 DavisZz — car accident analogy
+  summary: "Pro: like a car accident that fades from insurance rates, a criminal past should not permanently block employment; time-limited consequences fit rehabilitation."
+  regex: '^## Thread 27: DavisZz'
+  children:
+    - kind: argument
+      id: A-daviszz-car-accident
+      regex: 'No it should not\..*?not what we want from our citizens\.'
+      labels: [Car Accident Analogy]
+- kind: section
+  id: S-thread28
+  title: Thread 28 Mitchell — hiring with knowledge, not mandate
+  summary: "Con with pro anecdote inside: a criminal record means a choice; hiring decisions belong to informed employers, not politicians — including his own voluntary hire of a temp with a record, versus firing one without responsibility."
+  regex: '^## Thread 28: Mitchell'
+- kind: section
+  id: S-thread29
+  title: Thread 29 hankfromthebank — concealment incentive
+  summary: "Objection to the box: what lie covers prison time, and should he then not be hired for lying?"
+  regex: '^## Thread 29: hankfromthebank'
+  children:
+    - kind: claim
+      id: C-hank-concealment
+      labels: [Concealment Requires a Lie]
+      regex: 'so what lie does an ex\-con put down on his employment application to cover for the time in prison and should he not be hired because he lied\?'
+- kind: section
+  id: S-thread30
+  title: Thread 30 tjp — community self-reliance
+  summary: "Con: if the arrests were unlawful the civil-rights bodies would be screaming; only the black community can fix its problems."
+  regex: '^## Thread 30: tjp'
+- kind: section
+  id: S-thread31
+  title: Thread 31 Richard — second chance plus recidivism
+  summary: "Pro: remove the box for non-violent offenders; the 67% recidivism rate shows current policy fails, and unemployment feeds reoffending."
+  regex: '^## Thread 31: Richard'
+  children:
+    - kind: argument
+      id: A-richard-debt-paid
+      regex: 'Remove the box\. What purpose does it serve.*?successful member of society\.'
+      labels: [Debt Paid Second Chance]
+- kind: section
+  id: S-thread32
+  title: Thread 32 Dalton — personal rehabilitation story
+  summary: "Pro testimony: years of discrimination despite a clean record since going straight; pleads for the box to be banned everywhere, with a right to know preserved."
+  regex: '^## Thread 32: Dalton'
+  children:
+    - kind: argument
+      id: A-dalton-testimony
+      regex: 'I''m an Asian American in Jacksonville, FL.*?just give them a chance before judging them\.'
+      labels: [Debt Paid Second Chance]

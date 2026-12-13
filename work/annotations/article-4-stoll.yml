@@ -1,0 +1,39 @@
+---
+source: corpus/article-4-stoll.md
+---
+- kind: section
+  id: S-debate
+  title: Debate
+  summary: "Title, author note and the Debate part: statement of the debate question and of what ban-the-box laws do. Context only."
+  regex: '^# Ban the Box Could Unintentionally'
+- kind: section
+  id: S-article
+  title: Article
+  summary: "Empirical skeptic's case against the ban: background checks reduce employment only where applicants are barred from jobs by law, banning the box may trigger statistical discrimination against minority men without records, and alternative remedies (accuracy regulation, reviewing restrictive laws, EEOC job-relatedness enforcement, employer indemnification) are preferable."
+  regex: '^## Article'
+  children:
+    - kind: argument
+      id: A-stoll-empirical-finding
+      regex: 'But my research indicates that criminal background checks only reduce employment.*?as those who did not check\.'
+      labels: [Stoll Empirical Finding]
+    - kind: argument
+      id: A-statistical-discrimination
+      regex: 'But banning the box could lead to unintended consequences.*?whether the applicants have records\.'
+      labels: [Statistical Discrimination Harm]
+    - kind: argument
+      id: A-stoll-alt-accuracy
+      regex: 'Still, we need appropriate protections and controls over the availability of criminal records.*?the accuracy of records\.'
+      labels: [Stoll Alternatives]
+    - kind: argument
+      id: A-stoll-alt-restrictions
+      regex: 'An effective way to enhance employment of those with records.*?unnecessary or too punitive\.'
+      labels: [Stoll Alternatives]
+    - kind: argument
+      id: A-stoll-alt-antidiscrimination
+      regex: 'Enhancing antidiscrimination efforts for offenders is required too\..*?should not be banned entirely\.'
+      labels: [Stoll Alternatives]
+- kind: section
+  id: S-source
+  title: Source
+  summary: "Source note: original URL and download date. Context only."
+  regex: '^## Source'

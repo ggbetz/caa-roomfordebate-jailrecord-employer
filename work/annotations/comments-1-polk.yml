@@ -1,0 +1,110 @@
+---
+source: corpus/comments-1-polk.md
+---
+- kind: section
+  id: S-thread1
+  title: Thread 1 Vox — arrest vs conviction and the one-in-three statistic
+  summary: "Vox: self-reporting covers convictions, not arrests, and attacks the 1-in-3 statistic; replies Stephanie refutes with data and racialized drug enforcement, Michael F retorts that hiring ex-offenders is voluntary."
+  regex: '^# Comments on "San Francisco'
+  children:
+    - kind: argument
+      id: A-arrest-not-conviction
+      regex: 'Arrest and conviction are not the same\. Employment and credit forms only require self\-reporting of conviction\.'
+      labels: [Arrest Not Conviction]
+    - kind: argument
+      id: A-statistic-blacklist
+      regex: 'but you also paint an inconsistent hypothetical world: if it were really "1/3 of adults".*?mitigating the unfairness of the discrimination\.'
+      labels: [Arrest Not Conviction]
+- kind: section
+  id: S-thread2
+  title: Thread 2 Ryan Bingham — relabeling sarcasm
+  summary: "Sarcastic relabeling suggestion for former axe murderers; dismissive."
+  regex: '^## Thread 2: Ryan Bingham'
+- kind: section
+  id: S-thread3
+  title: Thread 3 HGNY — traffic-fine carve-out
+  summary: "HGNY proposes excluding traffic-fine convictions from reporting; Concerned Citizen corrects the scope: the question is felony convictions."
+  regex: '^## Thread 3: HGNY'
+- kind: section
+  id: S-thread4
+  title: Thread 4 Todd Fox — chosen status and betrayal anecdote
+  summary: "Con-camp responsibility argument: felon and addict status are choices that dehumanize others first; personal anecdote of a second-chance hire who burgled the family home."
+  regex: '^## Thread 4: Todd Fox'
+  children:
+    - kind: argument
+      id: A-fox-choice
+      regex: 'Becoming a felon is a choice\..*?dehumanized himself by using an addictive drug\.'
+      labels: [Dont Do the Crime]
+- kind: section
+  id: S-thread5
+  title: Thread 5 FSMLives! — sanctuary-city aside
+  summary: "Digressive aside about San Francisco as a sanctuary city."
+  regex: '^## Thread 5: FSMLives!'
+- kind: section
+  id: S-thread6
+  title: Thread 6 Rahul — don't do the crime
+  summary: "Con-camp: the stigma is avoided by not committing crimes; law-abiders have a right to safety."
+  regex: '^## Thread 6: Rahul'
+  children:
+    - kind: claim
+      id: C-rahul-crime
+      regex: 'If you don''t want the stigma of the convicted felon, don''t do the crime\.'
+      labels: [Chosen Status]
+    - kind: argument
+      id: A-rahul-safety
+      regex: 'People who obey the laws have a right to live and work in a safe environment.*?not charities\.'
+      labels: [Employer Right to Know Early]
+- kind: section
+  id: S-thread7
+  title: Thread 7 GT — statistic dispute and second chance
+  summary: "GT doubts the 1-in-3 figure from personal acquaintance; Nancy Smith urges second chances for those who paid their dues; Shar counters with a family-theft anecdote and an informed-consent-to-risk position."
+  regex: '^## Thread 7: GT'
+  children:
+    - kind: argument
+      id: A-nancy-smith-second-chance
+      regex: 'People convicted of non\-violent crimes, who serve their time, pay their fines, keep their noses clean---whatever the judge asked of them---deserve a second chance\..*?after they paid their dues\?'
+      labels: [Debt Paid Second Chance]
+    - kind: argument
+      id: A-shar-informed-risk
+      regex: 'If an employer has a spot that is appropriate for a felon.*?not to be informed is just to be set up\.'
+      labels: [Recidivism Statistics Justify Screening]
+- kind: section
+  id: S-thread8
+  title: Thread 8 David Chowes — conceal and reveal
+  summary: "Pragmatic pro strategy: don't check the box, prove yourself first, then keep the job when the record surfaces."
+  regex: '^## Thread 8: David Chowes'
+  children:
+    - kind: argument
+      id: A-chowes-conceal
+      regex: 'FIRSTLY DON''T CHECK THE BOX \. \. \..*?you will most probably never get the position\.'
+      labels: [Concealment Incentive]
+- kind: section
+  id: S-thread9
+  title: Thread 9 rmt — fired-from-previous-job analogy
+  summary: "Questioning extension: why not also ban questions about being let go from a previous job; fired employees get less due process than felons."
+  regex: '^## Thread 9: rmt'
+- kind: section
+  id: S-thread10
+  title: Thread 10 Lawrence — hiring ex-offenders anecdote
+  summary: "Con-camp anecdotal evidence: repeated attempts to hire ex-offenders failed on record-adjacent conduct and a culture of cons."
+  regex: '^## Thread 10: Lawrence'
+- kind: section
+  id: S-thread11
+  title: Thread 11 Ken R — job-relatedness carve-out
+  summary: "Con with carve-out: certain positions (health care, banking, child care) legitimately exclude ex-offenders, but blindsiding employers and customers is the unfair part."
+  regex: '^## Thread 11: Ken R'
+  children:
+    - kind: argument
+      id: A-ken-r-carve-out
+      regex: 'This is a great idea\..*?unfair to the employer and the customers to be blindsided\.'
+      labels: [Job-Relatedness Carve-Out]
+- kind: section
+  id: S-thread12
+  title: Thread 12 Shar — recidivism rate and knowing risk-acceptance
+  summary: "Con-camp: the 76.6% national recidivism rate means criminality is likely to continue; a knowingly accepted risk is fair, being uninformed is victimization."
+  regex: '^## Thread 12: Shar'
+  children:
+    - kind: argument
+      id: A-shar-recidivism
+      regex: 'The national recidivism rate is 76\.6%\..*?wide open to victimization\.'
+      labels: [Recidivism Statistics Justify Screening]

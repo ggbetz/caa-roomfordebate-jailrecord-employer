@@ -1,0 +1,51 @@
+/*
+  Logical reconstruction: <Crime Rate Explanation>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Summary: because black men commit crime at several times the rate of other
+  groups, the racial disparity among record-holders reflects differences in
+  criminal conduct rather than discrimination, so the box surfaces a genuine
+  risk signal about individual applicants.
+  Parallel tailoring (coordinator decision: ONE reconstruction over five spans,
+  C-crime-rate-nyalman1 + A-jerry-crime-rate + A-gutterman-crime-rate +
+  A-earl-crime-rate + A-brophy-crime-rate): all five spans independently ground
+  the same premise (1) — nyalman1 (black men committing crime at six times the
+  rate or more), Jerry (15x the rate of white men; in NYC blacks and hispanics
+  are 53% of the population but 93% of the violent crimes), Gutterman (FBI:
+  blacks commit murder at 7 times the white rate), Earl (blacks commit 15x the
+  felonies), Brophy (FBI: 3% of the population commits over half the homicides
+  and nearly 60% of the violent crimes). The two implicit premises (2) and (4)
+  then carry the statistical explanation to the individual-level conclusion.
+  No formalization (skipped under spec 'formalize: selected': the reconstruction stays clear without formalization).
+  Source: corpus/comments-3-nunn.md, spans C-crime-rate-nyalman1,
+  A-jerry-crime-rate, A-gutterman-crime-rate, A-earl-crime-rate and
+  A-brophy-crime-rate.
+*/
+
+<Crime Rate Explanation> {implicit_premises: [2, 4]}
+
+(1) [Higher Offending Rate]: Black men commit crime at several times the rate of other groups.
+{
+  annotation_ids:
+    work/annotations/comments-3-nunn.yml:
+      - "C-crime-rate-nyalman1"
+}
+(2) Conviction records are records of crimes committed by the record-holders themselves, not products of discriminatory enforcement; so a group whose members commit crime at a higher rate contributes a proportionally larger share of the record-holder population.  // implicit bridging premise
+-- {"from": [1, 2], "scheme": "statistical explanation: a disparity in an outcome tracks the underlying disparity in the conduct that produces the outcome"} --
+(3) The racial disparity among record-holders reflects differences in criminal conduct rather than discrimination.
+(4) If the outcome of a selection procedure reflects genuine differences in the characteristic it screens for rather than bias in the procedure, then the procedure surfaces genuine information about the individuals it screens — a genuine risk signal, where the characteristic is criminal conduct.  // implicit general principle
+-- {"from": [3, 4], "scheme": "practical syllogism"} --
+(5) [Conduct Explains Disparity]: The racial disparity among record-holders reflects differences in criminal conduct rather than discrimination, so the box surfaces a genuine risk signal about individual applicants.
+
+// grounding declarations: the chains below ground the hypothesised map edges
+// <Victimless Crime Legalization> -> <Crime Rate Explanation>,
+// <Crime Rate Explanation> -> <Victimless Crime Legalization> and
+// <Crime Rate Explanation> -> <Systemic Discriminatory Enforcement>
+
+[Higher Offending Rate]
+  +> [Conduct Explains Disparity]
+
+[Conduct Explains Disparity]
+  >< [Records Overstate Criminality]
+
+[Conduct Explains Disparity]
+  >< [Discriminatory Product]

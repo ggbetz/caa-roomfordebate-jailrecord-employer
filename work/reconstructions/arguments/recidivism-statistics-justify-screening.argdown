@@ -1,0 +1,28 @@
+/*
+  Logical reconstruction: <Recidivism Statistics Justify Screening>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Summary: published recidivism statistics show that released prisoners are highly
+  likely to be rearrested; since a knowingly accepted risk is fair while being
+  uninformed is victimization, the statistical risk justifies the employer's asking
+  about conviction records at the application stage, so the question should not be
+  removed.
+  Linked tailoring (coordinator decision: ONE reconstruction over both spans,
+  A-shar-recidivism + A-hgny-recidivism): premises (1)-(2) ground the statistical
+  risk and the employer's right to know (HGNY); premise (3) grounds the informed-
+  versus-uninformed risk norm (Shar); with the implicit bridging premise (4) all
+  four together yield the single conclusion — the argument is linked, not parallel.
+  No formalization (skipped under spec 'formalize: selected': the reconstruction stays clear without formalization).
+  Source: corpus/comments-1-polk.md, span A-shar-recidivism; corpus/comments-3-nunn.md,
+  span A-hgny-recidivism.
+*/
+
+<Recidivism Statistics Justify Screening> {implicit_premises: [4]}
+
+(1) [Recidivism Statistics]: Published Bureau of Justice statistics indicate that within three years of release, about two-thirds (67.8 percent) of released prisoners were rearrested, and within five years of release, about three-quarters (76.6 percent) of released prisoners were rearrested.
+(2) [Right to Know Before Hiring]: Given these high rates of recidivism, any potential employer should have the right to know an applicant's history before hiring — including education and employment, but also any criminal convictions.
+(3) [Informed Risk Is Fair]: An employer or landlord who knowingly accepts the risk of crimes being committed against them makes a fair choice; to be uninformed about an applicant's or tenant's criminal history is to be wide open to victimization.
+(4) Removing conviction questions from initial job applications leaves employers uninformed about applicants' conviction records at the time they decide whether to hire, so that any risk they take in hiring is no longer knowingly accepted.  // implicit bridging premise
+-- {"from": [1, 2, 3, 4], "scheme": "practical syllogism: the statistical risk of reoffending plus the norm that only knowingly accepted risk-taking is fair yields a right to ask at the application stage"} --
+(5) [Screening Justified]: The statistical risk that applicants with conviction records will reoffend justifies the employer's asking about conviction records at the application stage, so the conviction question should not be removed from initial applications.
+  -> [Remove the Box]
+  -> [Ban-the-Box Mandate]

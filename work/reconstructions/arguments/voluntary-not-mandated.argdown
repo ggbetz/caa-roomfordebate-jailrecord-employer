@@ -1,0 +1,22 @@
+/*
+  Logical reconstruction: <Voluntary Not Mandated>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Pro-pole argument from article 5 (Holden): Koch's voluntary ban-the-box
+  works, so the box ban should spread by employer choice, not government mandate.
+  Premise (4) imports the conclusion of <Individualized Assessment Works>
+  (reconstructed separately). No formalization (skipped under spec 'formalize: selected': the reconstruction stays clear without formalization).
+  Source: corpus/article-5-holden.md, span A-voluntary-choice.
+*/
+
+<Voluntary Not Mandated> {implicit_premises: [6]}
+
+(1) [Remove the Box]: Conviction questions should be removed from initial job (and housing) applications, whether by mandate or by voluntary employer choice.  // the map claim; Holden's argument presupposes that removal is warranted
+(2) Koch Industries banned the box voluntarily, and this has worked well, leading to the hiring of individuals who are productive and dedicated employees.
+(3) Koch Industries' voluntary ban-the-box has proven a way to remove barriers to opportunity for all Americans, help people improve their lives, and keep communities safer.
+-- {"from": [2, 3], "scheme": "consequence: a practice that yields these results is a working and beneficial employment practice"} --
+(4) Voluntary removal of conviction questions from initial applications is a working and beneficial employment practice, shaped by the specifics of the employer's business.
+(5) [Whole-Person Assessment]: An employer can best consider a criminal record in the context of the whole applicant instead of rejecting at the application stage.  // conclusion of <Individualized Assessment Works>
+(6) [Voluntary Choice Principle]: An employment practice that should be adopted one way or the other, is working and beneficial, and lets an employer consider records individualized, in light of the specifics of its own business, should spread by voluntary employer choice rather than government mandate.  // implicit normative principle
+-- {"from": [1, 4, 5, 6], "scheme": "practical syllogism"} --
+(7) [Voluntary Not Mandated Conclusion]: The removal of conviction questions from initial applications should spread by voluntary employer choice rather than government mandate.
+  -> [Ban-the-Box Mandate]

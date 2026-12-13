@@ -1,0 +1,25 @@
+/*
+  Logical reconstruction: <Car Accident Analogy>.
+  Owned by: reconstructor. Gist defined in map.argdown.
+  Linked tailoring (ONE reconstruction over both spans, A-herbie-time-limit +
+  A-daviszz-car-accident): premises (1)-(4) are DavisZz's analogy and
+  rehabilitation grounds; premises (5)-(6) are herbie212's proposed time
+  limits and need-to-work ground; both chains feed the same time-limit
+  conclusion. No formalization (skipped under spec 'formalize: selected': the reconstruction stays clear without formalization).
+  Source: corpus/comments-3-nunn.md, spans A-herbie-time-limit and
+  A-daviszz-car-accident.
+*/
+
+<Car Accident Analogy> {implicit_premises: [7]}
+
+(1) Just as having a car accident does not permanently impact auto insurance rates or the ability to own and operate a car, past criminal history should not permanently impact a person's ability to get and keep a job.
+(2) If a person has improved over time and cleaned themselves up, that should change their status.
+(3) Permanently blocking offenders from employment defeats the goal of rehabilitating them and only places them in positions of needing to work outside the system to get by.
+(4) People need to work and have a job and have a place to live.
+-- {"from": [1, 2, 3, 4], "scheme": "Analogy (car-accident record vs. criminal record) + rehabilitation principle + need to work (linked tailoring: DavisZz and herbie212)"} --
+(5) Past criminal history should not permanently prevent employment: the effect of a criminal record on employment should be time-limited rather than a lifelong first impression.
+(6) Ban the box is not enough: there should be a time limit for background checks — 6 months for non-violent misdemeanors, 2 years for non-violent felonies, and longer for violent crimes depending upon the crime.
+(7) If a criminal record's effect on employment is to be time-limited rather than a lifelong first impression, then conviction questions should be removed from initial job applications, with any later criminal-history inquiry subject to the time limit.  // implicit bridging premise; herbie212's "ban the box is not enough" presupposes that box removal plus time limits is the right package
+-- {"from": [5, 6, 7], "scheme": "practical syllogism: herbie212's proposed time limits as the operative limit"} --
+(8) Conviction questions should be removed from initial job applications, with any later criminal-history inquiry subject to a time limit, so that past criminal history does not act as a permanent bar to employment.
+  +> [Remove the Box]

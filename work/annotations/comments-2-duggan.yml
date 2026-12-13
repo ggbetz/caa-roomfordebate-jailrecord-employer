@@ -1,0 +1,13 @@
+---
+source: corpus/comments-2-duggan.md
+---
+- kind: section
+  id: S-thread1
+  title: Thread 1 — Job scarcity allocation
+  summary: "sdavidc9 explicitly weighs both sides: scarce jobs should favor the unconvicted, yet excluding the convicted makes going straight harder and may breed crime; the present policy rewards lawbreaking and penalizes the uncaught."
+  regex: '^# Comments on "Ban the Box Ignores'
+  children:
+    - kind: argument
+      id: A-job-scarcity-allocation
+      regex: 'As long as jobs are scarce, it makes sense that people who have not been convicted should have a better shot at them\..*?left to their own devices\.'
+      labels: [Job Scarcity Allocation]

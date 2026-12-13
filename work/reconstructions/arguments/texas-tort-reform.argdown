@@ -1,0 +1,25 @@
+/*
+  Logical reconstruction: <Texas Tort Reform>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Serial support for <Negligent Hiring Liability>: supplies the remedy point —
+  tort reform on the Texas model, not box mandates, addresses negligent-hiring
+  exposure. No formalization (skipped under spec 'formalize: selected': the reconstruction stays clear without formalization).
+  Source: corpus/article-6-sondik.md, span A-texas-tort-reform (regex covers the
+  tort-reform sentence; the closing "States should follow Texas's lead" line
+  grounds the normative step but lies outside the annotated span).
+*/
+
+<Texas Tort Reform> {implicit_premises: [3, 5]}
+
+(1) A few states have enacted negligent-hiring tort reform, but the protections these reforms offer employers are weak.
+(2) The exception is Texas, where the legislature, in 2013, enacted a straightforward ban on most negligent-hiring lawsuits based on an employee's criminal past.
+(3) A straightforward legislative ban on most of the lawsuits that generate an exposure is a workable instrument against that exposure.  // implicit means-end principle
+-- {"from": [2,3], "scheme": "subsumption: Texas ban as workable means"} --
+(4) Tort reform on the Texas model is a workable instrument against negligent-hiring exposure arising from an employee's criminal past.
+(5) Box mandates govern only the application question and so are no instrument against negligent-hiring exposure at all.  // implicit contrast premise (author's background claim, distinct from the parent's conclusion)
+-- {"from": [1,4,5], "scheme": "practical syllogism: choose the instrument that addresses the exposure"} --
+(6) [Tort Reform Rather Than Mandates]: Tort reform on the Texas model (banning most negligent-hiring suits based on an employee's criminal past), rather than box mandates, is the workable instrument against negligent-hiring exposure.
+  +> <Negligent Hiring Liability>
+
+[Tort Reform Rather Than Mandates]
+  +> [Box Mandates No Instrument Against Liability]

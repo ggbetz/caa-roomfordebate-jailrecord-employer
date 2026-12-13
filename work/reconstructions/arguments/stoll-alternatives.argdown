@@ -1,0 +1,24 @@
+/*
+  Logical reconstruction: <Stoll Alternatives>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Argument from alternatives (superior remedy): accuracy regulation, repeal of
+  restrictive laws, EEOC job-relatedness enforcement and employer indemnification
+  address the risks of considering criminal records at their sources, so a full
+  box ban is unnecessary. ONE reconstruction covers three converging spans
+  (batch-level decision: one package of alternative remedies, one conclusion).
+  No formalization (skipped under spec 'formalize: selected': the reconstruction stays clear without formalization).
+  Source: corpus/article-4-stoll.md lines 21-25, spans A-stoll-alt-accuracy,
+  A-stoll-alt-restrictions, A-stoll-alt-antidiscrimination.
+*/
+
+<Stoll Alternatives> {implicit_premises: [5]}
+
+(1) Appropriate protections and controls over the availability of criminal records, such as enhanced regulation to ensure the accuracy of records, address the risks of relying on criminal records at their source.
+(2) Reviewing federal, state and local laws and procedures that restrict employment of ex-offenders, and eliminating those that are unnecessary or too punitive, is an effective way to enhance employment of those with records.
+(3) Rigorous enforcement of federal equal employment opportunity law (offender history only when directly relevant to the job) and policies that indemnify employers against the risk of hiring ex-offenders improve employer incentives to hire ex-offenders and address the antidiscrimination risks of relying on criminal records.
+-- {"from": [1, 2, 3], "scheme": "argument from alternatives: converging package of remedies other than a full ban"} --
+(4) Record-accuracy regulation, review of restrictive employment laws, EEOC job-relatedness enforcement and employer indemnification can adequately address, at their sources, whatever risks of considering criminal records concern employers and policymakers.
+(5) If remedies other than a full ban adequately address the risks that motivate banning criminal information boxes, criminal information boxes should not be banned entirely.  // implicit normative principle: prefer the less restrictive adequate remedy
+-- {"from": [4, 5], "scheme": "practical syllogism: prefer the alternative remedy that addresses the risks without the ban"} --
+(6) [No Full Ban]: Criminal information boxes should not be banned entirely.
+  -> [Ban-the-Box Mandate]

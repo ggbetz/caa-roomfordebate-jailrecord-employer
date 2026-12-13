@@ -1,0 +1,27 @@
+/*
+  Logical reconstruction: <Dehumanizing Labels>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Animus-based-labels argument (Polk, article-1, line 13): record-status labels
+  like "ex-con", "convicted felon" and "addict" dehumanize people and impugn
+  credibility, blocking rational examination of attitudes, practices and public
+  policies; decisions based on animus rather than factual data have historically
+  devastated families, particularly African-American ones. A conviction question
+  on the initial application reinstates exactly these labels at the
+  first-impression stage, so it should be removed. Practical syllogism for the
+  normative step. No formalization (skipped under spec 'formalize: selected': the reconstruction stays clear without formalization).
+  Source: corpus/article-1-polk.md, span A-dehumanizing-labels.
+*/
+
+<Dehumanizing Labels> {implicit_premises: [2]}
+
+(1) Record-status labels like "ex-con", "convicted felon" and "addict" are used to dehumanize people and to impugn their credibility.
+(2) Labels that dehumanize people and impugn their credibility block thoughtful examinations of the attitudes, practices and public policies that concern the people so labelled.  // implicit: the blocking is why such labelling matters
+-- {"from": [1, 2], "scheme": "consequence: dehumanizing labels block rational assessment"} --
+(3) The use of record-status labels blocks thoughtful examination of attitudes, practices and public policies.
+(4) Decisions based on animus, and not on factual data, have had devastating social and economic impacts for families, particularly for African-Americans.
+-- {"from": [3, 4], "scheme": "empirical corroboration: animus-driven policy harms"} --
+(5) Animus-based record-status labelling blocks rational policy-making and is the sort of decision-making that has historically devastated African-American families; practices and policies infected by it should not be reproduced in hiring and housing screening.  // implicit normative bridge
+(6) A conviction question on an initial job (and housing) application puts an animus-based record-status label — "convicted felon" — at the first-impression stage, in place of a thoughtful examination of the individual applicant.  // implicit factual bridge
+-- {"from": [5, 6], "scheme": "practical syllogism: the box reinstates the blocked, animus-based assessment"} --
+(7) Conviction questions should be removed from initial job (and housing) applications, whether by mandate or by voluntary employer choice: dehumanizing, animus-based labels block rational policy and have historically devastated African-American families.
+  +> [Remove the Box]

@@ -5,7 +5,7 @@ owner: governance-steward
 profile: systematic
 formalize: selected  # selected | all — see "Normative Rationality Standard"
 approve_breaking_changes: false  # true: breaking changes wait for principal approval (set by the principal only)
-screening: {enabled: true}  # screens run in review via just all-screen (RFC 0012)
+screening: {enabled: false}  # screens are a documented future work item; see RFC 0003
 ---
 
 <!-- Tailored by onboarding; decisions and follow-ups in work/rfcs/0000-project-charter.md. Spec changes go through the governance-steward's RFC route. -->
@@ -165,6 +165,7 @@ update them accordingly.
 - Two passages present the same argument if they share the conclusion and core reasons, so that one reconstruction fits both.
 - Each passage that gives the argument's reasons gets its own annotation, carrying that node's label.
 - A passage that merely refers to an argument without giving a reason is not annotated as an argument.
+- Recurring argument families (e.g. identified in the synopsis) guide coverage priorities but do not force node identity: variants within a family are separate map nodes whenever they differ in conclusion or core reasons such that no single reconstruction fits both; when in doubt, do not collapse.
 
 *Scale of Argument Map*
 - The map aims at a fine-scale representation of the key claims and central arguments.

@@ -1,0 +1,21 @@
+/*
+  Logical reconstruction: <Reputation Risk>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Support argument for <Employer Right to Know Early>: owners of
+  reputation-sensitive service businesses must bear the risk of not knowing
+  a worker's record and have a legitimate interest in early knowledge.
+  No formalization (skipped under spec 'formalize: selected': the reconstruction stays clear without formalization).
+  Source: corpus/article-2-duggan.md, span A-reputation-risk (supports A-right-to-know).
+*/
+
+<Reputation Risk> {implicit_premises: [5]}
+
+(1) Ban-the-box laws prevent employers from asking about a criminal record on initial applications and delay any criminal-history inquiry until late in the hiring process.
+(2) Owners of reputation-sensitive service businesses, such as providers of home health care workers or janitorial staff, depend on their reputation for their business: the actions of one worker could mean the end of the business.
+(3) Not every business can take the risk of employing someone with a felony record.
+-- {"from": [1, 2, 3], "scheme": "causal application: the mandated delay forces an existence-threatening risk on such owners"} --
+(4) Owners of reputation-sensitive service businesses must bear the risk of not knowing a worker's record until late in the hiring process.
+(5) An owner who must bear a risk that a worker's record threatens the very existence of the business has a legitimate interest in learning about records early.  // implicit normative principle
+-- {"from": [4, 5], "scheme": "practical syllogism: legitimate interest from borne risk"} --
+(6) [Legitimate Interest in Early Knowledge]: Owners of reputation-sensitive service businesses (e.g. providers of home health care workers or janitorial staff) must bear the risk of not knowing a worker's record and have a legitimate interest in learning about records early.
+  +> <Employer Right to Know Early>

@@ -1,0 +1,21 @@
+/*
+  Logical reconstruction: <Bankruptcy Analogy>.
+  Owned by: reconstructor. Gist defined in map.argdown.
+  Analogy argument: the law grants businesses a bankruptcy fresh start as a
+  matter of second-chance policy, so individuals who have served their sentence
+  are owed the same release from past failure. No formalization (skipped under
+  spec 'formalize: selected': the reconstruction stays clear without formalization).
+  Source: corpus/comments-5-holden.md, span A-bankruptcy-analogy.
+*/
+
+<Bankruptcy Analogy> {implicit_premises: [2, 3, 5]}
+
+(1) Bankruptcy laws are based on the idea of giving a second chance, and a clean start, to businesses.
+(2) Individuals who have served their sentence are relevantly like businesses that receive bankruptcy relief: both are past-failure cases whose failure lies behind them and who need a fresh start.  // implicit analogy premise; plausible: mike's "why not to people?" presupposes the cases are parallel
+(3) A treatment the law grants to businesses as a matter of second-chance policy is owed likewise to relevantly similar cases.  // implicit normative bridge
+-- {"from": [1, 2, 3], "scheme": "Analogy + practical/normative bridge: the bankruptcy second chance is owed likewise to individuals who have served their sentence"} --
+(4) Individuals who have served their sentence deserve the same second chance and clean start that bankruptcy law grants businesses: release from past failure.
+(5) Release from past failure for individuals who have served their sentence includes removing conviction questions from the stage at which past failure first screens them out — initial job (and housing) applications.  // implicit bridging premise; the span grounds the job-application case directly, the housing extension only via the map claim
+-- {"from": [4, 5], "scheme": "practical syllogism: what release from past failure requires at the application stage"} --
+(6) Conviction questions should be removed from initial job (and housing) applications, whether by mandate or by voluntary employer choice.
+  +> [Remove the Box]
