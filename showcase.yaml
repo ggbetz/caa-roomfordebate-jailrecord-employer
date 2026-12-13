@@ -2,9 +2,9 @@
 title: Should a Jail Record Be an Employer's First Impression? (NYT Room for Debate, 2016)
 summary: >-
   Systematic CAA of a New York Times Room for Debate exchange on "ban the box"
-  laws: six articles and 101 reader comments. Unattended run with
-  GLM-5.3-Flash, without decision-model screens. The debate is part of the
-  source data of the Argument Reasoning Comprehension (ARC) task.
+  laws: six articles and 101 reader comments. Second of two unattended runs
+  with GLM-5.3-Flash, this one with decision-model screens. The debate is part
+  of the source data of the Argument Reasoning Comprehension (ARC) task.
 topics: [law, criminal justice, employment, discrimination, public policy]
 language: en
 authors: [{ name: Gregor Betz, role: principal }]

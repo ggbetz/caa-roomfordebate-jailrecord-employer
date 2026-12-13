@@ -8,14 +8,11 @@
 [![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
 [![Open in GitHub Codespaces](https://img.shields.io/badge/open%20in-Codespaces-24292f?logo=github)](https://codespaces.new/ggbetz/caa-roomfordebate-jailrecord-employer)
 [![Built with argunauts-starter](https://img.shields.io/badge/built%20with-argunauts--starter-6f42c1)](https://github.com/debatelab/argunauts-starter)
-[![View in argunauts-atlas](https://img.shields.io/badge/view_in-argunauts--atlas-3e8eaf)](https://debatelab.github.io/argunauts-atlas/caa/ggbetz-caa-roomfordebate-jailrecord-employer-showcase-1/)
+[![View in argunauts-atlas](https://img.shields.io/badge/view_in-argunauts--atlas-3e8eaf)](https://debatelab.github.io/argunauts-atlas/caa/ggbetz-caa-roomfordebate-jailrecord-employer-showcase-2/)
 
 </div>
 
 ## About this repository
-
-> [!NOTE]
-> A rerun with the decision-model screens is in progress. Results and Discussion below describe the first run, which is no longer in `work/`: see release [`showcase-1`](https://github.com/ggbetz/caa-roomfordebate-jailrecord-employer/tree/showcase-1).
 
 A systematic comprehensive argumentation analysis (CAA) of **"Should a Jail Record Be an Employer's First Impression?"**, a *New York Times* [Room for Debate](https://www.nytimes.com/roomfordebate/2016/04/13/should-a-jail-record-be-an-employers-first-impression) exchange of 13 April 2016 on "ban the box" laws, including the reader comments. Built with the [argunauts-starter template](https://github.com/debatelab/argunauts-starter).
 
@@ -84,41 +81,40 @@ The spec is [`work/spec.md`](work/spec.md); decisions and the principal's answer
 </details>
 
 <details>
-<summary><b>Results.</b> Complete run: all checks pass and all milestones are closed. The map has 38 arguments and 38 claims around two central claims; 37 arguments are reconstructed, 2 of them formalized. A reading against the corpus afterwards still found errors, listed below. About an hour with GLM-5.3-Flash.</summary>
+<summary><b>Results.</b> Complete run: all checks pass and all milestones are closed. The map sets two opposite central claims against each other, with 30 arguments, all reconstructed, 4 of them formalized. 49 minutes with GLM-5.3-Flash.</summary>
 
-- **Structure.** There are two central claims ([RFC 0001](work/rfcs/0001-major-interpretive-decisions-of-m2-m3-mapping.md)): `[Ban-the-Box Mandate]`, that the law should require employers to drop conviction questions from initial applications, and `[Remove the Box]`, that these questions should go, whether by law or by the employer's choice.
-- **Size.** The [map](work/reconstructions/map.argdown) is one connected component with 68 supports and 20 attacks. Of the 38 arguments, 37 are [reconstructed](work/reconstructions/arguments/), including every mapped argument from the articles. Formalization was optional, so validity is checked with Z3 for only 2 arguments.
-- **Repeated arguments.** Several passages share one node where they give the same argument: `<Debt Paid Second Chance>`, for example, gathers 8 passages from 3 comment files and is annotated at each of them.
-- **Run.** Two unattended runs (85 agent sessions, about an hour) with GLM-5.3-Flash, mostly at low effort; logs in [`runs/`](runs/). The decision server for additional screens was unreachable, so the agents switched the screens off ([RFC 0003](work/rfcs/0003-disable-decision-server-screening-screening-enabled-false.md)). They also added a tie-break to the spec, "when in doubt, do not collapse", which works against the intended merging of repeated arguments.
-
-The analysis is published as the agents left it. Known errors, found by reading it against the corpus:
-
-- **An argument nobody makes.** `<Voluntary Adoption Insufficient>` is the agents' own construction. It is said to rest on a concession by Stoll that the article does not contain.
-- **Two misreadings.** robin's comment that "Ban the box often gives false hope" is turned into an argument for removing the box. `<Stoll Empirical Finding>` concludes that the box is unnecessary, where the point is that the ban is.
-- **Missing replies.** Abby's correction that employers may still ask later in the process is not mapped, although a reply to it is. James's answer to Ryan Bingham is merged into the argument it answers.
-- **Gaps in validity.** `<Negligent Hiring Liability>`, `<Fair Chance Exemplar>` and `<No Sky Falling>` need further premises to reach their conclusions.
+- **Central claims.** `[Mandated Removal]`: employers should be legally barred from asking about convictions on initial applications. `[Voluntary Asking]`: employers may ask up front, without any legal ban. The choice is recorded in [RFC 0002](work/rfcs/0002-identification-of-central-claims-and-key-interpretive-choices.md).
+- **Size.** The [map](work/reconstructions/map.argdown) has 30 arguments and 38 claims, with 58 supports and 12 attacks. All arguments are [reconstructed](work/reconstructions/arguments/). Formalization was optional, so validity is checked with Z3 for only 4 of them.
+- **Connections.** Almost everything is connected. Two small parts stand apart, which the agents justify in [RFC 0003](work/rfcs/0003-documented-deviation-from-spec-goal-2-argument-map-has-3-connected-components-m7-consolidation.md): Nunn's point that no crime waves followed, and a commenter's call to tackle racism and crime together.
+- **Coverage.** All six articles and 44 of the 101 comments have annotated passages. The agents amended the spec so that mere reactions and repetitions can be left out of the map ([RFC 0001](work/rfcs/0001-clarify-map-scope-selectivity-for-comment-material.md)).
+- **Run.** One unattended run (62 agent sessions) with GLM-5.3-Flash, mostly at low effort, and additional screens by a decision model; logs in [`runs/`](runs/). The analysis is published as the agents left it.
 
 </details>
 
 <details>
-<summary><b>Discussion.</b> The main limitation is structural: both camps rely on the claim that the box should go, but the map links it only to the argument <i>against</i> a legal mandate. All checks pass regardless. A comparison with two ARC items shows what full reconstruction adds to single warrants, and what it misses.</summary>
+<summary><b>Discussion.</b> The map gives a clear picture of the debate: two opposite central claims, and a well-chosen point where the two sides meet. The limitations lie mostly in the details: some misread comments, missing arguments and merged passages. A comparison with two ARC items shows what full reconstruction adds to single warrants, and what it misses.</summary>
 
-**Main limitation: a shared claim, linked to one camp only**
+**What worked well**
 
-`[Remove the Box]` is common ground between those who want a law and those who, like Holden, want employers to decide for themselves. The map records only the second use: the claim's single outgoing relation goes to `<Voluntary Not Mandated>`, which attacks the mandate.
+- **Two clear sides.** Polk and Nunn support `[Mandated Removal]`; Duggan, Sondik and Holden's case for voluntariness support `[Voluntary Asking]`. This is not trivial, since Holden, too, wants the box to go, only not by law.
+- **A hinge between them.** `[Debt-Paid Claim]` says that once a sentence is served, further exclusion is undeserved punishment. It gathers three separate arguments: the served sentence, the analogy with bankruptcy and car accidents, and testimony from those affected. It supports the case for a mandate and attacks the opposing view that offenders have forfeited equal treatment. Much of the debate turns on this point, and the map shows it.
+- **Real exchanges.** The map captures how arguments answer each other, across articles and comments: whether incarceration rates reflect crime or biased enforcement, whether a conviction says anything about risk on the job, and whether removing the question helps at all if employers run background checks anyway.
+- **Mostly faithful arguments.** Read against the corpus, 28 of the 30 arguments are clearly made by someone in the debate, and 27 have a conclusion that matches the text.
 
-- **Effect.** 15 arguments for removing the box, among them all of Polk's, bear on the mandate only by way of an argument against it. Yet Polk defends a city ordinance, and Nunn the ban-the-box campaign. Conversely, 5 arguments against removing the box, such as `<Dont Do the Crime>`, bear on the mandate only as indirect support for it.
-- **Cause.** The link to Holden's argument is correct, since that argument presupposes that the box should go. What is missing is its counterpart. The reconstruction of `<Uniform Mandatory vs Voluntary>` uses a similar premise in its own words ("The box must not be left in place at any employer"), so the shared claim goes unnoticed.
-- **Test.** Making `[Remove the Box]` a premise of `<Uniform Mandatory vs Voluntary>` as well, in a copy of the map, puts the 15 arguments on both sides, as expected of common ground.
-- **Not caught by the workflow.** All 13 validators pass, and the agents' own review declared the spec met. The checks test relations one by one; none asks whether the map as a whole places the authors on the right side.
+**Limitations**
 
-"Bears on" here means following support and attack relations through the compiled map, as [`map-structure.mjs`](docs/comparison/map-structure.mjs) does. This is a structural reading, not a logical one: attacking a reason for a claim does not support its negation.
+- **Misreadings.** sdavidc9's comment is cited as support for removing the box, while its case for the box is missing. `<Employment-Barrier Argument>` takes Holden's remark about government-imposed restrictions to be about the box.
+- **Missing arguments and replies.** Among others, Polk's main example, San Francisco's Fair Chance Ordinance, survives only as a premise. Holden's case for considering the whole person, Sondik's point that subjective criteria create new liability, and Abby's correction that employers may still ask later are not mapped.
+- **Merged passages.** Passages that give the same argument should share a node. In 7 of the 18 arguments that draw on several texts, at least one passage argues something else.
+- **Holden's double position.** Two of Holden's reasons for removing the box count in favour of a mandate, and nothing in the map shows that Holden draws a different conclusion from them.
+- **An undeclared relation.** The two central claims are described as contradictory, but the relation is not declared, although all checks pass. One line would repair this.
+- **Screens without effect.** The reviewing agent kept 2 of 24 flags in the first review and none of 25 in the closing one. The edits that followed changed only comments. The screen for logical relations flagged 14 of 16 relations, too many to be informative.
 
-By contrast, the map's low connectivity is not in itself a defect. The six articles hardly address each other and many comments stand alone, so most arguments meet only in the central claims.
+**Compared with a first run.** An earlier run without screens ([`showcase-1`](https://github.com/ggbetz/caa-roomfordebate-jailrecord-employer/tree/showcase-1)) connected its central claims awkwardly, so that Polk's arguments counted against the kind of law Polk defends; this run resolves that, though not because of the screens. Details, criteria and all ratings, drafted by Claude and not blind, are in the [comparison](docs/comparison/results.md).
 
 **Comparison with ARC**
 
-An ARC item gives a reason and a claim, and asks which of two opposed warrants connects them. Two items of the SemEval 2018 test set come from comments analysed here.
+An ARC item gives a reason and a claim, and asks which of two opposed warrants connects them. Two items of the SemEval 2018 test set come from comments analysed here. The table shows the first run, which reconstructs an argument from each of them.
 
 | | [18200299](corpus/comments-2-duggan.md) (sdavidc9) | [18199552](corpus/comments-5-holden.md) (sloreader) |
 |---|---|---|
@@ -126,12 +122,13 @@ An ARC item gives a reason and a claim, and asks which of two opposed warrants c
 | ARC reason (paraphrase by annotators) | Those who committed crimes should have that seen when competing for jobs with those who did not | Too many people would prefer to push individuals with a criminal record over the edge instead of helping them |
 | ARC warrant: correct | one punishment is not enough | sometimes people are forced to commit a crime |
 | ARC warrant: incorrect | one punishment is enough | nobody forced someone to commit a crime |
-| Argument in this CAA | [`<Job Scarcity Allocation>`](work/reconstructions/arguments/job-scarcity-allocation.argdown) | [`<Debt Paid Second Chance>`](work/reconstructions/arguments/debt-paid-second-chance.argdown), shared with other commenters |
+| Argument in the first run | [`<Job Scarcity Allocation>`](https://github.com/ggbetz/caa-roomfordebate-jailrecord-employer/blob/showcase-1/work/reconstructions/arguments/job-scarcity-allocation.argdown) | [`<Debt Paid Second Chance>`](https://github.com/ggbetz/caa-roomfordebate-jailrecord-employer/blob/showcase-1/work/reconstructions/arguments/debt-paid-second-chance.argdown), shared with other commenters |
 | Its implicit premises, in short | A better shot for the unconvicted shifts the burden of scarcity to the convicted; a practice that does this is justified while jobs are scarce | A served sentence completes the punishment; further exclusion is a second punishment; a second chance is then owed |
 
 - **Different implicit premises.** Neither ARC warrant appears in the reconstructions, whose premises stay closer to the comments: sdavidc9 argues from scarcity, not punishment, and sloreader from a debt already paid, not from crimes committed under pressure.
 - **Incorrect warrants resemble opposing positions.** "One punishment is enough" is close to `<Debt Paid Second Chance>`, and "nobody forced someone to commit a crime" to the premise `[Chosen Status]` of `<Dont Do the Crime>`. On the map, these two arguments conflict. What serves as the wrong answer in an ARC item is a position that others hold in the debate.
-- **Both leave things out.** sdavidc9 weighs two sides, but ARC and the CAA both keep only the case for the box. sloreader's point that exclusion "only makes things worse in the long run" is marked as a premise in ARC's data and missing from the reconstruction.
+- **The present run does worse on one item.** It maps sloreader to the similar claim `[Debt-Paid Claim]`, but misses the argument from scarcity altogether.
+- **Both leave things out.** sdavidc9 weighs two sides, but ARC and the first run both keep only the case for the box. sloreader's point that exclusion "only makes things worse in the long run" is marked as a premise in ARC's data and missing from the reconstruction.
 
 Two items illustrate the relation but prove nothing general, and the resemblances are our interpretation. The aims differ, too: ARC looks for one warrant that decides between two options, a CAA for premises that make the whole argument valid.
 

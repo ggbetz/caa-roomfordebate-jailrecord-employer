@@ -96,6 +96,10 @@ Does the rerun avoid these? They were found in the first run only, so this list 
 
 The ratings are drafted by Claude (Opus 5.5), which also reviewed the first run and wrote these criteria. They are not blind: the rater knows which run is which. The table of ratings is published, so that each can be checked.
 
+## Changes after the rerun
+
+- `map-structure.mjs` now treats a contradiction between two central claims as an attack in both directions. The rerun's map, with its two opposite central claims, made this necessary. It leaves all figures of the first run unchanged.
+
 ## Scripts
 
 Run from the repository root; both read the analysis in the working tree.

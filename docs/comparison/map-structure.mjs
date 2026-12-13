@@ -47,8 +47,13 @@ out("Size", [`arguments ${args.length}, claims ${nodes.length - args.length}`,
 
 out(`Relations from ${shared}`, edges.filter((e) => e.from === shared).map((e) => `${e.type} ${e.to}`));
 
-// Effect on the mandate: signs of all simple paths; contradictions are not followed.
-const directed = edges.filter((e) => e.type !== "contradictory");
+// Effect on the mandate: signs of all simple paths. Contradictions are not followed, except
+// one between central claims: whatever supports the opposite of the mandate counts against it.
+const directed = [
+  ...edges.filter((e) => e.type !== "contradictory"),
+  ...edges.filter((e) => e.type === "contradictory" && central.has(e.from) && central.has(e.to))
+    .flatMap((e) => [e, { ...e, from: e.to, to: e.from }]),
+];
 function paths(n, seen = [n], sign = 1) {
   if (n === mandate) return [{ sign, seen }];
   return directed.filter((e) => e.from === n && !seen.includes(e.to))
