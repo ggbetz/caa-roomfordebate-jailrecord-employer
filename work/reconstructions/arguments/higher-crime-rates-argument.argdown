@@ -1,0 +1,38 @@
+/*
+  Logical reconstruction: <Higher-Crime-Rates Argument>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  First premise-conclusion structure (no formalization yet).
+  Source: corpus/comments-3-nunn.md; collapsed repetitions of the
+  higher-offending-rates route (mapper note): A-gutterman-crime-rates (lines
+  89-101), A-earlonegoodman-crime-rates (249-261), A-brophy-crime-stats
+  (363-367), A-tjp-crime-rates (579-589).
+  Notes / uncertainties:
+  - Premises (3) and (4) are implicit: no speaker states the bridging principle
+    or argues that enforcement is not discriminatory enough to distort the
+    comparison; (4) condenses two different gestures — Gutterman's "this fact
+    remains a fact irrespective of however much actual racial bias exists in
+    sentencing" and tjp's "the ACLU, NAACP [and] the Southern Poverty Law
+    Center would not be screaming from the roofs if most of these arrests were
+    unlawful". Neither supports the strong "not distorting" reading on its own;
+    this is the premise I am least sure of.
+  - The statistics themselves are asserted, not sourced beyond "FBI statistics";
+    Gutterman's murder figures (blacks 47%, whites 48% of offenders vs. 12.6% /
+    72% of population) and Brophy's (3% of the population commit over half the
+    homicides) are taken at face value.
+*/
+
+<Higher-Crime-Rates Argument> {implicit_premises: [3, 4]}
+
+(1) Black men commit serious crime — murder and other violent felonies — at rates several times those of white men: FBI statistics cited in the debate have black men, about 3-13% of the population, committing roughly half of homicides and other violent crimes, i.e. seven to fifteen times the white rate. // asserted from statistics: Gutterman, Brophy, Earlonegoodman
+(2) The high rate of offending is also borne out in lived experience: violent crime, theft and robbery are chronic in black communities, visible in everyday precautions (metal gates, bars on windows) that white neighborhoods do not need. // Earlonegoodman, speaking as a black man
+(3) Incarceration rates reflect a group's true offending rates unless enforcement — policing, prosecution or sentencing — is racially discriminatory to a degree that distorts the comparison. // implicit: bridging principle behind "That is why there are so many African Americans are in prison"; needed to make the statistics bear on incarceration rather than only on offending
+(4) [No Bias Distortion]: Enforcement is not racially discriminatory to a degree that distorts the comparison between black and white incarceration: the disparity remains a fact irrespective of how much racial bias exists in sentencing, and the civil-rights organizations that monitor policing would be protesting unlawful arrests at scale if the arrest and conviction figures were mostly products of bias. // implicit: condenses Gutterman ("irrespective of however much actual racial bias exists in sentencing ... no matter what the cause") and tjp (ACLU/NAACP/SPLC would "be screaming from the roofs")
+-- {"from": [1, 2, 3, 4], "scheme": "Causal-statistical inference (inference to the best explanation: rate disparity explained by offending, bias eliminated as rival explanation)"} --
+(5) [Crime-Rate Explanation]: Black men's disproportionate incarceration reflects higher rates of offending rather than racially discriminatory enforcement.
+  +> [Crime-Rate Explanation]
+
+/* The inline +> grounds the map edge <Higher-Crime-Rates Argument> +>
+   [Crime-Rate Explanation]: the conclusion is identical to the claim. It does
+   NOT attack <Race-Justice Correction>: the map gives no such edge, and the
+   claim attacks only the correction's premise (2) via its -> relation
+   (declared in race-justice-correction.argdown). */

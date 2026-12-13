@@ -1,0 +1,53 @@
+---
+source: corpus/article-4-stoll.md
+---
+- kind: section
+  id: S-debate-header
+  title: Debate header (context)
+  summary: "Title, author note and the shared Debate block: the question whether a jail record should be an employer's first impression, plus a one-sentence definition of ban-the-box laws. Introductory context, not argumentation."
+  regex: '^# Ban the Box Could Unintentionally'
+- kind: section
+  id: S-pro-ban-hypothesis
+  title: The pro-ban hypothesis stated
+  summary: "Those who favor banning the box believe it would let more people with records get jobs by overcoming employers' tendency to reject known ex-offenders. Steelmanning / introductory remark stating the position to be examined."
+  regex: '^Those who favor banning the box'
+- kind: section
+  id: S-checks-neutral-finding
+  title: Background checks are hiring-neutral
+  summary: "The author's research indicates background checks reduce employment for record-holders only in legally barred occupations such as security guards; employers who check voluntarily hire record-holders at the same rate as those who do not, though liability fears and case-by-case review remain. Empirical main argument against the ban's premise."
+  regex: '^But my research indicates'
+  children:
+    - kind: argument
+      id: A-checks-neutral
+      regex: 'But my research indicates.*?as those who did not check\.'
+      labels: [Checks-Neutral Argument]
+- kind: section
+  id: S-statistical-discrimination-backfire
+  title: Statistical discrimination backfire
+  summary: "Without the box, employers lacking knowledge of an applicant's record may refuse to consider those they merely think might have convictions — young, less-educated, black or brown men — and prior research shows checkers hire more minority male applicants than non-checkers. Main argument: the ban's unintended harm."
+  regex: '^But banning the box could lead'
+  children:
+    - kind: argument
+      id: A-statistical-backfire
+      regex: 'But banning the box could lead.*?whether the applicants have records\.'
+      labels: [Statistical-Discrimination-Backfire Argument]
+- kind: section
+  id: S-barriers-concession
+  title: "Concession: serious barriers remain"
+  summary: "Despite the above, appropriate protections over the availability of records are needed, such as enhanced accuracy regulation; ex-offenders, sometimes after only a nonviolent drug conviction, face very serious employment barriers that lead to workforce withdrawal, reoffending and re-incarceration at great public cost. Concession to the pro-ban side."
+  regex: '^Still, we need appropriate'
+  children:
+    - kind: argument
+      id: A-records-accuracy
+      regex: 'Still, we need appropriate protections.*?accuracy of records\.'
+      labels: [Alternative-Remedies Argument]
+- kind: section
+  id: S-alternative-remedies
+  title: Alternative remedies, not a ban
+  summary: "Better remedies than the ban: reviewing and eliminating unnecessary occupational bars, enforcing the requirement that record history be job-relevant, and indemnifying employers against hiring risk — but criminal information boxes should not be banned entirely. Alternative-policy argument with the explicit conclusion. The Source block that closes the document is folded in here."
+  regex: '^An effective way to enhance'
+  children:
+    - kind: argument
+      id: A-alternative-remedies
+      regex: 'An effective way to enhance.*?should not be banned entirely\.'
+      labels: [Alternative-Remedies Argument]

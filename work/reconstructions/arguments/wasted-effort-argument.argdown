@@ -1,0 +1,29 @@
+/*
+  Logical reconstruction: <Wasted-Effort Argument>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  First premise-conclusion structure (pilot, M4; no formalization yet).
+  Source: article-2-duggan (S-small-business-reality, S-wasted-effort-and-legitimate-risk; span A-wasted-effort).
+  Notes:
+  - Modal slippage: Duggan says an owner "may spend" the whole hiring process
+    and then find the worker unqualified; the intermediate conclusion (4)
+    states the gist's unhedged "wastes" — she presents the wasted process as
+    the characteristic outcome of the ban.
+  - Implicit normative bridge (5): Duggan never states "without offsetting
+    benefit"; the step from "the ban wastes time and money" to "there should
+    be no ban" holds only if the waste is not outweighed by benefits of the
+    ban. Her text supports only the weaker claim that owners "should be
+    allowed to get important information about applicants at the beginning of
+    the hiring process" (stated in her recapitulation, not here).
+*/
+
+<Wasted-Effort Argument> {implicit_premises: [5]}
+
+(1) In a small business the owner does the hiring personally — sifting through the resumes, making the calls and sitting down for the interviews — taking time away from the many other things needed to keep the business running.
+(2) Ban-the-box laws make it harder for employers to talk about a criminal record at a time that is convenient for them: they defer that conversation, so an owner may spend hours, days or even weeks going through the hiring process only to find a worker is unqualified at the last minute.
+(3) For a small business, lost time is lost income, and many small businesses have margins so thin that they cannot afford to spend much time going down the wrong road.
+-- {"from": [1, 2, 3], "scheme": "Practical argument from wasted effort (cost of deferred discovery)"} --
+(4) [Wasted Effort]: Banning the box wastes employers' time and money.
+(5) A legal ban that wastes employers' time and money in their hiring should be lifted, so that what it prohibits may again be done without a legal ban. // implicit normative bridge; see header note on "without offsetting benefit"
+-- {"from": [4, 5], "scheme": "Normative subsumption"} --
+(6) [Voluntary Asking]: Employers may ask about an applicant's criminal convictions up front, without any legal ban on the question.
+  +> [Voluntary Asking]

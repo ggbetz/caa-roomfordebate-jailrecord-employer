@@ -1,0 +1,61 @@
+---
+source: corpus/comments-5-holden.md
+---
+- kind: section
+  id: S-document-header
+  title: Document header (context)
+  summary: "The h1 heading naming the article these comments respond to. Context only; the substantive sections begin with Thread 1."
+  regex: '^# Comments on "Employers Should Decide'
+- kind: section
+  id: S-thread-1-mootness
+  title: Thread 1 — checks and social media anyway
+  summary: "30047 argues that background checks and social media reveal applicants' pasts regardless, so Holden's voluntary ban-the-box gesture is moot. The mootness objection applied to the voluntary position."
+  regex: '^## Thread 1: 30047'
+  children:
+    - kind: argument
+      id: A-mootness-social-media
+      regex: 'Be honest--most companies run a background check anyway.*?birthday party photos on your social media\.'
+      labels: [Mootness Argument]
+- kind: section
+  id: S-threads-2-3-mandate-scope
+  title: Threads 2–3 — universal mandate vs. scare cases
+  summary: "Frea calls for a universal mandated ban and argues that after serving the sentence, continued exclusion is a second punishment, against Ryan Bingham's slippery-slope scare case (a rapist in a hospital) and James's reply that convictions are often overbroad (public urination). A radical-vs.-conservative clash on mandate scope."
+  regex: '^## Thread 2: Frea'
+  children:
+    - kind: argument
+      id: A-forced-not-consider-frea
+      regex: 'I think everybody should have to play by the same rules\..*?not consider previous records\.'
+      labels: [No-Exclusion-Mandate Argument]
+    - kind: argument
+      id: A-debt-paid-frea
+      regex: 'Those people have paid their dues to society, they shouldn.t be continually punished, especially because society, in the end, pays the price for this continual discrimination, through recidivism, poverty, or welfare, or a great multitude of other societal ills\.'
+      labels: [Debt-Paid Argument]
+    - kind: argument
+      id: A-legitimate-risk-scare-cases
+      regex: 'All this so that a serial rapist has a good shot at a job in a hospital\? Or a sex offender can now get that job at a day care center\? Oh this is a great strategy\.'
+      labels: [Legitimate-Risk Argument]
+    - kind: argument
+      id: A-overbroad-conviction-reply
+      regex: 'That is a very narrow minded view\..*?an opportunity to be heard out\.'
+      labels: [Overbroad-Conviction Reply]
+      attacks: [A-legitimate-risk-scare-cases]
+- kind: section
+  id: S-threads-4-5-middle-positions
+  title: Threads 4–5 — bankruptcy analogy and job-specific exceptions
+  summary: "mike offers a bankruptcy analogy: debts are discharged and the debtor starts over, so should records; Anthony proposes default irrelevance of records with job-specific exceptions. Middle positions between ban and free disclosure."
+  regex: '^## Thread 4: mike'
+  children:
+    - kind: argument
+      id: A-debt-paid-bankruptcy
+      regex: 'Note that the bankruptcy laws are based on the idea of giving a second chance, and a clean start--to businesses\..*?Why not to people\?'
+      labels: [Fresh-Start-Analogy Argument]
+- kind: section
+  id: S-thread-6-continuing-punishment
+  title: Thread 6 — continuing punishment is inhumane
+  summary: "sloreader argues that treating a served sentence as a lifelong mark is inhumane and driven by fear rather than evidence. The debt-paid claim in explicitly evaluative form."
+  regex: '^## Thread 6: sloreader'
+  children:
+    - kind: claim
+      id: C-debt-paid-sloreader
+      regex: 'The desire to continue punishing people who have served their sentence and paid their debt to society is pervasive, unjust and inhumane\..*?worse in the long run\.'
+      labels: [Debt-Paid Claim]

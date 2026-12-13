@@ -1,0 +1,51 @@
+---
+source: corpus/comments-4-stoll.md
+---
+- kind: section
+  id: S-document-header
+  title: Document header (context)
+  summary: "The h1 heading naming the article these comments respond to. Context only; the substantive sections begin with Thread 1."
+  regex: '^# Comments on "Ban the Box Could'
+- kind: section
+  id: S-thread-1-internal-consistency
+  title: Thread 1 — internal-consistency challenge
+  summary: "Vox Damina probes the apparent contradiction between Stoll's concession of 'very serious barriers' for ex-offenders and his finding that voluntary checkers hire record-holders at the same rate. An internal-consistency challenge to the article's empirics."
+  regex: '^## Thread 1: Vox Damina'
+- kind: section
+  id: S-thread-2-false-hope
+  title: Thread 2 — offers rescinded after checks
+  summary: "robin's son had an offer rescinded after a background check despite truthfulness, and j complains about restricted access to criminal-history data: testimony that the deeper problem outlives the box, giving the box ban a false hope of reform."
+  regex: '^## Thread 2: robin'
+  children:
+    - kind: argument
+      id: A-false-hope-robin
+      regex: 'Ban the box often gives false hope.*?expense of a background check\.'
+      labels: [False-Hope Argument]
+    - kind: argument
+      id: A-false-hope-data-access
+      regex: 'This is happening more and more.*?\(and victimless\) offense\.'
+      labels: [False-Hope Argument]
+- kind: section
+  id: S-threads-3-4-mootness
+  title: Threads 3–4 — the box is moot
+  summary: "Frea ('they already do') and James B. Huntington argue that employers run background checks anyway, so banning the box changes nothing. The mootness objection to the reform."
+  regex: '^## Thread 3: Frea'
+  children:
+    - kind: argument
+      id: A-mootness-frea
+      regex: 'They already do! So, that argument is moot\.'
+      labels: [Mootness Argument]
+    - kind: argument
+      id: A-mootness-background-check
+      regex: 'What.s the big deal\? Employers will find out about criminal records anyway.*?background check\..'
+      labels: [Mootness Argument]
+- kind: section
+  id: S-threads-5-6-who-decides
+  title: Threads 5–6 — animus vs. individualized discretion
+  summary: "potemkin argues biased hiring managers decide, so the record works as animus rather than data, while NYHUGUENOT's hired-a-killer anecdote shows individualized discretion working well. A clash over who should decide, and on what basis."
+  regex: '^## Thread 5: potemkin'
+  children:
+    - kind: argument
+      id: A-animus-not-data-potemkin
+      regex: 'Better to ban the box\..*?looking further at qualifications\.'
+      labels: [Animus-not-Data Argument, No-Exclusion-Mandate Argument]

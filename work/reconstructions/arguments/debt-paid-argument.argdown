@@ -1,0 +1,51 @@
+/*
+  Logical reconstruction: <Debt-Paid Argument>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  First premise-conclusion structure (create mode; no formalization yet).
+  Source: comments-3-nunn (A-miranda-debt-paid, lines 505-509); comments-5-holden
+  (A-debt-paid-frea, lines 13-19).
+  Notes / uncertainties:
+  - Miranda's reply is rhetorical ("why should the punishment further continue??");
+    Frea states the desert point directly ("paid their dues to society, they
+    shouldn't be continually punished"). Premise (3) is the unstated normative
+    bridge both rely on; neither argues for it.
+  - Premise (2) (continued exclusion is punishment) is implicit: Miranda calls
+    continued punishment "punishment", Frea "continually punished"; both treat
+    post-sentence exclusion as continuing the punishment without saying so.
+  - The ex-offender voice is explicit in Miranda ("you won't let us"); the
+    reconstruction stays third-person.
+*/
+
+<Debt-Paid Argument> {implicit_premises: [2, 3]}
+
+(1) An offender who has served his sentence has paid his debt to society for the crime he committed. // Miranda: "HAS DONE THERE TIME ... there debt was paid for crimes committed"; Frea: "have paid their dues to society"
+(2) Continued exclusion from employment after the sentence is a further punishment. // implicit: both authors speak of the punishment "continuing", treating post-sentence exclusion as more punishment
+(3) A punishment the offender no longer deserves should not be imposed on him. // implicit normative bridge (desert principle); asserted, not argued, by both authors
+-- {"from": [1, 2, 3], "scheme": "Normative subsumption (desert): punishment deserved only while the debt is unpaid, so a served sentence ends deserved punishment"} --
+(4) [Debt-Paid Claim]: Once a sentence has been served, continued exclusion from employment is a further punishment the offender no longer deserves.
+  +> [Debt-Paid Claim]
+
+/* Grounds the map edge [Debt-Paid Claim] -> [Desert Objection]: if continued exclusion after a served sentence is further punishment the offender no longer deserves, the offender has not forfeited every claim to be treated as though the conviction had not happened; the two claims cannot both be true. (A full contradiction >< is arguable; the weaker relation is declared.) */
+[Debt-Paid Claim]
+  -> [Desert Objection]
+
+/* Routed fixes (M8):
+   1. Premise-side target for the map edge [Debt-Paid Claim] -> <Forfeiture
+      Argument>: the argument's attack lands on its unconditional forfeiture
+      bridge, now titled [Choice-Forfeiture Bridge]. If continued exclusion
+      after a served sentence is a further punishment the offender no longer
+      deserves, the offender still has a claim to be treated as though the
+      conviction had not happened (at least: not to be punished further for
+      it) — so the bridge's "has forfeited any claim to be treated as though
+      that choice had not happened" is not both true with the debt-paid claim.
+      Contrary (->), not contradictory (><): the bridge is general and
+      unconditioned on sentence status, the debt-paid claim is about
+      post-sentence employment exclusion.
+   2. Bridge to the mapper's [No-Post-Sentence-Exclusion Claim]: the debt-paid
+      claim's "continued exclusion ... no longer deserves" entails that
+      employers should not exclude applicants on the ground of served
+      convictions (the no-longer-deserved punishment should not be imposed —
+      by the desert principle (3) of this argument). */
+[Debt-Paid Claim]
+  -> [Choice-Forfeiture Bridge]
+  +> [No-Post-Sentence-Exclusion Claim]

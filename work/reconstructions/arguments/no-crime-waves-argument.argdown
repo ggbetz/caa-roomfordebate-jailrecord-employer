@@ -1,0 +1,58 @@
+/*
+  Logical reconstruction: <No-Crime-Waves Argument>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  First premise-conclusion structure (pilot, M4; no formalization yet).
+  Source: article-3-nunn (S-entitlement-objection-refuted; span A-no-crime-waves).
+  Notes:
+  - Uncertain generalization: the empirical record is asserted, not
+    documented — Nunn cites no data for "no new crime waves have hit"
+    across 21 states and 100 cities, and jurisdictions differ; the jump to
+    "many jurisdictions" in the gist is the map's, built on this single
+    self-reported observation by an advocate.
+  - Dialectical note (M8 review, item 9 — reclassified): in the text Nunn
+    uses the no-crime-waves finding to REBUT the public-safety objection
+    to banning the box ("Some may say … To them I say …", article-3-nunn.md:19),
+    not to establish the mandate directly. The argument is therefore
+    reconstructed as an UNDERCUTTING REPLY ending at (4) [Fears Unfounded]:
+    it removes the empirical support of the objection, it does not itself
+    reach "should be legally barred". The former implicit normative
+    bridge ("an unopposed mandate should be enacted", folded in Nunn's
+    "food, clothing and shelter" line) has been removed as an
+    unattributable invention; the "food, clothing and shelter" sentence
+    is Nunn's own positive public-safety account, carried by
+    <Recidivism-Barrier Argument> in the map, not a premise here.
+  - MAP CHANGE RECORD (applied): the map edge <No-Crime-Waves Argument> +>
+    [Mandated Removal] was dropped, and the public-safety objection is now
+    modelled as a CLAIM node, [Public-Safety Objection]: Banning the box
+    would endanger public safety. (gloss: employers' safety concerns are
+    what the objection trades on), with the edge <No-Crime-Waves Argument>
+    -> [Public-Safety Objection], grounded by the declared relation below.
+    Caveat: Nunn states the objection only implicitly — his explicit
+    "Some may say" at article-3-nunn.md:19 is the ENTITLEMENT objection
+    ("asking for an entitlement and special privileges"); the
+    public-safety objection is reconstructed from the rebuttal it receives
+    ("The sky has not fallen and no new crime waves have hit"). The gist
+    needs no change: it already states (4).
+*/
+
+<No-Crime-Waves Argument> {implicit_premises: [3]}
+
+(1) Twenty-one states and 100 cities have banned the box.
+(2) In the jurisdictions that have banned the box, the sky has not fallen and no new crime waves have hit — it's just people working.
+(3) If banning the box endangered public safety, jurisdictions that have banned it would have experienced new crime waves. // implicit empirical bridge: what the fear predicts, and what the record is said not to show
+-- {"from": [1, 2, 3], "scheme": "Modus tollens (empirical refutation)"} --
+(4) [Fears Unfounded]: Fears that banning the box endangers public safety are unfounded.
+
+/* Undercutting reply (M8 review, item 9), now given its target (M7
+   consolidation follow-up): attacks the public-safety objection to banning
+   the box, not the mandate directly. The objection is reconstructed as the
+   claim [Public-Safety Objection] ("Banning the box would endanger public
+   safety") — applied to the map; see the header record. The attack `->` is declared
+   against the objection claim's descriptive core: if the ban would endanger
+   public safety, fears of that danger would be founded; (4) denies them
+   foundation, so the two are not both true. The stronger `><` (exactly one)
+   is NOT declared: "unfounded" is an epistemic verdict, and Nunn's evidence
+   (21 states, 100 cities, no observed crime waves) makes the fear
+   unsupported rather than strictly ruling the danger out. */
+[Fears Unfounded]
+  -> [Public-Safety Objection]

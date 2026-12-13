@@ -1,0 +1,61 @@
+/*
+  Logical reconstruction: <No-Exclusion-Mandate Argument>.
+  Owned by: reconstructor. Included from main.argdown (include line to be added
+  by the project-manager per task instruction); gist defined in map.argdown.
+  First premise-conclusion structure (create mode; no formalization yet).
+  Source: the mapper's deferred bridge step (map.argdown, comment under
+  [No-Post-Sentence-Exclusion Claim], M7) — the practical step from "should not
+  exclude on served convictions" to "should be barred from asking up front".
+  Corpus voices that state or enact this step:
+  - Dalton (comments-3-nunn, A-dalton-testimony, lines 601-605): excluded "due
+    to my criminal background" for things done seven years ago, clean record
+    since 2009, and concludes "I implore every state to have this box banned".
+  - Richard (comments-3-nunn, A-richard-recidivism, line 597): "Remove the box.
+    What purpose does it serve to have the formerly incarcerated ... unable to
+    obtain a decent job" — the box's only purpose is the exclusion.
+  - potemkin (comments-4-stoll, A-animus-not-data-potemkin, line 51): "With the
+    box, the hiring manager, not HR, makes the decision based on his/her own
+    biases, often discounting applicants without even looking further at
+    qualifications."
+  - Frea (comments-5-holden, A-debt-paid-frea, line 17): "They should all be
+    forced to not consider previous records" — the legal-bar form of the
+    mandate, asserted by a debt-paid voice.
+  Notes / uncertainties:
+  - Premise (2) (the up-front question's ONLY function is exclusion on
+    convictions) is the systematization the debt-paid cluster's reasoning
+    requires; it is stated in effect by Richard and potemkin and enacted by
+    Dalton's call to ban the box, but no cluster voice argues it explicitly.
+    It is contested by the map's employer-side arguments (<Legitimate-Risk
+    Argument>, <Recidivism-Screening Argument>), which attribute screening
+    functions to the question. LEAST-SURE PREMISE.
+  - Premise (3) (up-front convictions are served ones) is an implicit
+    empirical generalization; it is enacted by Dalton's and Richard's cases
+    but stated by no one.
+  - Premise (5) (prohibit the means that exists only for the forbidden end) is
+    an implicit normative bridge; no commenter states it as a principle.
+*/
+
+<No-Exclusion-Mandate Argument> {implicit_premises: [3, 5]}
+
+(1) [No-Post-Sentence-Exclusion Claim]: Employers should not exclude applicants from employment on the ground of convictions whose sentences have been served.
+(2) The conviction question on initial job applications has no function in hiring except to let employers screen applicants out on their convictions before the applicants' qualifications are considered. // Richard: "Remove the box. What purpose does it serve to have the formerly incarcerated ... unable to obtain a decent job"; potemkin: "the hiring manager ... makes the decision based on his/her own biases, often discounting applicants without even looking further at qualifications"; Dalton reports exactly this use — rejected "due to my criminal background" even after impressing HR in interview
+(3) The convictions disclosed on initial job applications are convictions whose sentences have been served: applicants apply after serving their sentences, and the up-front question does not distinguish served from unserved convictions. // implicit; enacted by Dalton ("discriminated against for things I did seven years ago", clean record since 2009) and Richard ("the formerly incarcerated")
+-- {"from": [2, 3], "scheme": "Means analysis: the up-front question operates on exactly the ground of exclusion that is impermissible"} --
+(4) The up-front conviction question's only function is to enable the exclusion of applicants on the ground of convictions whose sentences have been served — the exclusion that ought not to occur.
+(5) A hiring practice whose only function is to enable an exclusion that ought not to occur should be legally barred, not merely criticized: as long as employers remain free to use the practice, the forbidden exclusion remains in place. // implicit normative bridge (prohibition of impermissible means); asserted by no commenter as a principle, but presupposed by the leap from "should not exclude" to "have this box banned" (Dalton) and "forced to not consider" (Frea)
+-- {"from": [1, 4, 5], "scheme": "Practical syllogism: prohibit the means that exists only for the forbidden end"} --
+(6) [Mandated Removal]: Employers should be legally barred from asking about an applicant's criminal convictions on initial job applications ("ban the box").
+  +> [Mandated Removal]
+
+/* Grounding and the mapper's deferred bridge edge (M7): the claim-level edge
+   [No-Post-Sentence-Exclusion Claim] +> [Mandated Removal] does NOT hold as
+   worded and is deliberately NOT declared here — the no-exclusion claim alone
+   does not entail the mandate ("exclusion and asking are different
+   prohibitions", map.argdown M7 note). The entailment goes only through this
+   argument's bridging premises (2)-(5); the argument-level edge (6) +>
+   [Mandated Removal] is declared above, and (1) is the [No-Post-Sentence-
+   Exclusion Claim] as premise. Request to the mapper (via project-manager):
+   add <No-Exclusion-Mandate Argument> as a support of [Mandated Removal]
+   (e.g. under the [Mandated Removal] block: <+ <No-Exclusion-Mandate
+   Argument>), sourced from the debt-paid cluster's practical reasoning, and
+   resolve the M7 deferred-bridge comment accordingly. */

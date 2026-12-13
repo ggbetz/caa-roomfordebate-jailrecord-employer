@@ -1,0 +1,62 @@
+/*
+  Logical reconstruction: <Forfeiture Argument>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  First premise-conclusion structure (no formalization yet).
+  Source: comments-1-polk (S-threads-4-6-desert; spans A-desert-choice — Todd
+  Fox — and C-desert-forfeit — Rahul), comments-3-nunn (S-thread-14;
+  A-brophy-desert — Roy Brophy's desert half only; his crime-statistics first
+  sentence belongs to <Higher-Crime-Rates Argument> — and S-threads-22-25;
+  A-lynn-forfeit — Lynn). Collapsed repetition: four commenters, one argument;
+  the shared premises carry // attributions.
+  Notes/uncertainties:
+  - The bridge (2) is implicit and does the whole normative work: the sources
+    give the choice fact and the forfeiture verdict but no argument for the
+    step between them (Lynn's "that's exactly the way it should be!!" asserts
+    it). Weakest premise (flagged): read as a desert/forfeiture principle
+    (choice → responsibility → forfeiture of claims to be treated as though
+    the choice had not happened); a weaker "forfeits equal treatment" reading
+    (Lynn) would not yield the conclusion as worded.
+  - Todd Fox's hiring-failure anecdote (the second-chance hire who broke in)
+    is folded as motivational support for the bridge, not an independent
+    premise; it illustrates the risk of treating the conviction as though it
+    had not happened, not the forfeiture itself.
+  - Rahul's and Lynn's further safety/landlord remarks ("safe environment",
+    "not want to work around rapists") belong to risk-based routes and are
+    not reconstructed here.
+*/
+
+<Forfeiture Argument> {implicit_premises: [2]}
+
+(1) [Voluntary Crime Choice]: A criminal conviction results from a crime the offender voluntarily chose to commit. // shared premise: Todd Fox ("Becoming a felon is a choice"); Rahul ("don't do the crime"); Lynn ("don't do the crime in the first place"); Brophy ("no one forced him into taking a life")
+(2) [Choice-Forfeiture Bridge]: Anyone who voluntarily chose the act that brought about his situation has forfeited any claim to be treated as though that choice had not happened. // implicit desert/forfeiture bridge; asserted rather than argued by all four sources ("that's exactly the way it should be!!" — Lynn)
+-- {"from": [1, 2], "scheme": "Normative syllogism (subsumption): desert/forfeiture principle applied to the chosen crime"} --
+(3) [Desert Objection]: By committing a crime, an offender forfeited any claim to be treated as though the conviction had not happened.
+  +> [Desert Objection]
+
+/* Grounds the map edge <Forfeiture Argument> +> [Desert Objection]:
+   the conclusion is identical to the claim node, so the edge is grounded
+   directly by the argument's main inference. */
+/* No relation between [Desert Objection] and [Voluntary Asking] is declared
+   here: the forfeiture sentence does not by itself entail that employers may
+   ask up front — that step needs a normative bridge (forfeiture of claims to
+   be treated as though the conviction had not happened → no claim to have the
+   question banned / conviction concealed) which the sources do not state and
+   which belongs to the mapper to add as a claim node. */
+
+/* Mapped bridge claims (routed fix 3, M8): the mapper added [Desert-Based
+   May-Ask Claim] as the truth-apt intermediate between the forfeiture thesis
+   and [Voluntary Asking]; both steps hold as worded, so they are declared
+   here, where the forfeiture cluster lives:
+   - [Desert Objection] +> [Desert-Based May-Ask Claim]: if the offender
+     forfeited any claim to be treated as though the conviction had not
+     happened, then — since asking up front is precisely treating the
+     conviction as having happened — employers may ask because of the
+     forfeiture.
+   - [Desert-Based May-Ask Claim] +> [Voluntary Asking]: "may ask because of
+     the forfeiture" entails that employers may ask up front without a legal
+     ban (the claim's consequent). */
+[Desert Objection]
+  +> [Desert-Based May-Ask Claim]
+
+[Desert-Based May-Ask Claim]
+  +> [Voluntary Asking]

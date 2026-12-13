@@ -1,0 +1,42 @@
+---
+source: corpus/article-3-nunn.md
+---
+- kind: section
+  id: S-debate-header
+  title: Debate header (context)
+  summary: "Title, author note and the shared Debate block: the question whether a jail record should be an employer's first impression, plus a one-sentence definition of ban-the-box laws. Introductory context, not argumentation."
+  regex: '^# Ban the Box Keeps Families'
+- kind: section
+  id: S-race-justice-discrimination
+  title: Race-justice discrimination
+  summary: "The criminal justice system is fraught by racism: black men are six times as likely to be incarcerated, families lose the ability to meet basic expenses, and structural discrimination is primarily responsible for the ~67% recidivism rate among the 688,000 people released yearly. Main argument: the ban as a correction of racialized exclusion."
+  regex: '^The American criminal justice system'
+  children:
+    - kind: argument
+      id: A-race-justice
+      regex: 'The American criminal justice system.*?based on race\.'
+      labels: [Race-Justice Correction]
+    - kind: argument
+      id: A-exclusion-harms
+      regex: 'This unfair and ugly practice.*?around 67 percent\.'
+      labels: [Race-Justice Correction]
+- kind: section
+  id: S-ban-the-box-origin
+  title: Origin of the Ban the Box campaign
+  summary: "In 2003 the author co-founded All of Us or None, which started the Ban the Box campaign so formerly incarcerated people can provide for their families and fully reenter society, organizing in their own voices. Historical evidence from self-authority."
+  regex: '^In 2003, "All of Us or None"'
+- kind: section
+  id: S-entitlement-objection-refuted
+  title: Entitlement objection and no crime waves
+  summary: "To the charge that formerly incarcerated people ask for an entitlement or special privileges, the author answers that they should have access to what their tax dollars support: 21 states and 100 cities have banned the box with no crime waves, and public safety comes from food, clothing and shelter. Anticipated objection plus refutation."
+  regex: '^Some may say that formerly'
+  children:
+    - kind: argument
+      id: A-no-crime-waves
+      regex: 'Twenty-one states and 100 cities have banned the box.*?it''s just people working\.'
+      labels: [No-Crime-Waves Argument]
+- kind: section
+  id: S-larger-vision
+  title: The larger vision beyond employment
+  summary: "Beyond employment applications, the vision extends to rental applications, insurance, student loans, housing, college admissions, public benefits and voting rights, toward health care, family access, education and economic stability for marginalized black and brown communities. Extension of the argument beyond employment. The Source block that closes the document is folded in here."
+  regex: '^As thrilled as I am'

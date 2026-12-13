@@ -1,0 +1,38 @@
+---
+source: corpus/article-5-holden.md
+---
+- kind: section
+  id: S-debate-header
+  title: Debate header (context)
+  summary: "Title, author note and the shared Debate block: the question whether a jail record should be an employer's first impression, plus a one-sentence definition of ban-the-box laws. Introductory context, not argumentation."
+  regex: '^# Employers Should Decide'
+- kind: section
+  id: S-recidivism-barrier
+  title: Jobs prevent recidivism
+  summary: "Having a job prevents people from getting caught up in the criminal justice system in the first place and keeps those who served their time from returning; thousands of government-imposed collateral consequences block employment and housing, which leads to recidivism, while communities are safer when people work. Supporting argument for removing barriers."
+  regex: '^Having a job is a major factor'
+  children:
+    - kind: argument
+      id: A-recidivism-barrier
+      regex: 'Having a job is a major factor.*?recidivism is reduced\.'
+      labels: [Recidivism-Barrier Argument, Employment-Barrier Argument]
+- kind: section
+  id: S-fairness-first-screen
+  title: Unfairness of first-screen rejection
+  summary: "Capable, qualified individuals should not be rejected at the very beginning of the hiring process; considering all factors in context is fairer to those seeking redemption and makes business sense, especially since an estimated 70 million adults (one in three) have some type of criminal record and the criminal justice system is imperfect. Argument from fairness and commercial self-interest."
+  regex: '^Capable and qualified individuals'
+- kind: section
+  id: S-voluntariness
+  title: Voluntary ban, no mandate
+  summary: "Banning the box has worked well at Koch Industries and removes barriers to opportunity, so other employers should consider it — but the decision should be free from government influence or mandate and made by each employer based on the specifics of its business. Main thesis: endorse the practice, reject the government mandate. The Source block that closes the document is folded in here."
+  regex: '^Banning the box has worked well'
+  children:
+    - kind: argument
+      id: A-voluntariness
+      regex: 'Banning the box has worked well for Koch Industries.*?keep our communities safer\.'
+      labels: [Voluntariness Argument]
+      supports: [C-voluntariness-claim]
+    - kind: claim
+      id: C-voluntariness-claim
+      regex: 'Ultimately, the decision to ban the box should only be made by the employer based on the specifics of its business\.'
+      labels: [Voluntariness Claim]

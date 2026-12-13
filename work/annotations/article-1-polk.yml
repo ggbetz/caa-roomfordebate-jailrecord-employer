@@ -1,0 +1,37 @@
+---
+source: corpus/article-1-polk.md
+---
+- kind: section
+  id: S-debate-header
+  title: Debate header (context)
+  summary: "Title, author note and the shared Debate block: the question whether a jail record should be an employer's first impression, plus a one-sentence definition of ban-the-box laws. Introductory context, not argumentation."
+  regex: '^# San Francisco Gives All a Fair Chance at Jobs, Housing'
+- kind: section
+  id: S-animus-not-data
+  title: Animus, not data
+  summary: "Terms like 'ex-con' and 'addict' dehumanize people and block thoughtful examination; decisions based on animus rather than factual data have devastating social and economic impacts, particularly for African-American families. Framing move that sets up the discrimination thesis."
+  regex: '^Too often terms like'
+  children:
+    - kind: argument
+      id: A-animus-not-data
+      regex: 'Too often terms like.*?particularly for African-Americans\.'
+      labels: [Animus-not-Data Argument]
+- kind: section
+  id: S-scale-of-records
+  title: Scale of records and discriminatory enforcement
+  summary: "An estimated 70 million US adults (nearly one in three) have an arrest or conviction record, and the San Francisco Human Rights Commission's trainings and hearings show deeply rooted biases persist even among well-intentioned providers. San Francisco's own War-on-Drugs-era enforcement proved systematically discriminatory. Historical and factual evidence for the discrimination thesis."
+  regex: '^An estimated 70 million people'
+  children:
+    - kind: argument
+      id: A-deep-rooted-biases
+      regex: 'Although it''s common to have a record.*?people with prior convictions\.'
+      labels: [Animus-not-Data Argument]
+    - kind: argument
+      id: A-sf-discriminatory-enforcement
+      regex: 'Like many U\.S\. cities.*?detrimental to public safety\.'
+      labels: [Animus-not-Data Argument]
+- kind: section
+  id: S-fair-chance-ordinance
+  title: The Fair Chance Ordinance as corrective
+  summary: "San Francisco's 2014 Fair Chance Ordinance requires individualized assessment instead of outright denial based on the box, in both housing and employment, backed by outreach to housing providers and disproportionately impacted communities. Main argument: the regulation as a corrective extending the city's equal-opportunity policy. The Source block that closes the document is folded in here."
+  regex: '^The city is now working'

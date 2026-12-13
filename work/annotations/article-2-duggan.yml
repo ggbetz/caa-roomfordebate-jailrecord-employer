@@ -1,0 +1,37 @@
+---
+source: corpus/article-2-duggan.md
+---
+- kind: section
+  id: S-debate-header
+  title: Debate header (context)
+  summary: "Title, author note and the shared Debate block: the question whether a jail record should be an employer's first impression, plus a one-sentence definition of ban-the-box laws. Introductory context, not argumentation."
+  regex: '^# Ban the Box Ignores Employers'
+- kind: section
+  id: S-small-business-reality
+  title: Small-business hiring reality
+  summary: "Small-business owners do all hiring themselves amid scarce qualified workers, and are willing to give people with a criminal past a second chance — but want that conversation long before a job offer. Introductory remark grounding the author's goodwill and the costs at stake."
+  regex: '^One of the biggest struggles'
+- kind: section
+  id: S-wasted-effort-and-legitimate-risk
+  title: Wasted effort and legitimate-risk jobs
+  summary: "Ban-the-box laws defer the record conversation until after a costly hiring process, so lost time is lost income for thin-margin firms (the Wasted-Effort Objection); and some businesses such as home health care and janitorial services cannot take the risk, since one worker's actions can end the firm. Main objection plus a supporting consideration. The two moves share one paragraph and are marked as a single section here."
+  regex: '^Ban the box laws make it harder'
+  children:
+    - kind: argument
+      id: A-wasted-effort
+      regex: 'Ban the box laws make it harder.*?going down the wrong road\.'
+      labels: [Wasted-Effort Argument]
+    - kind: argument
+      id: A-legitimate-risk
+      regex: 'Not every business can take a risk.*?the end of the business\.'
+      labels: [Legitimate-Risk Argument]
+- kind: section
+  id: S-conclusion-information-at-beginning
+  title: "Conclusion: information at the beginning"
+  summary: "Blanket ban-the-box laws ignore that small-business owners may have a legitimate reason to learn about a criminal record sooner rather than later; employees are like a second family, so owners should be allowed to get important information at the beginning of the hiring process. Recapitulation of the main claim. The Source block that closes the document is folded in here."
+  regex: '^Blanket ban-the-box laws fail'
+  children:
+    - kind: argument
+      id: A-second-family-care
+      regex: 'Owners of small firms often describe.*?beginning of the hiring process\.'
+      labels: [Legitimate-Risk Argument]

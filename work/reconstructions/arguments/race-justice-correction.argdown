@@ -1,0 +1,60 @@
+/*
+  Logical reconstruction: <Race-Justice Correction>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  First premise-conclusion structure (pilot, M4; no formalization yet).
+  M6 batch-1 revision: the discriminatory-enforcement step is now an explicit,
+  titled premise (2) [Discriminatory Enforcement], so the comment-stage edges
+  [Crime-Rate Explanation] -> <Race-Justice Correction> and
+  <Biased-Enforcement Reply> +> <Race-Justice Correction> can ground against it.
+  Source: article-3-nunn (S-race-justice-discrimination; spans A-race-justice,
+  A-exclusion-harms), with comment repetitions collapsed by the mapper
+  (A-race-justice-disproportion, A-arrest-disparity).
+  Notes:
+  - Premise (2) is implicit: it is the explanatory reading of (1) — the racism
+    the system is described as fraught by is what produces the disparities —
+    which the text asserts in one breath rather than argues.
+  - Uncertain generalizations: the "six times as likely" lifetime-incarceration
+    figure and the exclusion harms (two-thirds of families with incarceration
+    costs losing the ability to meet basic living expenses) are asserted
+    without sources; premise (3) additionally assumes that conviction
+    histories — and employers' assumptions of them — track these
+    criminal-justice disparities.
+  - Bridge from the correction claim to the specific mandate (6): "civil-rights
+    correction" is the gist's phrase, not Nunn's; he calls the practice
+    "unfair and ugly" and frames the campaign as giving formerly incarcerated
+    people "a better chance at getting a job", so the unpacking of the
+    correction into this specific legal bar is the reconstruction's.
+  - Implicit normative bridge (7): Nunn never states that legal measures
+    correcting unfair, racially discriminatory exclusion should be enacted;
+    the step from "the ban corrects discriminatory exclusion" to the mandate
+    is the reconstruction's.
+  - Recidivism echo (aggregated under this node per mapper decision): the
+    A-exclusion-harms span also claims that structural discrimination is
+    primarily responsible for the ~67% national recidivism rate among the
+    ~688,000 people released from prison yearly; it stays folded under this
+    node and is not built into the premise chain here.
+*/
+
+<Race-Justice Correction> {implicit_premises: [2, 4, 6, 7]}
+
+(1) [Racial Disparities]: The American criminal justice system has been and continues to be fraught by racism: people of color in general, and black people in particular, are stopped, detained, questioned, arrested, convicted and sentenced more often than whites, and black men are six times as likely as white men to be incarcerated during their lifetime.
+(2) [Discriminatory Enforcement]: Black men's disproportionate arrest, conviction and incarceration result from racially discriminatory enforcement. // implicit: the explanatory reading of (1)
+(3) Because of this racially discriminatory enforcement, an up-front conviction question excludes black applicants from employment disproportionately: black men have, or are assumed to have, a conviction history based on race, so they are unable to fairly compete for employment when the question is asked, and the exclusion keeps entire families and communities mired in poverty. // condenses Nunn's explicit statements ("This means that we are unable to fairly compete for employment because of a conviction history or the assumption of having one, based on race"; "this unfair and ugly practice ... keeps entire families and communities mired in poverty"), adding the link from his statistics to the application question
+(4) A legal change that removes a practice producing unfair, racially discriminatory exclusion is a civil-rights correction of that exclusion. // implicit scheme bridge
+-- {"from": [1, 2, 3, 4], "scheme": "Normative subsumption (civil-rights correction)"} --
+(5) [Civil-Rights Correction]: Banning the box is a civil-rights correction of discriminatory exclusion.
+(6) Banning the box is a legal measure, and the exclusion it corrects is the unfair, racially discriminatory exclusion described above. // implicit bridge from the correction claim to the specific mandate; see header note
+(7) Legal measures that correct unfair, racially discriminatory exclusion should be enacted. // implicit normative bridge; see header note
+-- {"from": [5, 6, 7], "scheme": "Normative subsumption"} --
+(8) [Mandated Removal]: Employers should be legally barred from asking about an applicant's criminal convictions on initial job applications ("ban the box").
+  +> [Mandated Removal]
+
+/* Grounds the map edge [Crime-Rate Explanation] -> <Race-Justice Correction>:
+   the claim says black men's disproportionate incarceration reflects higher
+   rates of offending rather than racially discriminatory enforcement; that is
+   not both true with premise (2) [Discriminatory Enforcement], which makes
+   discriminatory enforcement the explanation of the disparity. (A full
+   contradiction >< is also defensible on an exclusive reading of "rather
+   than"; the weaker relation is declared.) */
+[Crime-Rate Explanation]
+  -> [Discriminatory Enforcement]

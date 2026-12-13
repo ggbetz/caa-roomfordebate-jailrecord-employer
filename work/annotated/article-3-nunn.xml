@@ -1,0 +1,30 @@
+<xa:annotation xmlns:xa="urn:annotation:scheme:xa"><xa:section id="S-debate-header" title="Debate header (context)" summary="Title, author note and the shared Debate block: the question whether a jail record should be an employer's first impression, plus a one-sentence definition of ban-the-box laws. Introductory context, not argumentation."># Ban the Box Keeps Families and Communities Together
+
+*Dorsey Nunn. Dorsey Nunn is a co-founder of "All of Us or None" and the executive director of Legal Services for Prisoners with Children. He was formerly incarcerated. New York Times, Room for Debate, 2016-04-13.*
+
+## Debate
+
+Should a Jail Record Be an Employer's First Impression?
+
+"Ban the box" laws prevent employers and others from asking on applications whether someone has been convicted of a crime.
+
+## Article
+
+</xa:section><xa:section id="S-race-justice-discrimination" title="Race-justice discrimination" summary="The criminal justice system is fraught by racism: black men are six times as likely to be incarcerated, families lose the ability to meet basic expenses, and structural discrimination is primarily responsible for the ~67% recidivism rate among the 688,000 people released yearly. Main argument: the ban as a correction of racialized exclusion."><xa:argument id="A-race-justice" sourceLine="13" labels='["Race-Justice Correction"]'>The American criminal justice system has been and continues to be fraught by racism. People of color in general and black people in particular are being stopped, detained, questioned, arrested, convicted and sentenced more often than whites. Black men are six times as likely as white men to be incarcerated during their lifetime. This means that we are unable to fairly compete for employment because of a conviction history or the assumption of having one, based on race.</xa:argument>
+
+<xa:argument id="A-exclusion-harms" sourceLine="15" labels='["Race-Justice Correction"]'>This unfair and ugly practice also functions to keep entire families and communities mired in poverty. Two-thirds of all families struggling with the costs of incarceration - court fees, support for their loved one and calls and visits - lose the ability to meet their family's basic living expenses as a result. Each year around 688,000 people are released from prison, and we know firsthand that structural discrimination is primarily responsible for a shameful national recidivism rate of around 67 percent.</xa:argument>
+
+</xa:section><xa:section id="S-ban-the-box-origin" title="Origin of the Ban the Box campaign" summary="In 2003 the author co-founded All of Us or None, which started the Ban the Box campaign so formerly incarcerated people can provide for their families and fully reenter society, organizing in their own voices. Historical evidence from self-authority.">In 2003, "All of Us or None", an organization I co-founded, started the "Ban the Box" campaign to give formerly incarcerated people a better chance at getting a job - so we can provide for ourselves and our families, and fully reenter society. Most important, we have harnessed the power of the community of millions of formerly incarcerated people to organize for ourselves, to speak in our own voices, and make demands on the system.
+
+</xa:section><xa:section id="S-entitlement-objection-refuted" title="Entitlement objection and no crime waves" summary="To the charge that formerly incarcerated people ask for an entitlement or special privileges, the author answers that they should have access to what their tax dollars support: 21 states and 100 cities have banned the box with no crime waves, and public safety comes from food, clothing and shelter. Anticipated objection plus refutation.">Some may say that formerly incarcerated people are asking for an entitlement and special privileges. To them I say that we should have access to everything that our tax dollars support. <xa:argument id="A-no-crime-waves" sourceLine="19" labels='["No-Crime-Waves Argument"]'>Twenty-one states and 100 cities have banned the box. The sky has not fallen and no new crime waves have hit - it's just people working.</xa:argument> What really produces public safety is food, clothing and shelter.
+
+</xa:section><xa:section id="S-larger-vision" title="The larger vision beyond employment" summary="Beyond employment applications, the vision extends to rental applications, insurance, student loans, housing, college admissions, public benefits and voting rights, toward health care, family access, education and economic stability for marginalized black and brown communities. Extension of the argument beyond employment. The Source block that closes the document is folded in here.">As thrilled as I am with the success of the "ban the box" movement for employment applications, it's important to know that our vision has always been larger. There are many other forms that ask about conviction history - rental applications, insurance, student loans and housing, college admissions, public benefits and voting rights.
+
+So next time you hear the term ban the box, please also think about health care for children. Think about people having access to their families and to educational opportunities. And think about the tremendous need for economic stability in marginalized black and brown communities - in addition to jobs.
+
+## Source
+
+Original article: http://www.nytimes.com/roomfordebate/2016/04/13/should-a-jail-record-be-an-employers-first-impression/ban-the-box-keeps-families-and-communities-together
+
+Downloaded on 2026-12-13 from: https://raw.githubusercontent.com/habernal/argument-reasoning-comprehension-task/refs/heads/master/roomfordebate/raw-data-room-for-debate-2010-2016-polar-questions/room-for-debate-2010-2016-debates-with-polar-questions.xml
+</xa:section></xa:annotation>

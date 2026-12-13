@@ -1,0 +1,18 @@
+/*
+  Logical reconstruction: <Animus-not-Data Argument>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  First premise-conclusion structure (pilot, M4; no formalization yet).
+  Source: article-1-polk (S-animus-not-data, S-scale-of-records, S-fair-chance-ordinance).
+  Note: Polk argues for San Francisco's Fair Chance Ordinance (housing and
+  employment); the map gist extends this to the general mandate conclusion.
+*/
+
+<Animus-not-Data Argument> {implicit_premises: [2, 4]}
+
+(1) Decisions based on animus rather than on factual data about individuals have devastating social and economic impacts, particularly for African-American families.
+(2) Deeply rooted biases against people with criminal records persist even among well-intentioned decision-makers, so an up-front conviction question leads to screening on animus and stereotypes rather than on individualized facts about the applicant. // implicit bridge; supported by the Human Rights Commission's trainings and investigations and by San Francisco's record of systematically discriminatory enforcement
+(3) An up-front conviction question can be replaced by an individualized assessment of each applicant's background, as under San Francisco's Fair Chance Ordinance.
+(4) Hiring practices that rest on animus rather than on facts about individuals, where a factual individualized alternative is available, should be legally barred. // implicit normative principle
+-- {"from": [1, 2, 3, 4], "scheme": "Normative subsumption"} --
+(5) [Mandated Removal]: Employers should be legally barred from asking about an applicant's criminal convictions on initial job applications ("ban the box").
+  +> [Mandated Removal]

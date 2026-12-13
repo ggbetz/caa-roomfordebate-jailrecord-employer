@@ -1,0 +1,22 @@
+---
+source: corpus/comments-2-duggan.md
+---
+- kind: section
+  id: S-document-header
+  title: Document header (context)
+  summary: "The h1 heading naming the article these comments respond to. Context only; the substantive section is Thread 1."
+  regex: '^# Comments on "Ban the Box Ignores'
+- kind: section
+  id: S-thread-1-trade-off
+  title: Thread 1 — the trade-off stated
+  summary: "sdavidc9 states the core dilemma ambivalently: job scarcity burdens the convicted, yet excluding them breeds recidivism, while a 'squeaky hinges' policy rewards lawbreaking for short-run cheapness. An ambivalent formulation of the dilemma rather than a one-sided position."
+  regex: '^## Thread 1: sdavidc9'
+  children:
+    - kind: argument
+      id: A-employment-barrier-scarcity
+      regex: 'As long as jobs are scarce.*?go straight and have successful lives\.'
+      labels: [Employment-Barrier Argument]
+    - kind: argument
+      id: A-recidivism-barrier-scarcity
+      regex: 'On the other hand, those with criminal records.*?are less likely\.'
+      labels: [Recidivism-Barrier Argument]

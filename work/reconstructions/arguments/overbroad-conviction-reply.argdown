@@ -1,0 +1,52 @@
+/*
+  Logical reconstruction: <Overbroad-Conviction Reply>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  First premise-conclusion structure (create mode; no formalization yet).
+  Source: comments-5-holden (A-overbroad-conviction-reply, lines 33-33); comments-3-nunn
+  (A-drug-conviction-disproportion, lines 377-377 — one span shared with
+  <Biased-Enforcement Reply>, whose reconstruction uses its biased-enforcement half;
+  this file reconstructs the overbroad-conviction half).
+  Notes / uncertainties:
+  - Two voices make one point by different routes: James's overbroad-label example
+    (public urination counts as a sex offence) and LittleEiffel's minor-crimes
+    generality ("the vast majority of criminal convictions are for minor crimes").
+    The gist merges them into one intermediate conclusion (4).
+  - James's closing "at the very least, a person should have an opportunity to be
+    heard out" is a process demand that does no inferential work for the risk point;
+    folded (not reconstructed).
+  - LittleEiffel's desert tail ("they also did the time ... let them get jobs")
+    belongs to <Debt-Paid Argument>'s territory; not reconstructed here.
+  - Premises (3) and (5) are the implicit bridging principles; no speaker states them.
+  - Grounding (least-sure element of the file): the conclusion is declared contrary
+    (`->`, not both true) to [Felony-Record Risk Untakeable], the newly titled
+    premise (1) of <Legitimate-Risk Argument>. (1) treats employing someone with a
+    felony record as such as the untakeable risk — its own wording locates the risk
+    in "the actions of one worker", which the record is supposed to mark. The reply
+    denies that the record marks that risk. A zero-tolerance reading of (1) ("we
+    cannot afford even an unreliable risk") would be compatible with the reply, so
+    the stronger contradictory (><) is NOT declared — same restraint as in
+    <Debt-Paid Argument>'s grounding.
+*/
+
+<Overbroad-Conviction Reply> {implicit_premises: [3, 5]}
+
+(1) The vast majority of criminal convictions are for minor crimes. // LittleEiffel
+(2) Some criminal-justice labels reach trivial conduct far beyond what the label suggests: if you have to pee and there is no bathroom, it is a sex offence if you get caught doing it outside (even in the woods). // James
+(3) An offense that is minor, or that falls under a criminal label far broader than the conduct that made it criminal, is unrelated to job-related risk: committing it does not show that the offender endangers a job. // implicit bridging principle: neither the triviality of the offense nor mere label-overreach indicates danger on the job
+-- {"from": [1, 2, 3], "scheme": "Inductive subsumption (statistical): minor offenses and label-overreach cases are unrelated to job-related risk, and they account for many convictions — the vast majority are minor, and overbroad labels sweep in trivial conduct"} --
+(4) Many convictions are for minor or overbroad offenses unrelated to job-related risk.
+(5) If many convictions are for offenses unrelated to job-related risk, then a conviction is not a reliable indicator that an applicant endangers the job. // implicit bridging principle: a marker whose entries mostly do not track the risk does not reliably indicate the risk
+-- {"from": [4, 5], "scheme": "Statistical reliability: a marker that mostly marks risk-free cases is not a reliable indicator of the risk"} --
+(6) [Conviction Not a Reliable Risk Indicator]: A conviction is not a reliable indicator that an applicant endangers the job.
+
+/* Grounds the map edge <Overbroad-Conviction Reply> -> <Legitimate-Risk Argument>
+   (attack): (6) is contrary to the target's premise (1), now titled [Felony-Record
+   Risk Untakeable]. If employing someone with a felony record as such is an
+   untakeable risk for reputation-fragile businesses — the record itself marking the
+   worker-action risk that "could mean the end of the business" — then a conviction
+   is a reliable indicator that the applicant endangers the job; (6) denies exactly
+   that. Not both true, hence `->`; not exactly-one-true, hence not `><` (James
+   explicitly concedes "those instances would be best avoided", and a zero-tolerance
+   reading of (1) survives the reply). */
+[Conviction Not a Reliable Risk Indicator]
+  -> [Felony-Record Risk Untakeable]

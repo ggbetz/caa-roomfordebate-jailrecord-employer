@@ -1,0 +1,114 @@
+/*
+  Logical reconstruction: <Alternative-Remedies Argument>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  First premise-conclusion structure (batch 2, M4; SMT-LIB formalization added M5).
+  Source: article-4-stoll (S-barriers-concession, S-alternative-remedies;
+  spans A-records-accuracy, A-alternative-remedies).
+  Notes:
+  - Two explicit conclusions in the text: "criminal information boxes
+    should not be banned entirely" (11) and the list of alternative
+    regulations (9). (9) is the justification for (11); both are kept.
+  - M5 validity revision: the defeasible best-means inference (1)–(6)→(7)
+    was invalid. Decision (reported): made the inference deductive via
+    bridges rather than documenting it as irreducibly defeasible —
+    (6) [Remedies-Match Bridge] states the problem–remedy match (each
+    stated remedy addresses one of the underlying problems), yielding
+    (7) [Direct Address]; (8) lifts the best-means thought to the general
+    principle that regulations addressing the underlying problems directly
+    should be enacted. The match premise (6) is the reconstruction's
+    synthesis: the text lists the remedies separately and never states
+    "these address the underlying problems".
+  - Hedge tension: (11) says "should not be banned ENTIRELY", while the
+    bridge (12) reaches [Voluntary Asking] ("without ANY legal ban"). The
+    step is the reconstruction's, not Stoll's wording; a weaker bridge
+    would leave the map edge ungrounded. Flagged as the premise I am
+    least sure of.
+  - Hedge bridge made explicit (M8 review, item 8): Stoll's conclusion is
+    only "not banned entirely" (article-4-stoll.md:25); intermediate
+    options — a ban until the interview stage, partial bans limited to
+    sensitive jobs — are compatible with it and are ignored by the text.
+    Decision: the conclusion (11)/(13) is kept as worded (weakening it
+    would unground the map edge to [Voluntary Asking]); the bridge (12)
+    is flagged instead as an instance of the "not entirely" → "not at
+    all" gap. The bridge holds only if the up-front question is taken to
+    be the thing "banned entirely" refers to — the reconstruction's
+    charitable reading, not Stoll's wording.
+*/
+
+<Alternative-Remedies Argument> {implicit_premises: [6, 8, 10, 12]}
+
+(1) Those leaving prison — sometimes after only a nonviolent drug conviction — already face very serious barriers to employment, leading them to withdraw from the workforce, commit crimes again and return to prison, all at great public cost.
+{
+  formula: "serious_barriers"
+  declarations:
+    "(declare-const serious_barriers Bool)": "prison leavers face very serious employment barriers, leading them to withdraw from the workforce, commit crimes again and return to prison, all at great public cost"
+}
+(2) An effective way to enhance employment of those with records is to review federal, state and local laws and procedures that restrict employment of ex-offenders in various occupations, and eliminate those that might be unnecessary or too punitive.
+{
+  formula: "review_bars_effective"
+  declarations:
+    "(declare-const review_bars_effective Bool)": "reviewing and eliminating unnecessary or too-punitive laws and procedures that restrict employment of ex-offenders is an effective way to enhance employment of those with records"
+}
+(3) Enhancing antidiscrimination efforts for offenders is required: federal equal employment opportunity law requires that offender history only be considered when it is directly relevant to the job, though this condition often is not rigorously enforced.
+{
+  formula: "enforce_job_relevance_required"
+  declarations:
+    "(declare-const enforce_job_relevance_required Bool)": "rigorous enforcement of the job-relevance requirement for considering offender history is required"
+}
+(4) Policies that indemnify employers against the risk of hiring ex-offenders would improve employers' incentives to hire such applicants, and should be included as well.
+{
+  formula: "indemnification_improves_incentives"
+  declarations:
+    "(declare-const indemnification_improves_incentives Bool)": "policies indemnifying employers against the risk of hiring ex-offenders would improve employers' incentives to hire such applicants and should be included"
+}
+(5) We need appropriate protections and controls over the availability of criminal records, such as enhanced regulation to ensure the accuracy of records.
+{
+  formula: "record_controls_needed"
+  declarations:
+    "(declare-const record_controls_needed Bool)": "appropriate protections and controls over the availability of criminal records, such as enhanced regulation to ensure the accuracy of records, are needed"
+}
+(6) [Remedies-Match Bridge]: The regulations listed address the underlying problems one by one: reviewing and eliminating unnecessary occupational bars addresses the employment barriers, rigorous enforcement of the job-relevance requirement addresses the requirement's non-enforcement, employer indemnification addresses employers' hiring-risk aversion, and record-accuracy regulation addresses record inaccuracy. // implicit bridge (problem–remedy match); the text lists the remedies but never states the match
+{
+  formula: "(=> (and serious_barriers review_bars_effective enforce_job_relevance_required indemnification_improves_incentives record_controls_needed) alternatives_address_directly)"
+  declarations:
+    "(declare-const alternatives_address_directly Bool)": "the underlying problems are addressed directly by these alternative regulations, not by removing the conviction question from initial job applications"
+}
+-- {"from": [1, 2, 3, 4, 5, 6], "scheme": "Composition: each stated remedy addresses one of the underlying problems the text names"} --
+(7) [Direct Address]: The underlying problems — employment barriers for people with records, unenforced job-relevance requirements, employers' hiring-risk aversion and record inaccuracy — are addressed directly by these alternative regulations, not by removing the conviction question from initial job applications.
+{
+  formula: "alternatives_address_directly"
+}
+(8) [Direct-Remedies Bridge]: Regulations that address the underlying problems directly should be enacted. // implicit general normative bridge; lifts the best-means thought: prefer the measure that addresses the problem directly
+{
+  formula: "(=> alternatives_address_directly enact_alternatives)"
+  declarations:
+    "(declare-const enact_alternatives Bool)": "record-accuracy regulation, review and elimination of unnecessary occupational bars, rigorous enforcement of job-relevance requirements and employer indemnification should be enacted"
+}
+-- {"from": [7, 8], "scheme": "Practical inference (normative means–end)"} --
+(9) [Alternative Regulations]: Record-accuracy regulation, review and elimination of unnecessary occupational bars, rigorous enforcement of job-relevance requirements and employer indemnification should be enacted.
+{
+  formula: "enact_alternatives"
+}
+(10) If the alternative regulations should be enacted because they address the underlying problems directly, criminal information boxes should not be banned entirely. // implicit link to Stoll's explicit conclusion
+{
+  formula: "(=> enact_alternatives (not ban_boxes))"
+  declarations:
+    "(declare-const ban_boxes Bool)": "criminal information boxes should be banned entirely"
+}
+-- {"from": [9, 10], "scheme": "Modus ponens"} --
+(11) [No Ban]: Criminal information boxes should not be banned entirely.
+{
+  formula: "(not ban_boxes)"
+}
+(12) If criminal information boxes should not be banned entirely, employers may ask about an applicant's criminal convictions up front, without any legal ban on the question. // implicit normative bridge; HEDGE FLAG (M8 review): Stoll concludes only "not banned entirely" (article-4-stoll.md:25) — intermediate options (ban until interview, partial bans) are ignored; the step from "not entirely" to "not at all" is the reconstruction's, see header note
+{
+  formula: "(=> (not ban_boxes) voluntary_asking)"
+  declarations:
+    "(declare-const voluntary_asking Bool)": "employers may ask about an applicant's criminal convictions up front, without any legal ban on the question"
+}
+-- {"from": [11, 12], "scheme": "Normative subsumption"} --
+(13) [Voluntary Asking]: Employers may ask about an applicant's criminal convictions up front, without any legal ban on the question.
+{
+  formula: "voluntary_asking"
+}
+  +> [Voluntary Asking]

@@ -1,0 +1,41 @@
+/*
+  Logical reconstruction: <Disclosure-Right Argument>.
+  Owned by: reconstructor. Gist defined in map.argdown.
+  First premise-conclusion structure (create mode; no formalization yet).
+  Source: comments-3-nunn (A-disclosure-right, lines 343-345), John A.
+  Exnicios, thread 10; rights-based route.
+  Notes / uncertainties:
+  - Exnicios states the information right directly ("To deny relevant and
+    important information to the employer is a denial of a right of the
+    employer") and the no-concealment side only for the government ("the
+    government has no right to conceal that history from a prospective
+    employer"). The applicant-side of premise (4) is the map gist's reading
+    (the history is public once committed); the text only implies it.
+  - Premise (3) is the least sure: the text never states that criminal
+    history is "relevant and important information"; it moves straight from
+    the information right to the criminal-history case.
+  - The bridge from a right to information no one may withhold to an
+    entitlement to ask for and receive full disclosure is the unstated scheme
+    of the single inference (noted in the separator's scheme); it is not a
+    separate implicit premise, so it is not listed in implicit_premises (the
+    conclusion itself must not be listed).
+*/
+
+<Disclosure-Right Argument> {implicit_premises: [3]}
+
+(1) It is the right of an employer to be able to choose the best available employee for his business. // Exnicios: "It is the right of an employer to be able to chose the best available employee for his business."
+(2) To deny an employer relevant and important information is a denial of a right of the employer. // Exnicios: "To deny relevant and important information to the employer is a denial of a right of the employer."
+(3) An applicant's criminal history is relevant and important information for choosing the best available employee. // implicit: the text applies the information right directly to the criminal-history case without stating this fit
+(4) Neither the applicant nor the government has a right to conceal the applicant's criminal history from a prospective employer. // Exnicios: "If you commit a crime that becomes part of your history, the government has no right to conceal that history from a prospective employer"; the applicant-side is the map gist's reading of the same passage
+-- {"from": [1, 2, 3, 4], "scheme": "Rights-based entailment: information the employer has a right to, and that no one may withhold from him, is information he is entitled to ask for and receive in full"} --
+(5) [Employer Disclosure Right]: An employer is entitled to ask for and receive full disclosure of an applicant's criminal history.
+  +> [Employer Disclosure Right]
+
+/* Grounds the map edge [Employer Disclosure Right] +> [Voluntary Asking]
+   (declared once here, not in the Safety-Disclosure Argument's file): if an
+   employer is entitled to ask for and receive full disclosure, a legal ban
+   on asking up front would infringe that entitlement, so employers may ask
+   about an applicant's criminal convictions up front without any legal ban
+   on the question. */
+[Employer Disclosure Right]
+  +> [Voluntary Asking]

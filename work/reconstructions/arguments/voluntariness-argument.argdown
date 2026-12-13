@@ -1,0 +1,29 @@
+/*
+  Logical reconstruction: <Voluntariness Argument>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  First premise-conclusion structure (pilot, M4; no formalization yet).
+  Source: article-5-holden (S-voluntariness; spans A-voluntariness, C-voluntariness-claim).
+  Note: Holden asserts the no-mandate part rather than arguing for it; the
+  implicit bridge (3) generalizes from Koch's voluntary success to employer
+  autonomy. The text never says why voluntary success rules out a mandate —
+  all it offers is "Other employers should consider doing the same". The step
+  from "one large employer succeeded voluntarily" to "each employer should
+  decide" is also an uncertain generalization (n = 1, self-reported).
+*/
+
+<Voluntariness Argument> {implicit_premises: [3]}
+
+(1) Banning the box has worked well for Koch Industries, a large employer that adopted it on its own initiative, and has led to the hiring of individuals who are productive and dedicated employees.
+(2) Banning the box is a proven way to remove barriers to opportunity for all Americans, help people improve their lives and keep our communities safer. // on this basis Holden adds: "Other employers should consider doing the same"
+(3) A hiring practice that has worked well when employers adopted it on their own initiative and that benefits others should remain for each employer to decide, based on the specifics of its business, free from government influence or mandate. // implicit normative bridge: from "Koch succeeded voluntarily" to "each employer should decide"; asserted, not argued, in the text
+-- {"from": [1, 2, 3], "scheme": "Normative subsumption"} --
+(4) [Voluntariness Claim]: Banning the box should be each employer's own decision, not a government mandate.
+  +> [Voluntariness Claim]
+
+/* Grounds the map edge [Voluntariness Claim] +> [Voluntary Asking]:
+   if banning the box is each employer's own decision rather than a government
+   mandate, there is no legal ban on the up-front question, so employers may
+   ask about convictions up front (normative-to-normative: no mandate = no
+   legal ban on asking). */
+[Voluntariness Claim]
+  +> [Voluntary Asking]

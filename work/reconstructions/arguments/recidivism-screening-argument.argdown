@@ -1,0 +1,49 @@
+/*
+  Logical reconstruction: <Recidivism-Screening Argument>.
+  Owned by: reconstructor. Gist defined in map.argdown.
+  First premise-conclusion structure (create mode; no formalization yet).
+  Source: comments-1-polk (A-recidivism-screening-bjs, lines 167-169); Shar.
+  comments-3-nunn (A-hgny-recidivism-data, lines 239-245); HGNY.
+  Notes / uncertainties:
+  - Premise (2) is the least sure: Shar states the per-offender reading
+    explicitly ("someone who is a criminal is highly likely to continue to be
+    a criminal"); HGNY only says "Given these high rates of recidivism" — the
+    indicator reading is attributed to him charitably. Both statistics are
+    about released prisoners; the reconstruction applies them to applicants
+    with convictions generally (systematic, not exegetically exact).
+  - Premise (4) is the unstated normative bridge; neither author argues for
+    it (Shar: knowingly accepted risk is a "fair choice", being uninformed is
+    being "wide open to victimization"; HGNY: employers "should have the
+    right to know").
+  - HGNY's concessions (treatment instead of jail for minor offenses;
+    investment against poverty and joblessness; "we all have to live with our
+    biographies") are acknowledged but not reconstructed: he treats them as
+    insufficient against the right to know.
+  - Mapper's undercut question (same data as <Recidivism-Barrier Argument>,
+    read oppositely): resolved by the M8 review, item 10 decision below —
+    reconstructed here as support of [Voluntary Asking] only, no attack edge.
+  - Position on the open question (M8 review, item 10) — whether this
+    argument also attacks <Recidivism-Barrier Argument> (map.argdown
+    comment block): recommendation NO attack edge. The two arguments do
+    not contradict each other's premises: <Recidivism-Barrier Argument>
+    claims employment reduces reoffending (so removing the barrier to
+    employment improves safety); this argument claims convictions are a
+    strong future-crime indicator (so employers should be able to weigh
+    them). Both can be true — a conviction may indicate risk AND a job
+    may reduce reoffending. Their opposition is already carried at
+    claim level: this supports [Voluntary Asking], the contrary of
+    which is supported by the barrier route through [Mandated Removal].
+    Premise (3) above (screening-stage uninformedness) is the one point
+    of genuine friction with <Mootness Argument>, noted there.
+    Close the sketch-generous question without a new edge.
+*/
+
+<Recidivism-Screening Argument> {implicit_premises: [2, 4]}
+
+(1) Within five years of release, about three-quarters (76.6%) of released prisoners are rearrested. // Shar: "The national recidivism rate is 76.6%"; HGNY: BJS "Within three years of release, about two-thirds (67.8 percent) ... Within five years ... (76.6 percent)"
+(2) A criminal conviction is a strong indicator that the person will commit further crimes. // implicit: Shar: "the fact is that someone who is a criminal is highly likely to continue to be a criminal"; HGNY: "Given these high rates of recidivism"
+(3) An employer that may not ask about an applicant's convictions on the initial application is left uninformed about that risk and is wide open to victimization by it. // Shar: "To be uninformed is to be wide open to victimization"; HGNY: "any potential employer should have the right to know an applicant's history. This includes education and employment, but also any criminal convictions". ASYMMETRY NOTE (M8 review, item 10): "uninformed" is strictly true only at the initial-screening stage — per <Mootness Argument>, employers run background checks and consult social media later regardless of the form, so they do learn the record before hiring. Charitable reading that keeps (3) plausible: the risk left unweighed is the one taken at the application/screening decision itself (whom to interview, whom to advance), not victimization by a hired employee; the sources' "wide open to victimization" rhetoric overstates what a later check leaves uninformed.
+(4) An employer should not be legally barred from the information it needs to weigh a risk of victimization it would otherwise be exposed to. // implicit normative bridge: Shar's contrast between the "fair" choice of knowingly accepting a risk and uninformed exposure; HGNY's "right to know"
+-- {"from": [1, 2, 3, 4], "scheme": "Practical argument (risk indicator): high rearrest rates make convictions a risk indicator employers need, and a ban on asking would withhold it"} --
+(5) [Voluntary Asking]: Employers may ask about an applicant's criminal convictions up front, without any legal ban on the question.
+  +> [Voluntary Asking]

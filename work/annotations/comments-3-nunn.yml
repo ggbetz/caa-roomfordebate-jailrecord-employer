@@ -1,0 +1,235 @@
+---
+source: corpus/comments-3-nunn.md
+---
+
+- id: S-debate-header
+  kind: section
+  regex: '^# Comments on'
+  title: Debate heading
+  summary: The document title identifying the commented piece. It contains no argumentative content and leads into the comment threads.
+
+- id: S-thread-1-guessing-and-scope
+  kind: section
+  regex: '^## Thread 1: Joe'
+  title: Guessing without the box and what ban-the-box covers
+  summary: Joe objects that employers must now guess at applicants' records and will wrongly screen out the innocent; Abby corrects what ban-the-box actually prohibits, JR argues trust-critical jobs require disclosure, and Regan DuCasse gives a background-check example. The thread pairs an objection with clarifications and a supporting example.
+  children:
+    - kind: argument
+      id: A-guessing-screens-innocent
+      regex: 'Fine\. Whatever\..*?find a way around them\.'
+      labels: [Statistical-Discrimination-Backfire Argument]
+    - kind: argument
+      id: A-employer-duty-disclosure
+      regex: 'We work with dangerous chemicals.*?present a problem for them and which do not\.'
+      labels: [Safety-Disclosure Argument]
+
+- id: S-thread-2-race-clash
+  kind: section
+  regex: '^## Thread 2: nyalman1'
+  title: Crime-rate challenge against disparity claims
+  summary: nyalman1 challenges the disparity claim by asking whether black men commit crime at higher rates; Abby and Ann answer with biased arrest and conviction rates and social conditions, Jerry and Steve Gutterman support the challenge with crime figures, and Frederic Schultz reframes most convictions as victimless offenses. The thread stages a first round of the race clash.
+  children:
+    - kind: claim
+      id: C-crime-rate-challenge
+      regex: 'Isn''t the real problem that black men are committing crime at six times the rate \(or more\) than white men\?'
+      labels: [Crime-Rate Explanation]
+    - kind: argument
+      id: A-biased-arrest-rates
+      regex: 'Or that white men are not arrested.*?black men committing crimes\?'
+      labels: [Biased-Enforcement Reply]
+      attacks: [C-crime-rate-challenge, A-gutterman-crime-rates]
+    - kind: argument
+      id: A-death-penalty-racism
+      regex: 'No, it does not mean that black men.*?the race of the victims \(more death penalties where victims were white\)\.'
+      labels: [Biased-Enforcement Reply]
+      attacks: [C-crime-rate-challenge, A-gutterman-crime-rates]
+    - kind: argument
+      id: A-gutterman-crime-rates
+      regex: 'Let''s get real\..*?at a rate 7 times that of whites\.'
+      labels: [Higher-Crime-Rates Argument]
+
+- id: S-threads-3-5-responsibility-proposals
+  kind: section
+  regex: '^## Thread 3: Bruce Higgins'
+  title: Personal responsibility, vetting tools, and a time-limit proposal
+  summary: Bruce Higgins preaches personal responsibility over blaming the system; Regan DuCasse argues employers need vetting tools and trust, with Abby correcting what ban-the-box prohibits; herbie212 proposes time limits on background checks, which Michael F rejects as an unpaid obligation. The thread mixes sermon, clarification, and proposal.
+
+- id: S-thread-6-human-cost
+  kind: section
+  regex: '^## Thread 6: Nancy'
+  title: A mother's testimony and the competitive-advantage reply
+  summary: Nancy recounts her son's exclusion from work after prison and his later death from overdose; John A. Exnicios objects that hiring him would grant a competitive advantage, and Jerry and Regan DuCasse reply that he bears self-blame for his choices. The thread is a testimony clash.
+  children:
+    - kind: argument
+      id: A-nancy-testimony
+      regex: 'I have personal experience in this matter\..*?conspired to keep him down\.'
+      labels: [Exclusion-Testimony Argument]
+
+- id: S-threads-7-8-compromises-and-data
+  kind: section
+  regex: '^## Thread 7: TDurk'
+  title: Middle-ground proposals and recidivism data
+  summary: TDurk proposes keeping the box for serious crimes while funding jobs and employer insurance for ex-offenders, drawing objections from Mark Rogow and Michael F; HGNY cites Bureau of Justice recidivism figures (67.8% and 76.6%) to argue for full disclosure, while conceding treatment and investment needs. The thread gathers middle positions and data framing.
+  children:
+    - kind: argument
+      id: A-hgny-recidivism-data
+      regex: 'Bureau of Justice statistics indicate.*?we all have to live with our biographies\.'
+      labels: [Recidivism-Screening Argument]
+
+- id: S-thread-9-race-clash-round-2
+  kind: section
+  regex: '^## Thread 9: Earlonegoodman'
+  title: Crime rates from lived experience and structural critique
+  summary: Earlonegoodman explains higher incarceration from lived experience of violence and crime in black communities; Michael offers a structural critique blaming capitalism's oppression, Steve Gutterman rebuts it while calling himself a liberal, and Matt proposes tackling racism and criminality simultaneously. The thread stages a second round of the race clash with a proposed synthesis.
+  children:
+    - kind: argument
+      id: A-earlonegoodman-crime-rates
+      regex: 'IM A BLACK MAN RAISED.*?MORE SELF PITY!'
+      labels: [Higher-Crime-Rates Argument]
+    - kind: claim
+      id: C-both-at-once
+      regex: 'For whatever it''s worth.*?prioritizing inhaling over exhaling\.'
+      labels: [Both-At-Once Claim]
+
+- id: S-threads-10-12-rights-objections
+  kind: section
+  regex: '^## Thread 10: AR Clayboy'
+  title: Liberty, mass incarceration denial, and employer disclosure rights
+  summary: AR Clayboy argues from liberty and anti-paternalism that employers should decide for themselves; gardener supports Nunn's account of mass incarceration while Michael F denies the term applies; John A. Exnicios claims an employer's right to full disclosure of criminal history. The thread collects rights-based objections to ban-the-box.
+  children:
+    - kind: argument
+      id: A-liberty-anti-paternalism
+      regex: 'Why has liberty become so small a factor.*?no human right to be excused or forgiven\.'
+      labels: [Liberty-Anti-Paternalism Argument]
+    - kind: argument
+      id: A-mass-incarceration-history
+      regex: 'I agree with Dorsey Nunn.*?up and out of crime and poverty\.'
+      labels: [Biased-Enforcement Reply]
+      attacks: [A-brophy-crime-stats]
+    - kind: argument
+      id: A-disclosure-right
+      regex: 'It is the right of an employer to be able.*?conceal that history from a prospective employer\.'
+      labels: [Disclosure-Right Argument]
+
+- id: S-thread-13-academia-grievance
+  kind: section
+  regex: '^## Thread 13: Migdia Chinea'
+  title: Academia blacklist grievance
+  summary: Migdia Chinea complains about a blacklist in entertainment-related academia and asks for a second chance there; GBR replies that medicine is similar. The thread is an off-topic tangent included as context.
+
+- id: S-thread-14-statistics-and-desert
+  kind: section
+  regex: '^## Thread 14: Roy Brophy'
+  title: Crime statistics, Nunn's conviction, and disproportion
+  summary: Roy Brophy cites FBI statistics on black crime rates and objects that Nunn's murder conviction had nothing to do with racism; LittleEiffel replies that drug convictions fall disproportionately on African Americans who already served their time, and Mitchell counters that some consequences should outlast the sentence. The thread combines desert reasoning with race.
+  children:
+    - kind: argument
+      id: A-brophy-crime-stats
+      regex: 'According to FBI statistics.*?they commit the crimes\.'
+      labels: [Higher-Crime-Rates Argument]
+    - kind: argument
+      id: A-brophy-desert
+      regex: 'Mr\. Nunn took part in an armed robbery.*?not to hire a murder if I choose\?'
+      labels: [Forfeiture Argument]
+    - kind: argument
+      id: A-drug-conviction-disproportion
+      regex: 'The vast majority of criminal convictions are for minor crimes\..*?a chance at a life outside of prison\.'
+      labels: [Biased-Enforcement Reply, Overbroad-Conviction Reply]
+      attacks: [A-brophy-crime-stats]
+
+- id: S-threads-15-18-scope-skirmishes
+  kind: section
+  regex: '^## Thread 15: Linda Robinson'
+  title: Arrest records, firsthand impressions, and hidden information
+  summary: Linda Robinson testifies about exclusion based on a dismissed arrest, which Michael Cohan corrects by distinguishing convictions; James reports his experience employing county-jail inmates; casual observer questions whether false convictions are common enough to matter, with Regan DuCasse replying; dan anderson objects that hidden information cannot be addressed. The thread gathers mixed skirmishes over the scope of the question.
+  children:
+    - kind: argument
+      id: A-arrest-disparity
+      regex: 'Employer inquiries regarding arrests should be prohibited.*?include this issue in the conversation\.'
+      labels: [Race-Justice Correction]
+
+- id: S-threads-19-21-ad-hominem-and-tangent
+  kind: section
+  regex: '^## Thread 19: Michael Cohan'
+  title: Nunn's own conviction and a victimless-crime platform
+  summary: Michael Cohan discloses Nunn's murder conviction as an argument against his credibility and his racial explanation; Lynn objects that criminals forfeit equal treatment; gardener defends Nunn's redemption and proposes asking during the interview; Frederic Schultz responds with his victimless-crime presidential platform. The thread pairs an ad hominem clash with an off-topic tangent and a desert one-liner.
+  children:
+    - kind: argument
+      id: A-lynn-forfeit
+      regex: 'People who commit crimes should not expect equal treatment.*?bring the box back!!'
+      labels: [Forfeiture Argument]
+
+- id: S-threads-22-25-desert-miniature
+  kind: section
+  regex: '^## Thread 22: Dennis'
+  title: Desert one-liners and the debt-paid reply
+  summary: Dennis and bern object in one-liners that those who commit crimes forfeit equal treatment; Miranda replies that a served sentence is a paid debt; Me treats criminal records as character evidence, and lefty442 makes a brief concession. The thread condenses the desert clash.
+  children:
+    - kind: claim
+      id: C-dennis-aphorism
+      regex: 'If you can''t do the time \(and live with the repercussions\), don''t do the crime\.'
+      labels: [Desert Objection]
+    - kind: claim
+      id: C-bern-exclusion
+      regex: 'I am amazed that there is a call.*?''special'' job for them\.'
+      labels: [Desert Objection]
+    - kind: argument
+      id: A-miranda-debt-paid
+      regex: 'You actually said very KEY words.*?you won''t let us'
+      labels: [Debt-Paid Argument]
+      attacks: [C-bern-exclusion, A-lynn-forfeit]
+    - kind: argument
+      id: A-character-evidence
+      regex: 'The fact there is even a debate.*?ignore reality is insanity\.'
+      labels: [Character-Evidence Argument]
+
+- id: S-thread-26-prison-profit
+  kind: section
+  regex: '^## Thread 26: David Jonas'
+  title: Profit incentives in the justice system
+  summary: David Jonas argues the justice system profits from crime and that the incentive should be removed, suggesting legalization and treatment. The thread is an off-topic tangent included as context.
+
+- id: S-threads-27-28-second-chance-clash
+  kind: section
+  regex: '^## Thread 27: DavisZz'
+  title: Rehabilitation through employment versus case-by-case discretion
+  summary: DavisZz argues that permanent exclusion blocks rehabilitation, by analogy to auto insurance after an accident; Mitchell replies that criminal pasts should be assessed case by case, recounting hiring a reformed ex-con and firing another. The thread stages a second-chance clash with firsthand hiring stories.
+  children:
+    - kind: argument
+      id: A-insurance-analogy
+      regex: 'Just like having a car accident.*?permanent prevention of employment\.'
+      labels: [Fresh-Start-Analogy Argument]
+    - kind: argument
+      id: A-rehabilitation-blocked
+      regex: 'If our goal is to rehabilitate offenders.*?want from our citizens\.'
+      labels: [Recidivism-Barrier Argument]
+
+- id: S-threads-29-31-lying-and-rates
+  kind: section
+  regex: '^## Thread 29: hankfromthebank'
+  title: The lying dilemma, self-help, and policy failure
+  summary: hankfromthebank poses the dilemma that ex-offenders must either lie on applications or go unhired; tjp explains crime rates and urges self-help within the black community; Richard argues the 67% recidivism rate shows current policy fails and the box should go. The thread gathers mixed material on lying, agency, and policy outcomes.
+  children:
+    - kind: argument
+      id: A-lying-dilemma
+      regex: 'so what lie does an ex-con put down.*?because he lied\?'
+      labels: [Lying-Dilemma Argument]
+    - kind: argument
+      id: A-tjp-crime-rates
+      regex: '"People of color in general.*?the status quo is what really matters\.'
+      labels: [Higher-Crime-Rates Argument]
+    - kind: argument
+      id: A-richard-recidivism
+      regex: 'Remove the box\..*?successful member of society\.'
+      labels: [Recidivism-Barrier Argument, No-Exclusion-Mandate Argument]
+
+- id: S-thread-32-redemption-testimony
+  kind: section
+  regex: '^## Thread 32: Dalton'
+  title: Testimony of sustained exclusion with a clean record
+  summary: Dalton testifies to years of unemployment and discrimination despite a clean record since 2009, and asks every state to ban the box. The thread is testimony in support of the ban.
+  children:
+    - kind: argument
+      id: A-dalton-testimony
+      regex: 'I''m an Asian American in Jacksonville.*?put food on the table\.'
+      labels: [Exclusion-Testimony Argument, No-Exclusion-Mandate Argument]

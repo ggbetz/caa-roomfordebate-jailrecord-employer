@@ -1,0 +1,72 @@
+/*
+  Logical reconstruction: <Character-Evidence Argument>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  First premise-conclusion structure (no formalization yet).
+  Source: comments-3-nunn (S-threads-22-25-desert-miniature; span
+  A-character-evidence — "Me"). Single author, no collapsed repetitions.
+  Notes/uncertainties:
+  - The conclusion is NOT [Desert Objection]: "Me"'s route is evidential
+    (the record is genuine character evidence, so ignoring it in hiring is
+    ignoring reality), not choice-based forfeiture — the worded claim "By
+    committing a crime, an offender forfeited any claim ..." does not follow
+    from it. The argument therefore ends at its own conclusion, [No Claim to
+    Ignore the Record], and declares no relation to [Desert Objection]; see
+    the grounding comment for the mapper.
+  - The bridge (3) is implicit and does the normative work: "Me" gives the
+    evidential fact and the verdict ("to ignore reality is insanity") but
+    never states the principle connecting them.
+  - Weakest premise (flagged): the leap from "the record sheds light on
+    character" to "relevant to employment decisions" — "Me" lists bankruptcy
+    and drug use as parallel factors without defending relevance beyond
+    assertion; the relevance claim is also what a ban-the-box opponent must
+    argue for against evidence that records are poor predictors.
+  - "Me"'s "let them explain it" concession (a rational explanation may
+    exonerate) is folded: it qualifies how the evidence may be weighed, not
+    whether it may be ignored, so it does no independent inferential work here.
+*/
+
+<Character-Evidence Argument> {implicit_premises: [2, 3]}
+
+(1) A criminal record is genuine evidence of an applicant's character. // "Me": "They all shed light on a person's character"
+(2) [Character-Evidence Relevance]: Information that is genuine evidence of an applicant's character is relevant to employment decisions. // implicit; "Me" asserts the instance ("Of course a person's incarceration record is relevant to employment, along with factors such as previous bankruptcy, drug use") without stating or arguing the general principle
+(3) [No-Ignoring-Evidence Bridge]: An applicant has no claim to have information that is genuine evidence of his character and therefore relevant to employment decisions ignored in hiring. // implicit normative bridge; "Me"'s verdict "to ignore reality is insanity" asserts the result without stating the principle
+-- {"from": [1, 2, 3], "scheme": "Normative subsumption (universal instantiation of the no-ignoring principle)"} --
+(4) [No Claim to Ignore the Record]: An applicant has no claim to have a criminal record that is genuine evidence of his character ignored in hiring decisions.
+
+/* Grounds the map gist <Character-Evidence Argument> ("Because a criminal
+   record is genuine evidence of an applicant's character, ignoring it in
+   hiring would be to ignore reality"): (1)-(2) give the evidential fact,
+   (3) carries the ignoring-reality verdict, (4) states its upshot.
+   NOT grounded from this file: the map edge <Character-Evidence Argument> +>
+   [Desert Objection]. This argument's conclusion does not entail, and is not
+   identical to, the worded forfeiture claim "By committing a crime, an
+   offender forfeited any claim to be treated as though the conviction had not
+   happened" — that is a desert-based claim about the offender's past choice,
+   this is an evidential claim about the record's relevance now. Options for
+   the mapper: (a) add a bridge claim node (e.g. a statement that evidential
+   irrelevance of the past choice does not matter / that forfeited claims
+   include claims to have character evidence ignored), or (b) retarget the
+   edge, e.g. toward [Voluntary Asking] via a relevance-to-hiring bridge.
+   No relation to [Desert Objection] is declared here. */
+
+/* Mapped bridge claims (routed fix 3, M8): the mapper retargeted this
+   argument's map edge to [Voluntary Asking] via [Character-Relevance Claim];
+   both steps hold as worded, so they are declared here, where the claims'
+   cluster lives:
+   - [No Claim to Ignore the Record] +> [Character-Relevance Claim]: if the
+     applicant has no claim to have record-as-character-evidence ignored in
+     hiring, then the record may be taken into account as evidence about
+     character when hiring.
+   - [Character-Relevance Claim] +> [Voluntary Asking]: normative
+     entailment, explicit: if employers may take the record into account
+     as character evidence when hiring, then they may not be legally
+     barred from the ordinary means of obtaining it at the point where
+     the account is taken — asking about convictions on the initial
+     application. A legal ban on the up-front question would prohibit
+     exactly what (4) says employers may do, so there may be no such
+     ban. */
+[No Claim to Ignore the Record]
+  +> [Character-Relevance Claim]
+
+[Character-Relevance Claim]
+  +> [Voluntary Asking]

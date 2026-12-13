@@ -1,0 +1,34 @@
+/*
+  Logical reconstruction: <Safety-Disclosure Argument>.
+  Owned by: reconstructor. Gist defined in map.argdown.
+  First premise-conclusion structure (create mode; no formalization yet).
+  Source: comments-3-nunn (A-employer-duty-disclosure, lines 21-23), JR,
+  thread 1; practical-need route, distinct from the rights-based route of
+  the <Disclosure-Right Argument>.
+  Notes / uncertainties:
+  - JR states the safety risk via rhetorical questions ("Would you want us
+    to unknowingly give ex-cons access to any of these?") and the duty
+    directly ("The employer has a duty to his staff and public and needs to
+    know the moral character of potential employees").
+  - His stated conclusion is narrower than the target claim: "the employer
+    should have a right to deiced what past crimes present a problem for
+    them and which do not" (sic). Dialectical-function check applied the
+    intermediate-conclusion fix: premise (3) (disclosure is necessary to
+    know the character and judge which crimes matter) turns that into (4)
+    "must be able to require full disclosure", and premise (5) (deontic
+    bridge) lifts (4) to the entitlement phrased in [Employer Disclosure
+    Right]. Neither (3) nor (5) is stated by JR.
+  - Premise (1) generalizes JR's examples; premise (2) is explicit.
+*/
+
+<Safety-Disclosure Argument> {implicit_premises: [3, 5]}
+
+(1) Some work — e.g. with dangerous chemicals, drugs, regulated biological agents or valuable equipment, in banks, night clubs or schools — is such that employees whose criminal history is unsuited to it would create serious risks to staff, customers or the public. // JR: "We work with dangerous chemicals ... Would you want us to unknowingly give ex-cons access to any of these?"; "Would you want banks to unknowingly employ fraudsters? Would you want night clubs to employ people convicted of assault or rape as doormen? Ex-terrorists as teachers?"
+(2) An employer has a duty to his staff and the public that requires him to know the moral character of potential employees. // JR: "The employer has a duty to his staff and public and needs to know the moral character of potential employees."
+(3) An employer can know that moral character — and so decide which past crimes present a problem for the work — only if applicants fully disclose their criminal history. // implicit bridge: JR's "unknowingly give ex-cons access" marks the absence of disclosure as the risk, but he never states that disclosure is necessary for knowing the character
+-- {"from": [1, 2, 3], "scheme": "Practical syllogism (duty to means): a safety duty requires the means necessary to meet it"} --
+(4) An employer must be able to require full disclosure of an applicant's criminal history. // intermediate conclusion; gist: "employers must be able to require it"; JR: "the employer should have a right to deiced what past crimes present a problem for them"
+(5) What an employer must be able to require in order to meet a duty to staff and public, he is entitled to require; to require full disclosure of an applicant's criminal history is to ask for and receive it. // implicit deontic bridge; repairs JR's narrower "right to decide" wording up to the phrasing of [Employer Disclosure Right]
+-- {"from": [4, 5], "scheme": "Deontic bridge: a duty-grounded 'must be able to require' entails an entitlement to ask for and receive"} --
+(6) [Employer Disclosure Right]: An employer is entitled to ask for and receive full disclosure of an applicant's criminal history.
+  +> [Employer Disclosure Right]

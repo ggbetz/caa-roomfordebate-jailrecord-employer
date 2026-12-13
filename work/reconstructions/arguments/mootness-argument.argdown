@@ -1,0 +1,47 @@
+/*
+  Logical reconstruction: <Mootness Argument>.
+  Owned by: reconstructor. To be included from main.argdown; gist defined in
+  map.argdown.
+  First premise-conclusion structure (create mode; no formalization yet).
+  Source: comments-4-stoll.md (A-mootness-frea, line 35; A-mootness-background-check,
+  line 43); comments-5-holden.md (A-mootness-social-media, line 9).
+  Notes / uncertainties:
+  - Frea's "They already do! So, that argument is moot." answers the ban-the-box
+    argument without restating it; the background-check premise it relies on is
+    stated by Huntington ("Employers will find out about criminal records anyway")
+    and 30047 ("most companies run a background check anyway").
+  - 30047 adds social media as a second form-independent information channel
+    ("They check Facebook, Instagram, and all social media, too ... the cat was
+    out of the bag"); it strengthens (1) but the inference needs only the check.
+  - The gist's "or when" is dropped from (2): the three voices support that the
+    record reaches employers whatever the form asks, not a claim about timing
+    (30047's "cat was out of the bag" gestures at availability, not timing).
+    Flagged to the mapper as an optional gist refinement.
+  - Restructured (M8, alignment): the original draft ran on to [No employment
+    gain] via implicit screening/hiring bridges; alignment-validate showed the
+    argument-level attack edge must be grounded from the argument's own
+    conclusion, and the honest carrier is (2), the gist conclusion — contrary
+    to the target's now-explicit barrier-dependence premise (3)
+    [Question Removal Removes Barrier] (undermine-to-attack, repair move 2).
+    The further no-employment-gain corollary is carried by <Checks-Neutral
+    Argument>, whose conclusion [No employment gain] already grounds the claim
+    edge against [Employment increase from removing the question]; the dropped
+    bridges ((3) screening on the record learned, (4) unchanged screening →
+    unchanged hiring, the latter least-sure for setting aside applicant
+    self-selection) are preserved in this note.
+*/
+
+<Mootness Argument>
+
+(1) Most employers run background checks on job applicants and consult applicants' social media regardless of what the application asks about convictions up-front, and the background check reveals the applicant's criminal record. // Frea: "They already do!"; Huntington: "Employers will find out about criminal records anyway - it's called a 'background check.'"; 30047: "most companies run a background check anyway ... They check Facebook, Instagram, and all social media, too"
+-- {"from": [1], "scheme": "Transitivity of information channels: information gathered through channels that run regardless of the application form does not depend on the form"} --
+(2) [Form-Independent Record Knowledge]: Banning the up-front conviction question would not change what employers learn about applicants' criminal records. // gist conclusion; Frea: "that argument is moot"; 30047: "the cat was out of the bag"
+
+/* Grounds the map edge <Employment-Barrier Argument> <- <Mootness Argument>
+   (undermine-to-attack, repair move 2): the target's barrier-dependence
+   assumption was made explicit as premise (3) [Question Removal Removes
+   Barrier] in employment-barrier-argument.argdown (M8); (2) here is contrary
+   to it — if employers learn the record regardless of the form, removing the
+   question does not remove the screening-out barrier. */
+[Form-Independent Record Knowledge]
+  -> [Question Removal Removes Barrier]

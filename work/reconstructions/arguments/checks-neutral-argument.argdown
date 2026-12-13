@@ -1,0 +1,59 @@
+/*
+  Logical reconstruction: <Checks-Neutral Argument>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  First premise-conclusion structure (pilot, M4). M5 validity revision: the direct
+  inference (1),(3)→(2) was invalid — the same-rate finding is about checking
+  behavior with a carve-out, while [Knowledge-Neutrality] is about knowledge.
+  Added the implicit bridge premises (2) [No-Other-Effect] ("the same-rate finding
+  is due to the knowledge, not the act of checking") and (3) [Information-Difference
+  Bridge] (the lifted difference-making principle), so (1)–(3)→(4) is valid; the
+  modus tollens to (6) is unchanged.
+  Source: article-4-stoll (S-pro-ban-hypothesis, S-checks-neutral-finding).
+*/
+
+<Checks-Neutral Argument> {implicit_premises: [2, 3, 5]}
+
+(1) Employers who voluntarily check applicants' criminal records hire applicants with records at the same rate as employers who do not check, apart from occupations from which people with criminal records are legally barred.
+{
+  formula: "(forall ((e Employer)) (=> (and (voluntarily_checks e) (not (barred_occupation e))) (hires_at_same_rate e)))"
+  declarations:
+    "(declare-sort Employer 0)": "employers (domain of quantification)"
+    "(declare-fun voluntarily_checks (Employer) Bool)": "employer voluntarily checks applicants' criminal records"
+    "(declare-fun barred_occupation (Employer) Bool)": "employer operates in an occupation from which people with criminal records are legally barred"
+    "(declare-fun hires_at_same_rate (Employer) Bool)": "employer hires applicants with criminal records at the same rate as employers who do not check"
+}
+(2) [No-Other-Effect]: Apart from the knowledge it provides, voluntarily checking an applicant's criminal record makes no difference to how employers hire — the same-rate finding is due to the knowledge the check yields, not to the act of checking. // implicit; the information, not the procedure, does the work
+{
+  formula: "checks_no_other_effect"
+  declarations:
+    "(declare-const checks_no_other_effect Bool)": "apart from the knowledge it provides, voluntarily checking makes no difference to how employers hire — the same-rate finding is due to the knowledge, not the act of checking"
+}
+(3) [Information-Difference Bridge]: If employers who voluntarily check hire applicants with records at the same rate as employers who do not check (apart from barred occupations), and apart from the knowledge it provides checking makes no difference to how employers hire, then employers' knowing an applicant's criminal record does not, by itself, reduce how many applicants with records they hire. // implicit general principle (difference-making): where two practices differ only in the information one provides and outcomes are the same, that information does not by itself change the outcomes
+{
+  formula: "(=> (and (forall ((e Employer)) (=> (and (voluntarily_checks e) (not (barred_occupation e))) (hires_at_same_rate e))) checks_no_other_effect) knowledge_neutral)"
+  declarations:
+    "(declare-const knowledge_neutral Bool)": "employers' knowing an applicant's criminal record does not by itself reduce how many applicants with records they hire"
+}
+-- {"from": [1, 2, 3], "scheme": "Difference-making (method of difference): same outcomes with and without the information, the information being the only difference, shows the information does not by itself change outcomes"} --
+(4) [Knowledge-Neutrality]: Employers' knowing an applicant's criminal record does not, by itself, reduce how many applicants with records they hire.
+{
+  formula: "knowledge_neutral"
+}
+(5) [No-Effect Bridge]: Banning the box changes hiring outcomes for people with criminal records only if employers' knowledge of applicants' records reduces how many of them are hired. // implicit bridge premise; the pro-ban hypothesis Stoll states and then tests. Weakest joint (flagged): the "only if" excludes other channels — e.g. timing or signalling effects of removing the question — by which banning could change outcomes; kept as worded because the modus tollens against the pro-ban hypothesis needs exactly this exclusion
+{
+  formula: "(=> (not no_employment_gain) (not knowledge_neutral))"
+  declarations:
+    "(declare-const no_employment_gain Bool)": "banning the box would not lead employers to hire more applicants with criminal records"
+}
+-- {"from": [4, 5], "scheme": "Modus tollens"} --
+(6) [No employment gain]: Banning the box would not lead employers to hire more applicants with criminal records.
+{
+  formula: "no_employment_gain"
+}
+
+/* Grounds the map edge <Checks-Neutral Argument> -> <Recidivism-Barrier Argument>:
+   (4) contradicts that argument's premise (2) [Employment increase from removing
+   the question], since banning the box just is removing the up-front question. */
+[No employment gain]
+  -> [Employment increase from removing the question]
+     {formula: "(not no_employment_gain)"}

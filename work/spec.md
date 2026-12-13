@@ -149,8 +149,10 @@ update them accordingly.
 - The "Debate" and "Source" parts of article files are context: they are covered with sections only.
 
 *Scope of Argument Map*
-- All arguments and claims directly or indirectly related to key issues and topics shall be mapped.
-- Argumentative material related to auxiliary topics may be omitted. 
+- All arguments and claims directly or indirectly related to key issues and topics shall be mapped. The key issues and topics are the central question and its main axes as identified in the argumentative synopsis (`work/synopsis.md`), revised downstream as the analysis develops.
+- Arguments found only in comments are mapped when they add a significant new consideration or objection (and are then reconstructed), or when they bear directly on an already-mapped argument; they need not be mapped merely because they occur in a covered text.
+- Repetitions and reactions are not mapped for their own sake: they collapse onto an existing node (*Scale of Annotations*) or, where they give no reasons and add nothing new, are left unmapped and covered by sections.
+- Argumentative material related to auxiliary topics — including tangents and merely reactive comment threads — may be omitted from the map; it is then covered by sections (*Scope of Annotations*).
 
 *Scope of Logical Reconstructions*
 - Every mapped argument that is annotated in at least one article shall be reconstructed.

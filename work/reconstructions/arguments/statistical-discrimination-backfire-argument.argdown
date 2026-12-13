@@ -1,0 +1,73 @@
+/*
+  Logical reconstruction: <Statistical-Discrimination-Backfire Argument>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  First premise-conclusion structure (batch 2, M4; SMT-LIB formalization added M5).
+  Source: article-4-stoll (S-statistical-discrimination-backfire, span
+  A-statistical-backfire).
+  Notes:
+  - M5 validity revision: the inference (1),(2)→(3) was invalid. Premise (1)
+    strengthened from "may refuse" to "do refuse" (Stoll reports the behavior as
+    his research finding, and the argument needs the actual refusals, not a mere
+    possibility), and the implicit bridge (3) [Guess-Substitution Bridge] added:
+    it links the checking finding to information changing outcomes — the finding
+    shows that individual record information, not group-based guessing, drives
+    minority male hiring — and lifts the statistical-discrimination inference to
+    the general principle that removing the information that corrects group-based
+    guesses leaves the guesses in charge, harming the guessed-against group.
+  - Dialectical-function check (honest relation to the mandate's exact
+    statement): the intermediate conclusion (4) — the ban harms the young
+    black and brown men it is meant to help — is neither a contradictor
+    nor a contrary of [Mandated Removal] as worded ("should be legally
+    barred"): the ban could harm its intended beneficiaries and still be
+    required. Only via the implicit normative bridge (5), reasonably
+    attributable to Stoll (his title: the ban "could unintentionally hurt
+    job seekers"; his closing line: the box "should not be banned
+    entirely"), does the argument reach the contradictor (6). The map's
+    attack edge is grounded by this contradictor relation; a bare
+    contrary (`->`) does NOT hold between (4) and the mandate.
+  - Map gist mismatch: the gist states (4) as the argument's conclusion;
+    here (4) is an intermediate conclusion and (6) the final one. If the
+    mapper prefers the gist's weaker conclusion, the edge to
+    [Mandated Removal] cannot be grounded as worded — route to mapper.
+  - Premise (2) is Stoll's report of his own prior research; no data are
+    given in the text (uncertain generalization, flagged).
+*/
+
+<Statistical-Discrimination-Backfire Argument> {implicit_premises: [3, 5]}
+
+(1) When employers cannot ask about an applicant's criminal convictions, they do not know an applicant's record and refuse to consider those they think might have criminal convictions — such as young, less-educated, black or brown men — even if the applicants have no convictions. // M5: strengthened from "may refuse"
+{
+  formula: "no_box_screening"
+  declarations:
+    "(declare-const no_box_screening Bool)": "when employers cannot ask about an applicant's criminal convictions, they refuse to consider those they guess might have convictions — such as young, less-educated, black or brown men — regardless of the applicants' actual records"
+}
+(2) Employers who use criminal background checks are more likely than employers who do not to hire minority male applicants, regardless of whether the applicants have records. // Stoll's prior research
+{
+  formula: "checks_increase_minority_hiring"
+  declarations:
+    "(declare-const checks_increase_minority_hiring Bool)": "employers who use criminal background checks are more likely to hire minority male applicants than employers who do not, regardless of whether the applicants have records"
+}
+(3) [Guess-Substitution Bridge]: Banning the box removes employers' ability to ask and with it the individual record information; the checking finding shows that it is that individual information, not group-based guessing, that changes minority male hiring — so under the ban employers fall back on their guesses and refuse to consider the young black and brown men the ban is meant to help, whether or not those applicants have convictions, which harms them. // implicit bridge; lifts the statistical-discrimination inference to a general principle: when the individual information that corrects group-based guesses is removed, the guesses — not the records — drive refusals, and the guessed-against group is harmed
+{
+  formula: "(=> (and no_box_screening checks_increase_minority_hiring) backfire_harm)"
+  declarations:
+    "(declare-const backfire_harm Bool)": "banning the box harms the young black and brown men it is meant to help"
+}
+-- {"from": [1, 2, 3], "scheme": "Statistical discrimination: absent individual information, employers screen by group-based guesses; the checking finding shows that individual information changes outcomes for minority men"} --
+(4) [Backfire Harm]: Banning the box harms the young black and brown men it is meant to help — it leads employers to refuse to consider them, whether or not they have records.
+{
+  formula: "backfire_harm"
+}
+(5) A legal measure that harms the very people it is meant to help should not be enacted. // implicit normative bridge; INSTANTIATION (M8 review, item 14): this general norm is here instantiated to ban the box — Stoll's argument is that the ban is exactly such a measure for the young black and brown men it is meant to help (premise (4)), so the norm applies with "the measure" = banning the box and "its beneficiaries" = those men
+{
+  formula: "(=> backfire_harm (not mandated_removal))"
+  declarations:
+    "(declare-const mandated_removal Bool)": "employers should be legally barred from asking about an applicant's criminal convictions on initial job applications ('ban the box')"
+}
+-- {"from": [4, 5], "scheme": "Normative subsumption"} --
+(6) [No Mandated Removal]: Employers should not be legally barred from asking about an applicant's criminal convictions on initial job applications.
+{
+  formula: "(not mandated_removal)"
+}
+  >< [Mandated Removal]
+     {formula: "mandated_removal"}

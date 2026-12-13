@@ -1,0 +1,44 @@
+/*
+  Logical reconstruction: <Biased-Enforcement Reply>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  First premise-conclusion structure (no formalization yet).
+  Source: corpus/comments-3-nunn.md; mapper note: "Abby, Ann (comments-3,
+  thread 2); LittleEiffel's drug-conviction disproportion (thread 14);
+  gardener's mass-incarceration history reply (thread 11)" — spans
+  A-biased-arrest-rates (63-67), A-death-penalty-racism (69-81),
+  A-mass-incarceration-history (323-329), A-drug-conviction-disproportion
+  (373-377, biased-enforcement half only; the same span also labels
+  <Overbroad-Conviction Reply>).
+  Notes / uncertainties:
+  - Premise (3) is the implicit bridging principle; no speaker states it.
+  - The premises come from three independent voices collapsed onto one node:
+    (1)-(2) LittleEiffel (drug offenses), (4) Ann (death penalty), (5) Abby and
+    gardener (arrest rates and incarceration policy). The reply is strongest
+    for drug enforcement, where LittleEiffel's equal-use claim is the load-bearing
+    empirical premise and is asserted without a source — this is the premise I
+    am least sure of. Ann's death-penalty point concerns sentencing of those
+    already convicted, which bears on prosecution/sentencing bias but not
+    directly on offending rates; it is kept as general corroborating evidence
+    of system bias.
+  - The dialectical work against [Crime-Rate Explanation] is done by (3)+(6):
+    if the arrest/conviction/incarceration rates themselves reflect bias, they
+    are no evidence of higher true offending, so the higher-crime-rates
+    explanation loses its statistical basis ("crime statistics do not show
+    that black men offend at higher rates", per the gist).
+*/
+
+<Biased-Enforcement Reply> {implicit_premises: [3]}
+
+(1) Whites and African Americans are equally likely to use and sell drugs. // LittleEiffel
+(2) Yet African Americans are disproportionately stopped, searched, arrested and convicted for drug offenses. // LittleEiffel; most convictions are for such minor drug offenses
+(3) If two groups offend at equal rates but one is disproportionately stopped, searched, arrested, prosecuted and convicted, the disparity in the latter groups' criminal-justice rates reflects biased policing, prosecution and sentencing rather than the groups' true rates of offending. // implicit: bridging principle; needed to turn the drug-enforcement disparity into a claim about bias rather than offending
+(4) Independent evidence of system-wide racial bias: robust research has proven racism in death penalty cases, both in the race of the defendants (more death penalties for black defendants) and in the race of the victims (more death penalties where victims were white). // Ann; corroborates (3)'s picture of biased prosecution and sentencing beyond drug enforcement
+(5) The bias extends beyond drug enforcement and shapes the incarceration disparity as a whole: white men are not arrested, tried and convicted for their crimes at the same rate as black men, and mass-incarceration policy (e.g. the Clinton-era drug laws) swept minor offenders — many possessing only a scrap of marijuana — into prison while dismantling the humane social and educational programs that might have led them out of crime and poverty. // Abby (arrest rates); gardener (mass-incarceration history)
+-- {"from": [1, 2, 3, 4, 5], "scheme": "Statistical parity argument (disparity without an offending disparity shows the disparity comes from biased enforcement)"} --
+(6) [Rates Reflect Bias]: Black men's disproportionate arrest, conviction and incarceration rates reflect racially biased policing, prosecution and sentencing rather than their true rates of offending.
+
+/* Grounds the map edges <Biased-Enforcement Reply> +> <Race-Justice Correction> and <Biased-Enforcement Reply> -> [Crime-Rate Explanation] and <Biased-Enforcement Reply> -> <Higher-Crime-Rates Argument>: (6) entails the discriminatory-enforcement premise [Discriminatory Enforcement] of <Race-Justice Correction>; it is not both true with [Crime-Rate Explanation], which makes higher offending, not discriminatory enforcement, the explanation of the disparity; and it is not both true with [No Bias Distortion], the titled premise (4) of <Higher-Crime-Rates Argument> (rates reflecting biased enforcement vs. enforcement not distorting the comparison). */
+[Rates Reflect Bias]
+  +> [Discriminatory Enforcement]
+  -> [Crime-Rate Explanation]
+  -> [No Bias Distortion]

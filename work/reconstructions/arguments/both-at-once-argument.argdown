@@ -1,0 +1,53 @@
+/*
+  Logical reconstruction: <Both-At-Once Argument>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  First premise-conclusion structure (create mode; no formalization yet).
+  Source: comments-3-nunn (S-thread-9-race-clash-round-2; span C-both-at-once,
+  line 279); Matt.
+  Notes / uncertainties:
+  - Scheme: a practical dilemma-to-policy argument. Matt's two conditionals
+    (one-sided focus on criminality -> mass incarceration; one-sided focus on
+    unfair policing -> return to the 80s) plus an evaluative bridge yield that
+    neither one-sided focus is acceptable, and a further bridge yields the
+    simultaneous-tackling conclusion.
+  - Premise (3) is the implicit evaluative bridge: Matt treats both outcomes
+    as failures ("We can and MUST ..."), but states no principle rejecting
+    them; attributed charitably from the "MUST".
+  - Premise (5) is the implicit bridge from "neither one-sided focus is
+    acceptable" to the deontic conclusion; Matt states it in effect ("We can
+    and MUST acknowledge and tackle both variables at the same time") and the
+    inhaling/exhaling line supports the "rather than weighed against each
+    other" tail, but as a premise it is reconstruction, not quotation.
+  - "The 80s" is read as a return to the crack-era conditions of intensified
+    policing and crime the thread discusses; Matt leaves it unspecified.
+  - Premise (1) inserts "in black communities" into Matt's wording (his
+    quote speaks only of focusing on criminality); it is exegetically
+    motivated by the thread's discussion of crime in black communities but
+    is reconstruction, not quotation.
+  - Scheme kept ("constructive dilemma", line 34): it is a dilemma form —
+    the two exclusive one-sided foci as horns, unacceptable outcomes as
+    the joint payoff — though with distinct consequents and an evaluative
+    step Matt supplies.
+  - Dialectical position: per the map comment on [Both-At-Once Claim], this
+    argument supports the claim only; it contradicts neither pole of the
+    central dispute (whether employers may ask), so no attack relation is
+    declared.
+*/
+
+<Both-At-Once Argument> {implicit_premises: [3, 5]}
+
+(1) If policy focuses only on criminality in black communities and ignores unfair policing, the result is mass incarceration through draconian sentencing and untouchable police departments. // Matt: "If we focus only on criminality, we get mass incarceration because of draconian sentencing and untouchable police departments"
+(2) If policy focuses only on unfair policing and ignores criminality, the result is a return to the conditions of the 1980s. // Matt: "If focus only on unfair policing and ignore criminality, we return to the 80s"
+(3) Mass incarceration and a return to the conditions of the 1980s are both unacceptable outcomes for policy. // implicit evaluative bridge: Matt's "We can and MUST" treats both one-sided outcomes as failures to be avoided
+-- {"from": [1, 2, 3], "scheme": "Constructive dilemma (practical): each one-sided focus leads to an unacceptable outcome, so neither is acceptable"} --
+(4) Neither one-sided focus — on criminality alone or on unfair policing alone — is an acceptable policy approach.
+(5) If neither one-sided focus is acceptable, then racism in the criminal-justice system and crime in the affected communities must be tackled at the same time, rather than one being prioritized over the other. // implicit bridge: Matt: "We can and MUST acknowledge and tackle both variables at the same time. Arguing that either one is more important than the other is akin to prioritizing inhaling over exhaling"
+-- {"from": [4, 5], "scheme": "Practical inference (means-end): avoiding both one-sided failures requires tackling both variables simultaneously"} --
+(6) [Both-At-Once Claim]: Racism in the criminal-justice system and crime in the affected communities must be tackled simultaneously rather than weighed against each other.
+  +> [Both-At-Once Claim]
+
+/* Grounding: the conclusion is the map claim [Both-At-Once Claim] itself
+   (same title, same statement), so the map edge <Both-At-Once Argument> +>
+   [Both-At-Once Claim] needs no further declared relation. MAP CHANGE
+   RECORD: the support edge was added under the [Both-At-Once Claim] block
+   and the block's "deliberately edgeless" comment resolved. */

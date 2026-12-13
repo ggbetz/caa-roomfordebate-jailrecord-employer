@@ -2,23 +2,581 @@
   Argument map: central claims, argument gists, dialectical structure.
   Owned by: mapper. Included from main.argdown.
   Reference example: method/examples/censorship/reconstructions/map.argdown
+
+  STATUS (M7 consolidation): all 29 argument nodes are reconstructed and
+  their edges grounding-checked; every node carrying annotation spans lists
+  its annotation_ids at first occurrence.
 */
 
 /* TAGGING POLICY (mapper; argdown-mapping.md [MAP-TAGGING])
    Colour by: profile default (spec front matter `profile`)
-   Colour tags: (set when sketching the map)
+   Colour tags: source article of each node — @polk @duggan @nunn @stoll
+   @holden @sondik — or source comment file for comment-derived material:
+   @comments-1 … @comments-5 (nodes drawing on several files carry all their
+   tags; a comment file tag on an article node marks a collapsed comment
+   repetition of that argument, not a new node).
 */
 
 /*******************************/
 /***      Central Claims     ***/
 /*******************************/
 
-[Stub]: This map has not been initialized yet — replace this placeholder with the project's central claims, argument gists, and argument map, following method/examples/censorship/reconstructions/map.argdown. {isInMap: false}
+/* The central question ("Jail Record as First Impression") is a dispute, not
+   a settled thesis; its two poles are stated as competing claim nodes below.
+   The corpus endorses neither. */
+
+[Mandated Removal]: Employers should be legally barred from asking about an applicant's criminal convictions on initial job applications ("ban the box"). {necessity}
+/* No annotation span: the debate headers are sections-only; the two poles
+   below are map-level nodes (annotator's note, M3). */
+
+[Voluntary Asking]: Employers may ask about an applicant's criminal convictions up front, without any legal ban on the question. {necessity}
+
+[Voluntariness Claim]: Banning the box should be each employer's own decision, not a government mandate. @(holden) @(comments-1) @(comments-3)
+{
+  annotation_ids:
+    work/annotations/article-5-holden.yml:
+      - "C-voluntariness-claim"
+    work/annotations/comments-1-polk.yml:
+      - "C-voluntariness-do-it-yourself"
+}
+/* Comment tag: Michael F's "do it yourself, don't force others" (comments-1)
+   repeats the claim, collapsed here. AR Clayboy's liberty/anti-paternalism
+   passage (comments-3) gives reasons and is carried by the new <Liberty-
+   Anti-Paternalism Argument> below. */
+
+[Employer Disclosure Right]: An employer is entitled to ask for and receive full disclosure of an applicant's criminal history. @(comments-3)
+/* Comment-stage claim (M6): Exnicios's rights-based passage and JR's
+   dangerous-work passage (comments-3) give reasons for it and are carried by
+   the new <Disclosure-Right Argument> and <Safety-Disclosure Argument>. */
+
+[Desert Objection]: By committing a crime, an offender forfeited any claim to be treated as though the conviction had not happened. @(comments-1) @(comments-3)
+{
+  annotation_ids:
+    work/annotations/comments-1-polk.yml:
+      - "C-desert-forfeit"
+    work/annotations/comments-3-nunn.yml:
+      - "C-dennis-aphorism"
+      - "C-bern-exclusion"
+}
+/* Comment-stage claim (M6): the forfeiture one-liners as claim spans; the
+   reason-giving passages are carried by <Forfeiture Argument> and
+   <Character-Evidence Argument>. */
+/* M8 collapse decision: Nunn's "entitlement" objection at
+   article-3-nunn.md:19 ("Some may say that formerly incarcerated people are
+   asking for an entitlement and special privileges") is folded into this
+   cluster rather than mapped as its own node. It is the entitlement phrasing
+   of the same thought this claim states — the offender is not entitled to be
+   treated as though the conviction had not happened — and it shares the
+   cluster's spans (comments-1, comments-3). Nunn's rebuttal in the same
+   sentence ("we should have access to everything that our tax dollars
+   support") is covered only by the section span S-entitlement-objection-refuted;
+   its argument-labelled span (A-no-crime-waves) is the public-safety evidence,
+   not an entitlement answer, so no honest edge to a rebuttal argument could be
+   grounded. If a later reading splits the entitlement line from desert, it
+   should be mapped then, together with a rebuttal argument node and any
+   annotation span it needs. */
+
+[Debt-Paid Claim]: Once a sentence has been served, continued exclusion from employment is a further punishment the offender no longer deserves. @(comments-3) @(comments-5)
+{
+  annotation_ids:
+    work/annotations/comments-5-holden.yml:
+      - "C-debt-paid-sloreader"
+}
+/* Comment-stage claim (M6): sloreader's explicitly evaluative statement is
+   the claim span; the reason-giving passages are carried by <Debt-Paid
+   Argument>, <Fresh-Start-Analogy Argument> and <Exclusion-Testimony
+   Argument>. Contradicts the Desert Objection. */
+
+/* Bridge claims (M7, reconcile-relations): map-level bridging statements,
+   no annotation spans; inserted so claim-to-claim support runs through a
+   truth-apt intermediate instead of an ungroundable direct edge. */
+
+[Desert-Based May-Ask Claim]: Employers may ask about convictions up front because offenders have forfeited the claim to be treated as though their convictions had not happened.
+
+[Character-Relevance Claim]: Employers may take an applicant's criminal record into account as evidence about the applicant's character when hiring.
+
+[No-Post-Sentence-Exclusion Claim]: Employers should not exclude applicants from employment on the ground of convictions whose sentences have been served.
+
+[Crime-Rate Explanation]: Black men's disproportionate incarceration reflects higher rates of offending rather than racially discriminatory enforcement. @(comments-3)
+{
+  annotation_ids:
+    work/annotations/comments-3-nunn.yml:
+      - "C-crime-rate-challenge"
+}
+/* Comment-stage claim (M6): nyalman1's challenge question is the claim span;
+   the reason-giving passages are carried by <Higher-Crime-Rates Argument>.
+   Contradicts the discriminatory-enforcement premise of <Race-Justice
+   Correction>. */
+
+[Both-At-Once Claim]: Racism in the criminal-justice system and crime in the affected communities must be tackled simultaneously rather than weighed against each other. @(comments-3)
+{
+  annotation_ids:
+    work/annotations/comments-3-nunn.yml:
+      - "C-both-at-once"
+}
+/* Comment-stage claim (M6): Matt (comments-3, thread 9) states the synthesis
+   proposal. It contradicts neither pole of the central dispute, so no edge
+   to either pole is groundable and the claim remains, with its argument, a
+   separate component (map-stats: 3 components) — the closest to the spec's
+   single-connected-map aim the corpus supports. Resolved
+   (M7 follow-up): no longer edgeless — supported by <Both-At-Once
+   Argument> (reconstruction both-at-once-argument.argdown, whose conclusion
+   (6) is this claim verbatim — same-statement grounding); the edge was
+   added on the reconstructor's routed request. */
+
+[Public-Safety Objection]: Banning the box would endanger public safety.
+/* Map-level claim (M7 follow-up, option (a) of the reconstructor's routed
+   request): reconstructed from Nunn's rebuttal at article-3-nunn.md:19
+   ("The sky has not fallen and no new crime waves have hit") — the objection
+   is stated only implicitly, so it has no annotation span. Descriptive
+   wording is deliberate: the normative tail (that safety concerns justify
+   keeping the question) is not attributed to any corpus author and is not
+   added. Attacked by <No-Crime-Waves Argument> via [Fears Unfounded]; no
+   corpus author argues the objection explicitly, so it has no supporters
+   (see the map block's island comment). */
 
 /*******************************/
 /***     Argument Gists      ***/
 /*******************************/
 
+<Animus-not-Data Argument>: Because hiring decisions based on criminal records rest on animus rather than on facts about individual applicants, employers should be barred from asking about convictions up front. @(polk) @(comments-4)
+/* Comment tag: potemkin's "biased hiring managers decide" echo (comments-4);
+   collapsed, no new node. */
+{
+  annotation_ids:
+    work/annotations/article-1-polk.yml:
+      - "A-animus-not-data"
+      - "A-deep-rooted-biases"
+      - "A-sf-discriminatory-enforcement"
+    work/annotations/comments-4-stoll.yml:
+      - "A-animus-not-data-potemkin"
+}
+
+<Recidivism-Barrier Argument>: Because employment reduces reoffending and communities are safer when recidivism is reduced, removing the conviction question improves public safety. @(nunn) @(holden) @(comments-2) @(comments-3) @(comments-5)
+/* Comment tags: sdavidc9's second half (comments-2); Richard, DavisZz
+   (comments-3); mike, sloreader (comments-5). Collapsed repetitions. */
+{
+  annotation_ids:
+    work/annotations/article-5-holden.yml:
+      - "A-recidivism-barrier"
+    work/annotations/comments-2-duggan.yml:
+      - "A-recidivism-barrier-scarcity"
+    work/annotations/comments-3-nunn.yml:
+      - "A-rehabilitation-blocked"
+      - "A-richard-recidivism"
+}
+
+<Employment-Barrier Argument>: Because the up-front conviction question is an employment barrier for people with records, removing it increases their employment. @(holden) @(comments-2)
+{
+  annotation_ids:
+    work/annotations/article-5-holden.yml:
+      - "A-recidivism-barrier"
+    work/annotations/comments-2-duggan.yml:
+      - "A-employment-barrier-scarcity"
+}
+
+<No-Crime-Waves Argument>: Because many jurisdictions have banned the box without increases in crime, fears that banning the box endangers public safety are unfounded. @(nunn)
+{
+  annotation_ids:
+    work/annotations/article-3-nunn.yml:
+      - "A-no-crime-waves"
+}
+
+<Race-Justice Correction>: Because the criminal-justice system disproportionately imprisons black men as a result of racially discriminatory enforcement, banning the box is a civil-rights correction of discriminatory exclusion. @(nunn) @(comments-1) @(comments-3)
+/* Comment tags: Stephanie's disproportion data (comments-1); Abby, Ann,
+   LittleEiffel, gardener, Linda Robinson (comments-3). Collapsed repetitions
+   of the discriminatory-enforcement premise. */
+{
+  annotation_ids:
+    work/annotations/article-3-nunn.yml:
+      - "A-race-justice"
+      - "A-exclusion-harms"
+    work/annotations/comments-1-polk.yml:
+      - "A-race-justice-disproportion"
+    work/annotations/comments-3-nunn.yml:
+      - "A-arrest-disparity"
+}
+
+<Wasted-Effort Argument>: Because banning the box defers the discovery of a conviction until after a costly hiring process, the ban wastes employers' time and money. @(duggan)
+{
+  annotation_ids:
+    work/annotations/article-2-duggan.yml:
+      - "A-wasted-effort"
+}
+
+<Legitimate-Risk Argument>: Because some jobs legitimately require excluding applicants with certain convictions, employers must be able to ask about convictions at the start of hiring. @(duggan) @(comments-1) @(comments-5)
+/* Comment tags: Ken R's sensitive jobs (comments-1); Ryan Bingham's
+   slippery-slope scare cases — rapist in a hospital, sex offender in day care
+   (comments-5). Collapsed repetitions. */
+{
+  annotation_ids:
+    work/annotations/article-2-duggan.yml:
+      - "A-legitimate-risk"
+      - "A-second-family-care"
+    work/annotations/comments-1-polk.yml:
+      - "A-legitimate-risk-sensitive-jobs"
+    work/annotations/comments-5-holden.yml:
+      - "A-legitimate-risk-scare-cases"
+}
+
+<Checks-Neutral Argument>: Because employers who check voluntarily hire record-holders at the same rate, banning the box would not change hiring outcomes. @(stoll)
+{
+  annotation_ids:
+    work/annotations/article-4-stoll.yml:
+      - "A-checks-neutral"
+}
+
+<Statistical-Discrimination-Backfire Argument>: Because banning the box leads employers who cannot ask about convictions to substitute group-based guessing for individual record information and so harms the young black and brown men it is meant to help, employers should not be legally barred from asking about convictions on initial job applications. @(stoll) @(comments-3)
+/* Comment tag: Joe's guessing-harms-the-innocent echo (comments-3, thread 1);
+   collapsed, no new node. The harm to the ban's intended beneficiaries
+   (reconstruction (4)) is the intermediate conclusion; the gist states the
+   main conclusion (6), whose wording matches [No Mandated Removal]. */
+{
+  annotation_ids:
+    work/annotations/article-4-stoll.yml:
+      - "A-statistical-backfire"
+    work/annotations/comments-3-nunn.yml:
+      - "A-guessing-screens-innocent"
+}
+
+<Alternative-Remedies Argument>: Because record-accuracy regulation, review of unnecessary occupational bars and employer indemnification address the underlying problems directly, the conviction question should not be banned but these other regulations enacted. @(stoll)
+{
+  annotation_ids:
+    work/annotations/article-4-stoll.yml:
+      - "A-records-accuracy"
+      - "A-alternative-remedies"
+}
+
+<Negligent-Hiring-Liability Argument>: Because negligent-hiring liability, not the application form, drives employers' exclusion of applicants with records, banning the box burdens employers without addressing the real source of the risk. @(sondik)
+{
+  annotation_ids:
+    work/annotations/article-6-sondik.yml:
+      - "A-negligent-hiring"
+      - "A-advocates-downplay"
+}
+
+<Tort-Reform Argument>: Because negligent-hiring liability can be reduced by tort reform, as in Texas, liability concerns should be addressed there rather than by banning the box. @(sondik)
+/* Its support of [Voluntary Asking] is alternative-remedy support: the
+   remedy presupposes that the conviction question remains available (no
+   ban), with liability addressed by tort reform instead. */
+{
+  annotation_ids:
+    work/annotations/article-6-sondik.yml:
+      - "A-tort-reform"
+}
+
+<Voluntariness Argument>: Because a large employer bans the box successfully on its own initiative, banning the box should be each employer's own decision rather than a legal mandate. @(holden)
+{
+  annotation_ids:
+    work/annotations/article-5-holden.yml:
+      - "A-voluntariness"
+}
+
+/* ---- Comment-stage argument nodes (M6, RFC 0001) -----------------------
+   Comment-only arguments: significant new considerations or objections,
+   or direct bearing on a mapped argument; reconstructed with the rest. */
+
+<Recidivism-Screening Argument>: Because released offenders are rearrested at very high rates, employers must be able to ask about convictions up front and weigh them as risk indicators. @(comments-1) @(comments-3)
+/* Shar's BJS 76.6% rearrest figure (comments-1); HGNY's 67.8%/76.6% figures
+   with concessions (comments-3). Reads the same recidivism data as
+   <Recidivism-Barrier Argument> in the opposite direction; both target the
+   application question. Resolved (reconcile-relations, reconstructor's
+   recommendation): no attack edge between the two arguments — their
+   premises are compatible (a conviction may indicate risk AND a job may
+   reduce reoffending); their opposition is carried at claim level, this
+   argument supporting [Voluntary Asking], the contraries of which the
+   barrier route supports through [Mandated Removal]. */
+{
+  annotation_ids:
+    work/annotations/comments-1-polk.yml:
+      - "A-recidivism-screening-bjs"
+    work/annotations/comments-3-nunn.yml:
+      - "A-hgny-recidivism-data"
+}
+
+<Mootness Argument>: Because employers run background checks and consult social media regardless of the application form, banning the box would not change what employers learn about applicants. @(comments-4) @(comments-5)
+/* Frea ("they already do"), James B. Huntington (comments-4); 30047
+   (comments-5). Attacks the employment-gain conclusion of <Employment-Barrier
+   Argument>: if the ban changes nothing, it yields no employment increase.
+   Batch 2 (mapper): the "or when" clause of the gist was trimmed — the
+   sources support only that employers learn the same things regardless of
+   the form, not that they learn them at the same time. */
+{
+  annotation_ids:
+    work/annotations/comments-4-stoll.yml:
+      - "A-mootness-frea"
+      - "A-mootness-background-check"
+    work/annotations/comments-5-holden.yml:
+      - "A-mootness-social-media"
+}
+
+<False-Hope Argument>: Because job offers are rescinded after later background checks even when applicants disclosed truthfully, removing the up-front question does not remove the underlying employment barrier. @(comments-4)
+/* robin's son's story; j's data-access complaint (comments-4). Attacks the
+   same conclusion as <Mootness Argument> by a different route: the barrier
+   outlives the box. */
+{
+  annotation_ids:
+    work/annotations/comments-4-stoll.yml:
+      - "A-false-hope-robin"
+      - "A-false-hope-data-access"
+}
+
+<Lying-Dilemma Argument>: Because the up-front conviction question forces applicants with records to choose between lying and disclosing a disqualifying fact, removing the question lets them compete on their merits instead. @(comments-3)
+/* hankfromthebank's lying dilemma (comments-3, thread 29). New fairness
+   consideration for the mandate, distinct from animus and from the
+   recidivism barrier. */
+{
+  annotation_ids:
+    work/annotations/comments-3-nunn.yml:
+      - "A-lying-dilemma"
+}
+
+<No-Exclusion-Mandate Argument>: Because the up-front conviction question's only function in hiring is to exclude applicants on convictions whose sentences have been served — an exclusion that ought not to occur — employers should be legally barred from asking about convictions on initial job applications. @(comments-3)
+{
+  annotation_ids:
+    work/annotations/comments-3-nunn.yml:
+      - "A-richard-recidivism"
+      - "A-dalton-testimony"
+    work/annotations/comments-4-stoll.yml:
+      - "A-animus-not-data-potemkin"
+    work/annotations/comments-5-holden.yml:
+      - "A-forced-not-consider-frea"
+}
+/* Debt-paid cluster's practical reasoning, reconstructed in
+   arguments/no-exclusion-mandate-argument.argdown (batch 2): Dalton's testimony
+   and "ban the box" call, Richard ("Remove the box"), potemkin (the box hands
+   the decision to bias), Frea ("forced to not consider previous records").
+   Supports [Mandated Removal]; its first premise is [No-Post-Sentence-Exclusion
+   Claim], so the bridge from that claim to the mandate runs through this
+   argument's premises, not through a direct claim edge. Premise (2) (the
+   question's only function is exclusion) is prima facie contested by <Legitimate-Risk
+   Argument> and <Recidivism-Screening Argument>, which attribute legitimate
+   screening functions to the question.
+   Resolved (M7 follow-up): the reconstructor showed the attack edges do not hold:
+   premise (2) is a descriptive "only function" claim, while both contesting arguments conclude permissions, so neither contradicts (2) nor undercuts it as reconstructed; the friction is normative and is carried at claim level, both arguments supporting [Voluntary Asking], the contrary of this argument's conclusion. */
+
+<Biased-Enforcement Reply>: Because arrest and conviction rates themselves reflect biased policing and prosecution rather than true offending rates, crime statistics do not show that black men offend at higher rates. @(comments-3)
+/* Abby, Ann (comments-3, thread 2); LittleEiffel's drug-conviction
+   disproportion (thread 14); gardener's mass-incarceration history reply
+   (thread 11). Rebuttal inside the race clash: attacks [Crime-Rate
+   Explanation] and supports the discriminatory-enforcement premise of
+   <Race-Justice Correction>. */
+{
+  annotation_ids:
+    work/annotations/comments-3-nunn.yml:
+      - "A-biased-arrest-rates"
+      - "A-death-penalty-racism"
+      - "A-mass-incarceration-history"
+      - "A-drug-conviction-disproportion"
+}
+
+<Overbroad-Conviction Reply>: Because many convictions are for minor or overbroad offenses unrelated to job-related risk, a conviction is not a reliable indicator that an applicant endangers the job. @(comments-5) @(comments-3)
+/* James's public-urination reply to the scare cases (comments-5);
+   LittleEiffel's drug-conviction point (comments-3). Attacks the risk
+   premise of <Legitimate-Risk Argument>. */
+{
+  annotation_ids:
+    work/annotations/comments-5-holden.yml:
+      - "A-overbroad-conviction-reply"
+    work/annotations/comments-3-nunn.yml:
+      - "A-drug-conviction-disproportion"
+}
+
+/* ---- Comment-stage argument nodes for claim-side passages (M6 alignment) --
+   Comment passages annotated as arguments but carrying a map *claim* label:
+   the claim stays a single truth-apt sentence; each distinct argument for it
+   gets its own node, repetitions collapsed onto it. */
+
+<Liberty-Anti-Paternalism Argument>: Because the mandate restricts the liberty of employers and applicants to make their own arrangements, banning the box should be each employer's own decision rather than a government mandate. @(comments-3)
+/* AR Clayboy (comments-3, thread 10): liberty and anti-paternalism, distinct
+   from the precedent route of <Voluntariness Argument>. */
+{
+  annotation_ids:
+    work/annotations/comments-3-nunn.yml:
+      - "A-liberty-anti-paternalism"
+}
+
+<Disclosure-Right Argument>: Because no applicant has a right to conceal a criminal history from a prospective employer, an employer is entitled to ask for and receive full disclosure. @(comments-3)
+/* John A. Exnicios (comments-3, thread 10): rights-based route. */
+{
+  annotation_ids:
+    work/annotations/comments-3-nunn.yml:
+      - "A-disclosure-right"
+}
+
+<Safety-Disclosure Argument>: Because some work (e.g. with dangerous chemicals) makes full disclosure of convictions necessary for safety, employers must be able to require it. @(comments-3)
+/* JR (comments-3, thread 1): practical need route, distinct from the
+   rights-based route. */
+{
+  annotation_ids:
+    work/annotations/comments-3-nunn.yml:
+      - "A-employer-duty-disclosure"
+}
+
+<Forfeiture Argument>: Because offenders chose to commit their crimes, they forfeited the claim to be treated as though the conviction had not happened. @(comments-1) @(comments-3)
+/* Todd Fox, Rahul (comments-1); Lynn, Roy Brophy (comments-3). Collapsed
+   choice-based forfeiture repetitions. */
+{
+  annotation_ids:
+    work/annotations/comments-1-polk.yml:
+      - "A-desert-choice"
+    work/annotations/comments-3-nunn.yml:
+      - "A-brophy-desert"
+      - "A-lynn-forfeit"
+}
+
+<Character-Evidence Argument>: Because a criminal record is genuine evidence of an applicant's character, ignoring it in hiring would be to ignore reality. @(comments-3)
+/* "Me" (comments-3, thread 22): records as character evidence, a distinct
+   route from choice-based forfeiture. */
+{
+  annotation_ids:
+    work/annotations/comments-3-nunn.yml:
+      - "A-character-evidence"
+}
+
+<Higher-Crime-Rates Argument>: Because crime statistics and lived experience indicate that black men commit crime at higher rates, their disproportionate incarceration reflects offending rather than discriminatory enforcement. @(comments-3)
+/* Steve Gutterman, Earlonegoodman, Roy Brophy, tjp (comments-3). Collapsed
+   repetitions of the higher-offending-rates route. */
+{
+  annotation_ids:
+    work/annotations/comments-3-nunn.yml:
+      - "A-gutterman-crime-rates"
+      - "A-earlonegoodman-crime-rates"
+      - "A-brophy-crime-stats"
+      - "A-tjp-crime-rates"
+}
+
+<Debt-Paid Argument>: Because a served sentence has paid the offender's debt to society, continued exclusion from employment is further punishment he no longer deserves. @(comments-3) @(comments-5)
+/* Miranda (comments-3); Frea (comments-5). Collapsed direct debt-paid
+   repetitions. */
+{
+  annotation_ids:
+    work/annotations/comments-3-nunn.yml:
+      - "A-miranda-debt-paid"
+    work/annotations/comments-5-holden.yml:
+      - "A-debt-paid-frea"
+}
+
+<Fresh-Start-Analogy Argument>: Because society already gives bankrupt businesses and accident-involved drivers a discharged-debt fresh start, it should give ex-offenders a comparable clean start. @(comments-3) @(comments-5)
+/* DavisZz's insurance analogy (comments-3); mike's bankruptcy analogy
+   (comments-5). Collapsed analogical repetitions. */
+{
+  annotation_ids:
+    work/annotations/comments-3-nunn.yml:
+      - "A-insurance-analogy"
+    work/annotations/comments-5-holden.yml:
+      - "A-debt-paid-bankruptcy"
+}
+
+<Exclusion-Testimony Argument>: Because applicants and their families testify to years of continued exclusion even after sentences were served, continued exclusion is a further punishment the offender no longer deserves. @(comments-3)
+/* Nancy's testimony about her son; Dalton's testimony (comments-3).
+   Collapsed firsthand-experience repetitions. */
+{
+  annotation_ids:
+    work/annotations/comments-3-nunn.yml:
+      - "A-nancy-testimony"
+      - "A-dalton-testimony"
+}
+
 /*******************************/
 /***      Argument Map       ***/
 /*******************************/
+
+[Mandated Removal]
+  <+ <Animus-not-Data Argument>
+  <+ <Recidivism-Barrier Argument>
+    <+ <Employment-Barrier Argument>
+      <- <Mootness Argument>
+      <- <False-Hope Argument>
+    <- <Checks-Neutral Argument>
+  <+ <Race-Justice Correction>
+    <- [Crime-Rate Explanation]
+      <- <Biased-Enforcement Reply>
+      <+ <Higher-Crime-Rates Argument>
+        <- <Biased-Enforcement Reply>
+    <+ <Biased-Enforcement Reply>
+  <- <Statistical-Discrimination-Backfire Argument>
+  <+ <Lying-Dilemma Argument>
+  <+ <No-Exclusion-Mandate Argument>
+/* The anti-side policy arguments (Wasted-Effort, Legitimate-Risk,
+   Negligent-Hiring-Liability, Tort-Reform, Voluntariness via [Voluntariness
+   Claim]) support [Voluntary Asking] (below) rather than attacking this
+   claim; their contradiction with the mandate is carried by the claims'
+   contrary relation. [Debt-Paid Claim] supports [No-Post-Sentence-Exclusion
+   Claim] (block below), not the mandate directly. Resolved (M7
+   consolidation): <No-Crime-Waves Argument>'s support edge was dropped —
+   the reconstruction ends at (4) [Fears Unfounded] (reclassified as an
+   undercutting reply). Resolved (M7 follow-up): the objection is modelled
+   as the claim [Public-Safety Objection] (block below), attacked by this
+   argument via [Fears Unfounded]; the argument stands as a defensive
+   consideration with no supporters of its target on the map (see the
+   island comment there). <Biased-Enforcement Reply> keeps both edges: it
+   attacks [Crime-Rate Explanation] and <Higher-Crime-Rates Argument> and
+   supports this argument via [Discriminatory Enforcement] — one argument,
+   two grounded dialectical roles. [Both-At-Once Claim] is supported by
+   <Both-At-Once Argument> (see its comment). */
+
+[Debt-Paid Claim]
+  <+ <Debt-Paid Argument>
+  <+ <Fresh-Start-Analogy Argument>
+  <+ <Exclusion-Testimony Argument>
+
+[No-Post-Sentence-Exclusion Claim]
+  <+ [Debt-Paid Claim]
+/* The step from "should not exclude on served convictions" to "should be
+   barred from asking up front" goes through <No-Exclusion-Mandate Argument>
+   (node above), whose first premise is this claim and whose conclusion
+   supports [Mandated Removal]. There is deliberately NO direct claim edge
+   [No-Post-Sentence-Exclusion Claim] -> [Mandated Removal]: exclusion and
+   asking are different prohibitions, and the entailment holds only through
+   the argument's bridging premises (2)-(5). */
+
+[Voluntary Asking]
+  <+ <Wasted-Effort Argument>
+  <+ <Legitimate-Risk Argument>
+    <- <Overbroad-Conviction Reply>
+  <+ <Alternative-Remedies Argument>
+  <+ <Negligent-Hiring-Liability Argument>
+  <+ <Tort-Reform Argument>
+  <+ [Voluntariness Claim]
+    <+ <Voluntariness Argument>
+    <+ <Liberty-Anti-Paternalism Argument>
+  <+ [Employer Disclosure Right]
+    <+ <Disclosure-Right Argument>
+    <+ <Safety-Disclosure Argument>
+  <+ [Desert-Based May-Ask Claim]
+    <+ [Desert Objection]
+      <+ <Forfeiture Argument>
+        <- <Debt-Paid Argument>
+      <- [Debt-Paid Claim]
+  <+ [Character-Relevance Claim]
+    <+ <Character-Evidence Argument>
+  <+ <Recidivism-Screening Argument>
+/* [Desert Objection] and <Character-Evidence Argument> support this claim
+   through the bridge claims [Desert-Based May-Ask Claim] and
+   [Character-Relevance Claim]: exclusion and asking are different
+   prohibitions, and desert or relevance alone does not entail that asking
+   must remain legal. The character-evidence route bears on whether
+   employers may ask at all, not on the forfeiture thesis. [Desert
+   Objection] is attacked by [Debt-Paid Claim], which supports
+   [No-Post-Sentence-Exclusion Claim] (its own block above). */
+
+[Both-At-Once Claim]
+  <+ <Both-At-Once Argument>
+
+[Public-Safety Objection]
+  <- <No-Crime-Waves Argument>
+/* Island kept (M7 follow-up decision): no corpus author argues the
+   public-safety objection explicitly, so it has no supporter argument, and
+   the reconstructor could not ground an honest edge from it to [Mandated
+   Removal] or [Voluntary Asking] (its normative upshot is never stated in
+   the corpus). The cluster therefore stands as Nunn's defensive rebuttal of
+   an implicit objection: the argument, [Fears Unfounded] and the objection.
+   With the Both-At-Once edge above, the map now has 3 components rather
+   than the single connected map the spec aims at; the islands are accepted
+   because connecting it otherwise would require ungrounded edges — the
+   reconstructor explicitly declined the objection-to-mandate edge, and
+   modelling hypothetical supporters would fabricate positions no corpus
+   author takes. If a later reading finds an explicit proponent of the
+   objection, a supporter argument node and edges into the central dispute
+   should be added then. */

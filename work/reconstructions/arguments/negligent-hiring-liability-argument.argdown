@@ -1,0 +1,34 @@
+/*
+  Logical reconstruction: <Negligent-Hiring-Liability Argument>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  First premise-conclusion structure (batch 2, M4; no formalization yet).
+  Source: article-6-sondik (S-negligent-hiring-liability,
+  S-downplay-risk; spans A-negligent-hiring, A-advocates-downplay).
+  Notes:
+  - (4) is an intermediate conclusion (the diagnosis), not a premise:
+    Sondik's text asserts it implicitly via the stated reason (2) and the
+    legal test (3).
+  - The A-advocates-downplay span (advocates "overestimate the risk";
+    "Easy for them to say!") is a rebuttal of the liability-dismissal
+    objection; it supports (3)'s evidential weight but does no
+    independent inferential work here, so it is folded into (3)'s
+    warrant rather than made a premise.
+  - Implicit normative bridge (7): Sondik never states "an ineffective,
+    burdensome mandate should not be enacted"; the step from (6) to the
+    map claim is the reconstruction's.
+*/
+
+<Negligent-Hiring-Liability Argument> {implicit_premises: [5, 7]}
+
+(1) Banning the box is burdensome, particularly for small and medium-sized firms lacking human resources staff.
+(2) Many businesses cite the risk of negligent-hiring litigation as the reason they won't consider hiring ex-offenders in the first place.
+(3) Negligent-hiring liability turns on whether the behavior of an ex-offender employee who harms a third party was foreseeable — so the only certainty is that the employee's criminal record will be plaintiff's Exhibit 1. // the record stays decisive in litigation regardless of the application form
+-- {"from": [2, 3], "scheme": "Diagnosis (common cause): the stated reason and the legal test both point to liability, not the form"} --
+(4) [Liability Drives Exclusion]: Negligent-hiring liability, not the application form, drives employers' exclusion of applicants with records.
+(5) If negligent-hiring liability, not the application form, drives employers' exclusion of applicants with records, then banning the box does not address the real source of the risk. // implicit: the ban only removes the question from the form
+-- {"from": [1, 4, 5], "scheme": "Conjunction of the burden finding and the diagnosis result"} --
+(6) [Ineffective Burden]: Banning the box burdens employers — particularly small and medium-sized firms without HR staff — without addressing the real source of the risk.
+(7) A measure that burdens employers without addressing the real source of the risk it is meant to address should not be enacted; employers may ask about an applicant's criminal convictions up front, without any legal ban on the question. // implicit normative bridge
+-- {"from": [6, 7], "scheme": "Normative subsumption"} --
+(8) [Voluntary Asking]: Employers may ask about an applicant's criminal convictions up front, without any legal ban on the question.
+  +> [Voluntary Asking]

@@ -1,0 +1,65 @@
+---
+source: corpus/comments-1-polk.md
+---
+- kind: section
+  id: S-document-header
+  title: Document header (context)
+  summary: "The h1 heading naming the article these comments respond to. Context only; the substantive sections begin with Thread 1."
+  regex: '^# Comments on "San Francisco Gives All'
+- kind: section
+  id: S-thread-1-factual-challenge
+  title: Thread 1 — factual challenge to the article
+  summary: "Vox contests the 70-million/1-in-3 figure and distinguishes arrest from conviction, Stephanie answers with WSJ/NYT data and the disproportion of drug convictions, and Michael F counters with 'hire them yourself'. Objection, rebuttal and counter-objection on the article's factual basis."
+  regex: '^## Thread 1: Vox'
+  children:
+    - kind: argument
+      id: A-race-justice-disproportion
+      regex: 'The fact remains that the majority of applicants.*?abstract restriction on liberty\.'
+      labels: [Race-Justice Correction]
+    - kind: claim
+      id: C-voluntariness-do-it-yourself
+      regex: 'Stephanie, you hire them, you rent them an apartment\..*?you have no skin in the game\.'
+      labels: [Voluntariness Claim]
+- kind: section
+  id: S-threads-2-3-reaction-and-scope
+  title: Threads 2–3 — rhetorical dismissal and scope question
+  summary: "Ryan Bingham dismisses the article rhetorically, and HGNY with Concerned Citizen skirmish over the felony/misdemeanor scope of the box. Reaction plus a scope question rather than developed argumentation."
+  regex: '^## Thread 2: Ryan Bingham'
+- kind: section
+  id: S-threads-4-6-desert
+  title: Threads 4–6 — desert objection
+  summary: "Todd Fox (with a hiring-failure anecdote) and Rahul object from desert: crime and addiction are choices, so offenders forfeited their claim to a clean first impression; FSMLives! adds a reaction in between. Objection from personal responsibility."
+  regex: '^## Thread 4: Todd Fox'
+  children:
+    - kind: argument
+      id: A-desert-choice
+      regex: 'Becoming a felon is a choice\..*?using an addictive drug\.'
+      labels: [Forfeiture Argument]
+    - kind: claim
+      id: C-desert-forfeit
+      regex: 'If you don.t want the stigma of the convicted felon, don.t do the crime\.'
+      labels: [Desert Objection]
+- kind: section
+  id: S-thread-7-second-chances
+  title: Thread 7 — second chances vs. victim risk
+  summary: "Nancy Smith denounces heartless stereotypes and cites the costs of exclusion to society, against GT's anecdotal claim that disqualifying records are rare and Shar's caretaker-theft anecdote with its informed-risk framing. A clash over whether record-holders deserve second chances or pose risks."
+  regex: '^## Thread 7: GT'
+- kind: section
+  id: S-threads-8-10-mixed
+  title: Threads 8–10 — concealment, due process, firsthand failures
+  summary: "David Chowes gives pragmatic advice on what to disclose, rmt notes the irony of at-will employment against due-process concerns, and Lawrence reports firsthand hiring failures. Mixed material: advice, a procedural point and testimony."
+  regex: '^## Thread 8: David Chowes'
+- kind: section
+  id: S-threads-11-12-risk-and-data
+  title: Threads 11–12 — sensitive jobs and rearrest data
+  summary: "Ken R objects that sensitive jobs (working with children, the elderly, finances) legitimately require checks, and Shar argues from BJS rearrest data that high recidivism justifies screening and risk-taking on the record. Risk- and data-based objections to the article."
+  regex: '^## Thread 11: Ken R'
+  children:
+    - kind: argument
+      id: A-legitimate-risk-sensitive-jobs
+      regex: 'Felons working at your healthcare center.*?to be blindsided\.'
+      labels: [Legitimate-Risk Argument]
+    - kind: argument
+      id: A-recidivism-screening-bjs
+      regex: 'The national recidivism rate is 76\.6%\..*?wide open to victimization\.'
+      labels: [Recidivism-Screening Argument]

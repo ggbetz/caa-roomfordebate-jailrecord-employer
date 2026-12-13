@@ -1,0 +1,23 @@
+/*
+  Logical reconstruction: <Employment-Barrier Argument>.
+  Owned by: reconstructor. Included from main.argdown; gist NOT yet defined in map.argdown.
+  First premise-conclusion structure (pilot, M4; no formalization yet).
+  Source: article-5-holden (S-recidivism-barrier).
+  Created by splitting <Recidivism-Barrier Argument> after its intermediate
+  conclusion [Employment increase from removing the question]
+  (argdown-reconstruction.md [RECON-GROUNDING-RELATIONS], grounding option 3):
+  the map edge <Checks-Neutral Argument> -> <Recidivism-Barrier Argument>
+  attacks this statement, so it must be a premise of the second part.
+  MAP CHANGE REQUESTED (mapper): add node <Employment-Barrier Argument> with
+  gist "Because the up-front conviction question is an employment barrier for
+  people with records, removing it increases their employment", plus edge
+  <Employment-Barrier Argument> +> <Recidivism-Barrier Argument>.
+*/
+
+<Employment-Barrier Argument> {implicit_premises: [2, 3]}
+
+(1) Being asked about convictions on initial job applications and screened out on that basis is an employment barrier that makes it difficult for people with criminal records to get meaningful employment. // the text states the collateral-consequences barrier generally; the conviction question as one such barrier is implicit but attributable
+(2) Removing an employment barrier increases employment among the people it excludes. // implicit means-end premise
+(3) [Question Removal Removes Barrier]: Removing the up-front conviction question removes the employment barrier of being asked about convictions on initial job applications and screened out on that basis. // implicit barrier-dependence assumption (made explicit for grounding, M8: the barrier consists in the up-front question and the screening it triggers, so removing the question eliminates it — attacked by <Mootness Argument> and <False-Hope Argument>, whose information persists at the background-check stage)
+-- {"from": [1, 2, 3], "scheme": "Means-end"} --
+(4) [Employment increase from removing the question]: Removing the up-front conviction question increases employment among people with criminal records.

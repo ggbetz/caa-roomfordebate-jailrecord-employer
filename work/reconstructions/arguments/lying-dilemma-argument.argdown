@@ -1,0 +1,42 @@
+/*
+  Logical reconstruction: <Lying-Dilemma Argument>.
+  Owned by: reconstructor. Gist defined in map.argdown.
+  First premise-conclusion structure (create mode; no formalization yet).
+  Source: comments-3-nunn (A-lying-dilemma, line 575); hankfromthebank,
+  thread 29.
+  Notes / uncertainties:
+  - The entire source is one rhetorical question. Premise (1) and the horn
+    readings (2), (3) are systematized presuppositions of that question, not
+    stated claims; (5) is its unstated normative bridge (the trap is unjust).
+    Systematic reconstruction over exegetical exactness.
+  - Premise (2) is exegetically uncertain: hankfromthebank never says truthful
+    disclosure disqualifies — only that the prison time needs "cover".
+  - Premise (6) (least sure) is a means claim that ignores later disclosure
+    routes: background checks and social media can surface the record even
+    after the question is banned (cf. <Mootness Argument>, <False-Hope
+    Argument>); the dilemma may resurface at the check stage, where lying is
+    still possible and disqualification still follows.
+  - Dialectical function (check-dialectical-function): the argument's natural
+    conclusion is intermediate ("removing the question lets applicants
+    compete on their merits instead", here (4)). Intermediate-conclusion fix
+    applied: (5) bridges to what applicants are owed, (6) states the mandate
+    as the means, so (7) reaches [Mandated Removal] and grounds the map edge
+    by the declared chain.
+  - New claim node [Forced-Choice Claim] is coined here (premise side of
+    the second inference). M6 decision (record): it is NOT registered as a
+    map node — it would be edgeless, since nothing else engages it;
+    revisit if a later argument takes it up.
+*/
+
+<Lying-Dilemma Argument> {implicit_premises: [2, 5, 6]}
+
+(1) The up-front conviction question forces an applicant with a criminal record to choose between lying about the record and disclosing it truthfully. // hankfromthebank: "so what lie does an ex-con put down on his employment application to cover for the time in prison and should he not be hired because he lied?" (dilemma implicit in the rhetorical question)
+(2) Disclosing the record truthfully is disclosing a fact that will disqualify him. // implicit: the prison time is exactly what needs "cover" — the truth is what costs him the job
+(3) Lying about it is a wrongdoing for which he should not be hired. // hankfromthebank: "should he not be hired because he lied?"
+-- {"from": [1, 2, 3], "scheme": "Dilemma: under the question, every answer costs the applicant either his honesty or his chance"} --
+(4) [Forced-Choice Claim]: As long as employers ask the up-front conviction question, applicants with records are not competing for the job on their merits: each answer costs them either their honesty or their chance.
+(5) Applicants with records should be able to compete on their merits instead of being forced to choose between lying and self-disqualification. // implicit normative bridge: the presupposition behind the rhetorical question — the forced choice is unfair
+(6) Legally barring the up-front conviction question removes the forced choice: with no question there is nothing to lie about or disclose. // implicit means claim
+-- {"from": [4, 5, 6], "scheme": "Practical syllogism (intermediate-conclusion fix): mandate the measure that secures the merit competition applicants are owed"} --
+(7) [Mandated Removal]: Employers should be legally barred from asking about an applicant's criminal convictions on initial job applications ("ban the box").
+  +> [Mandated Removal]

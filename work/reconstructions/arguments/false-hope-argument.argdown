@@ -1,0 +1,61 @@
+/*
+  Logical reconstruction: <False-Hope Argument>.
+  Owned by: reconstructor. To be included from main.argdown; gist defined in
+  map.argdown.
+  First premise-conclusion structure (create mode; no formalization yet).
+  Source: comments-4-stoll.md (A-false-hope-robin, line 21; A-false-hope-data-access,
+  line 27).
+  Merge call: kept separate from <Mootness Argument>. The two converge on the
+  same final conclusion [No employment gain] and attack the same target, but by
+  genuinely distinct routes: the mootness voices argue that employers gather the
+  record themselves regardless of the application form (a behavioural
+  generalisation); robin and j testify that offers are rescinded after later
+  checks even when applicants disclosed truthfully (the check stage decides).
+  Different premises, different intermediate conclusions ([Form-Independent
+  Record Knowledge] vs [Barrier Outlives the Box]); only the final bridge (5)
+  and conclusion (6) are shared. map.argdown already records them as two nodes
+  ("by a different route"), and merging would fold two disjoint evidence bases
+  (comments-4 thread 2 vs comments-4 threads 3-4 and comments-5 thread 1) into
+  one argument.
+  Notes / uncertainties:
+  - robin's evidence is a single case (her son); the generalisation to (3)
+    leans on j's "This is happening more and more".
+  - Internal tension in (3): robin's son's current deli job was obtained by
+    lying on the application, figuring no check would be run — in check-free
+    hiring the up-front question can be decisive. The reconstruction follows
+    the voices' diagnostic focus (the check stage), not the deli case.
+  - Least-sure premise: (3), the generalisation; see both points above.
+  - Restructured (M8, alignment): the original draft ran on to [No employment
+    gain] via a modus tollens; alignment-validate showed the argument-level
+    attack edge must be grounded from the argument's own conclusion, and the
+    honest carrier is (4), the gist conclusion — contrary to the target's
+    now-explicit barrier-dependence premise (3) [Question Removal Removes
+    Barrier] (undermine-to-attack, repair move 2). The further
+    no-employment-gain corollary is carried by <Checks-Neutral Argument>
+    ([No employment gain] already grounds the claim edge against [Employment
+    increase from removing the question]); the dropped bridge ((5) removing the
+    question raises hiring only if it reduces record-based screening-out) is
+    preserved in this note.
+  - The attack on the target is carried by (4) [Barrier Outlives the Box],
+    contrary to the target's premise (3), not to its conclusion (see grounding
+    comment).
+*/
+
+<False-Hope Argument>
+
+(1) Applicants with convictions are often offered employment and then have the offer rescinded after a background check, even when they disclosed their convictions truthfully when asked. // robin: "can be offered employment, only to have it rescinded upon background check- even if they have been truthful"; her son: three written offers, then disclosure and check, then rescission "with no appeal"; j: "This is happening more and more"
+(2) The rescinded offer screens the applicant out of the job because of the criminal record, not because of the answer given about convictions. // loosely stated by robin: "even if they have been truthful, and even if the job has no relationship to the crime"
+-- {"from": [1, 2], "scheme": "Generalisation from recurring testimony: exclusion that recurs at the check stage regardless of truthful disclosure shows the check stage decides"} --
+(3) Applicants with criminal records are generally screened out of employment because of their criminal records at the background-check stage, whatever they answer about their convictions. // implicit generalisation; least-sure (see notes)
+-- {"from": [3], "scheme": "Counterfactual persistence: screening that occurs at the check stage whatever the answer would occur without the up-front question"} --
+(4) [Barrier Outlives the Box]: Removing the up-front conviction question would not reduce how much applicants with criminal records are screened out of employment because of their criminal records — the underlying employment barrier would outlive the box. // gist conclusion, strengthened to the "no reduction" the contrary relation needs; robin: "Ban the box often gives false hope"
+
+/* Grounds the map edge <Employment-Barrier Argument> <- <False-Hope
+   Argument> (undermine-to-attack, repair move 2): the target's
+   barrier-dependence assumption was made explicit as premise (3)
+   [Question Removal Removes Barrier] in employment-barrier-argument.argdown
+   (M8); (4) here is contrary to it — if the screening-out because of the
+   criminal record persists at the check stage whatever the answer, removing
+   the question does not remove that barrier. */
+[Barrier Outlives the Box]
+  -> [Question Removal Removes Barrier]

@@ -1,0 +1,30 @@
+/*
+  Logical reconstruction: <Exclusion-Testimony Argument>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  First premise-conclusion structure (no formalization yet).
+  Source: comments-3-nunn (spans A-nancy-testimony, A-dalton-testimony).
+  Note: testimony-based argument resting on two firsthand accounts (collapsed
+  repetitions per mapper decision). The general conclusion (6) is drawn
+  inductively from the testimony; the inductive step is premise (3), marked
+  implicit because neither speaker states a generalization, they only report
+  their own cases. Nancy's own normative remark — "if you make amends (by
+  serving time), you should be able to play on an even playing field" — is the
+  bridge to the desert wording; it is split into the punishment reading (4)
+  and the desert principle (5). Premise (3) is the one I am least sure of:
+  two testimonies are thin support for a general claim, and Dalton's case is
+  arguably stronger evidence than Nancy's (clean record since 2009).
+*/
+
+<Exclusion-Testimony Argument> {implicit_premises: [3, 6]}
+
+(1) Nancy testifies that her son served time in prison and then found himself unable to find a job because of his record, which had a devastating effect on his life: he worked in the underground economy, relapsed, and was found dead of an overdose; she draws the lesson that "if you make amends (by serving time), you should be able to play on an even playing field."
+(2) Dalton testifies that, having been an upstanding citizen since 2009 with no arrests and steady, valued employment once obtained, he was still denied further positions due to his criminal background and was unemployed for almost three years, unable to provide for his family.
+(3) Firsthand testimonies of continued exclusion from employment years after the sentence was served are representative: such exclusion is not confined to isolated cases but is the ordinary lot of those who have served their sentences. // implicit inductive step; neither speaker states a generalization
+-- {"from": [1, 2, 3], "scheme": "Inductive generalization from testimony"} --
+(4) Applicants who have served their sentences are in fact subject to continued exclusion from employment. // implicit; the shared upshot of the two testimonies, reading Nancy's denied "even playing field" as continued exclusion
+-- {"from": [4], "scheme": "Conceptual bridge: exclusion as further punishment"} --
+(5) Continued exclusion from employment after the sentence has been served is a further punishment of the offender. // implicit bridge from Nancy's normative remark: serving time is the making of amends, so treating the record as a standing bar afterwards punishes anew rather than merely withholding an advantage
+(6) A punishment the offender no longer deserves is one he has already made amends for by serving his sentence. // implicit normative principle; the debt-paid idea behind Nancy's "make amends ... even playing field"
+-- {"from": [5, 6], "scheme": "Normative subsumption"} --
+(7) [Debt-Paid Claim]: Once a sentence has been served, continued exclusion from employment is a further punishment the offender no longer deserves.
+  +> [Debt-Paid Claim]

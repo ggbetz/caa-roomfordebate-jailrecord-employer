@@ -1,0 +1,65 @@
+/*
+  Logical reconstruction: <Legitimate-Risk Argument>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  First premise-conclusion structure (pilot, M4). M5 validity revision: the direct
+  practical inference (1),(2),(3)→(4) was invalid — "employers need a way" does not
+  yield the deontic "must be able". Restructured serially: (1) yields a legitimate
+  need via the implicit risk-information bridge (2); the need yields "must be able
+  to ask" via the implicit need-ability bridge (4), which folds the old means-claim
+  (former (3): asking on the initial application is how employers obtain the record
+  at the start). Old (2)'s "may have" hedge is dropped (systematic reading; the
+  hedge is Duggan's caution, not the argument's load-bearing claim) and her explicit
+  "should be allowed to get that important information" is retained where it does
+  work, in the conclusion chain (7), not as a premise.
+  Uncertain generalization (flagged, unchanged): Duggan's evidence is anecdotal and
+  industry-specific (NFIB members in home health care and janitorial services); the
+  leap from "not every business can take the risk" to "some jobs legitimately require
+  excluding applicants with certain convictions" is hers.
+  The "second family" consideration (A-second-family-care) remains folded as
+  motivation into (1); it does no independent inferential work.
+  Source: article-2-duggan (S-wasted-effort-and-legitimate-risk, S-conclusion-information-at-beginning; spans A-legitimate-risk, A-second-family-care).
+*/
+
+<Legitimate-Risk Argument> {implicit_premises: [2, 4, 6]}
+
+(1) [Felony-Record Risk Untakeable]: Not every business can take a risk employing someone with a felony record: many small businesses provide home health care workers or janitorial staff, and for them their reputation is everything and the actions of one worker could mean the end of the business.
+{
+  formula: "(and felony_risk_intolerable smallbiz_fragile)"
+  declarations:
+    "(declare-const felony_risk_intolerable Bool)": "not every business can take the risk of employing someone with a felony record"
+    "(declare-const smallbiz_fragile Bool)": "for many small businesses (home health care, janitorial services) reputation is everything and the actions of one worker could mean the end of the business"
+}
+(2) [Risk-Information Bridge]: A business that cannot take the risk of employing someone with a felony record has a legitimate need to find out about an applicant's criminal record before it hires — at the beginning of the hiring process. // implicit means–end bridge: whoever must avoid a risk needs the information that lets them avoid it, before acting
+{
+  formula: "(=> felony_risk_intolerable legitimate_need_early_info)"
+  declarations:
+    "(declare-const legitimate_need_early_info Bool)": "small-business owners have a legitimate need to find out about an applicant's criminal record at the beginning of the hiring process"
+}
+-- {"from": [1, 2], "scheme": "Practical inference (means–end): avoiding an intolerable risk requires the information that discriminates the risky cases, before the risk is taken"} --
+(3) [Legitimate Need]: Small-business owners — for instance in home health care and janitorial services — have a legitimate need to find out about an applicant's criminal record sooner rather than later, at the beginning of the hiring process.
+{
+  formula: "legitimate_need_early_info"
+}
+(4) [Need-Ability Bridge]: If employers legitimately need information about an applicant's criminal record at the beginning of the hiring process, they must be able to obtain it there — and asking about convictions on initial job applications is how they obtain it there. // implicit normative bridge: a legitimate need for something at a time yields the ability to use the available means of getting it then; folds the old means-claim that the up-front question is the way to get the information at the start (plausibility flag: background checks also reveal records, but typically later in the process and at a cost, so at the beginning of hiring the question is the way)
+{
+  formula: "(=> legitimate_need_early_info must_be_able_to_ask)"
+  declarations:
+    "(declare-const must_be_able_to_ask Bool)": "employers must be able to ask about convictions at the start of hiring"
+}
+-- {"from": [3, 4], "scheme": "Practical inference (means–end): a legitimate need for information at the start yields the ability to use the means that provides it — asking"} --
+(5) [Must be able to ask]: Employers must be able to ask about convictions at the start of hiring.
+{
+  formula: "must_be_able_to_ask"
+}
+(6) If employers must be able to ask about convictions at the start of hiring, then employers may ask about an applicant's criminal convictions up front, without any legal ban on the question. // implicit normative bridge: "must be able" excludes a legal bar on the initial application
+{
+  formula: "(=> must_be_able_to_ask voluntary_asking)"
+  declarations:
+    "(declare-const voluntary_asking Bool)": "employers may ask about an applicant's criminal convictions up front, without any legal ban on the question"
+}
+-- {"from": [5, 6], "scheme": "Normative subsumption"} --
+(7) [Voluntary Asking]: Employers may ask about an applicant's criminal convictions up front, without any legal ban on the question.
+{
+  formula: "voluntary_asking"
+}
+  +> [Voluntary Asking]

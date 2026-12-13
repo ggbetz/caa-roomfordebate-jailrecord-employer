@@ -1,0 +1,36 @@
+/*
+  Logical reconstruction: <Fresh-Start-Analogy Argument>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  First premise-conclusion structure (create mode; no formalization yet).
+  Source: comments-3-nunn (A-insurance-analogy, lines 549-553: DavisZz);
+  comments-5-holden (A-debt-paid-bankruptcy, lines 37-43: mike).
+  Notes / uncertainties:
+  - Analogical route. The analogy's strength is the argument's weak point:
+    disanalogy objections are available (crimes are wrongs against others, not
+    mere misfortunes like bankruptcy or an accident; bankruptcy involves an
+    asset distribution creditors accept, a sentence a public one), so premise
+    (3) is the premise most open to attack. The authors never argue for the
+    relevant similarity; mike's "Why not to people?" is a rhetorical question.
+  - Premise (3) is the implicit analogical bridge; premise (5) is the implicit
+    step from [Clean Start] to the desert claim. (5) is close to restating the
+    conclusion — kept as the prescribed small bridging step; a fuller
+    reconstruction would split it into "denies the fresh start" plus a
+    normative principle connecting denial of a deserved fresh start to
+    undeserved punishment.
+  - DavisZz also adds independent rehabilitative and consequentialist points
+    ("blocking them from employment permanently will clearly not work",
+    pushing people "outside the system"); these are not part of the analogy and
+    are left out of this reconstruction.
+*/
+
+<Fresh-Start-Analogy Argument> {implicit_premises: [3, 5]}
+
+(1) Society already gives discharged bankrupt businesses a fresh start: bankruptcy laws are based on the idea of giving them a second chance and a clean start. // mike
+(2) Society already gives drivers after an accident a fresh start: a car accident does not permanently impact their insurance rates or their ability to own and operate a car. // DavisZz
+(3) Ex-offenders who have served their sentences are relevantly similar to discharged bankrupt businesses and drivers after an accident in the respect that matters for post-failure exclusion, so society should treat them alike and give ex-offenders the same fresh start it already gives the others. // implicit analogical bridge; asserted by the rhetorical question, never argued
+-- {"from": [1, 2, 3], "scheme": "Argument from analogy"} --
+(4) [Clean Start]: Society should give ex-offenders who have served their sentences a fresh start in employment, as it already does for discharged bankrupt businesses and drivers after an accident.
+(5) Continued exclusion from employment after the served sentence denies ex-offenders that fresh start and is a further punishment the offender no longer deserves. // implicit bridging step from [Clean Start] to the desert claim
+-- {"from": [4, 5], "scheme": "Normative consequence: denying a deserved fresh start is further undeserved punishment"} --
+(6) [Debt-Paid Claim]: Once a sentence has been served, continued exclusion from employment is a further punishment the offender no longer deserves.
+  +> [Debt-Paid Claim]
