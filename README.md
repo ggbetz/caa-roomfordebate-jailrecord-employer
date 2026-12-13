@@ -14,6 +14,9 @@
 
 ## About this repository
 
+> [!NOTE]
+> A rerun with the decision-model screens is in progress. Results and Discussion below describe the first run, which is no longer in `work/`: see release [`showcase-1`](https://github.com/ggbetz/caa-roomfordebate-jailrecord-employer/tree/showcase-1).
+
 A systematic comprehensive argumentation analysis (CAA) of **"Should a Jail Record Be an Employer's First Impression?"**, a *New York Times* [Room for Debate](https://www.nytimes.com/roomfordebate/2016/04/13/should-a-jail-record-be-an-employers-first-impression) exchange of 13 April 2016 on "ban the box" laws, including the reader comments. Built with the [argunauts-starter template](https://github.com/debatelab/argunauts-starter).
 
 > [!TIP]
