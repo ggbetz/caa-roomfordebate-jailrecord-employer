@@ -1,0 +1,47 @@
+# Showcase metadata (RFC 0015 §3).
+title: Should a Jail Record Be an Employer's First Impression? (NYT Room for Debate, 2016)
+summary: >-
+  Systematic CAA of a New York Times Room for Debate exchange on "ban the box"
+  laws: six articles and 101 reader comments. Unattended run with
+  GLM-5.3-Flash, without decision-model screens. The debate is part of the
+  source data of the Argument Reasoning Comprehension (ARC) task.
+topics: [law, criminal justice, employment, discrimination, public policy]
+language: en
+authors: [{ name: Gregor Betz, role: principal }]
+# License of the analysis in the bundle (annotations, maps, reconstructions,
+# verdicts). Not the corpus: quoted spans stay under their authors' copyright.
+license: CC-BY-4.0
+corpus:
+  article-1-polk.md:
+    citation: 'Zoë Polk. "San Francisco Gives All a Fair Chance at Jobs, Housing". The New York Times, Room for Debate, 13 April 2016.'
+    url: https://www.nytimes.com/roomfordebate/2016/04/13/should-a-jail-record-be-an-employers-first-impression/san-francisco-gives-all-a-fair-chance-at-jobs-housing
+  article-2-duggan.md:
+    citation: 'Juanita Duggan. "Ban the Box Ignores Employers'' Legitimate Concerns". The New York Times, Room for Debate, 13 April 2016.'
+    url: https://www.nytimes.com/roomfordebate/2016/04/13/should-a-jail-record-be-an-employers-first-impression/ban-the-box-ignores-employers-legitimate-concerns
+  article-3-nunn.md:
+    citation: 'Dorsey Nunn. "Ban the Box Keeps Families and Communities Together". The New York Times, Room for Debate, 13 April 2016.'
+    url: https://www.nytimes.com/roomfordebate/2016/04/13/should-a-jail-record-be-an-employers-first-impression/ban-the-box-keeps-families-and-communities-together
+  article-4-stoll.md:
+    citation: 'Michael A. Stoll. "Ban the Box Could Unintentionally Hurt Job Seekers". The New York Times, Room for Debate, 13 April 2016.'
+    url: https://www.nytimes.com/roomfordebate/2016/04/13/should-a-jail-record-be-an-employers-first-impression/ban-the-box-could-unintentionally-hurt-job-seekers
+  article-5-holden.md:
+    citation: 'Mark Holden. "Employers Should Decide on Their Own to Ban the Box". The New York Times, Room for Debate, 13 April 2016.'
+    url: https://www.nytimes.com/roomfordebate/2016/04/13/should-a-jail-record-be-an-employers-first-impression/employers-should-decide-on-their-own-to-ban-the-box
+  article-6-sondik.md:
+    citation: 'Kenneth I. Sondik. "Ban the Box Leaves Employers Liable for Negligent-Hiring Lawsuits". The New York Times, Room for Debate, 13 April 2016.'
+    url: https://www.nytimes.com/roomfordebate/2016/04/13/should-a-jail-record-be-an-employers-first-impression/ban-the-box-leaves-employers-liable-for-negligent-hiring-lawsuits
+  comments-1-polk.md:
+    citation: 'Reader comments on Zoë Polk, "San Francisco Gives All a Fair Chance at Jobs, Housing". The New York Times, Room for Debate, April 2016.'
+    url: https://www.nytimes.com/roomfordebate/2016/04/13/should-a-jail-record-be-an-employers-first-impression/san-francisco-gives-all-a-fair-chance-at-jobs-housing
+  comments-2-duggan.md:
+    citation: 'Reader comments on Juanita Duggan, "Ban the Box Ignores Employers'' Legitimate Concerns". The New York Times, Room for Debate, April 2016.'
+    url: https://www.nytimes.com/roomfordebate/2016/04/13/should-a-jail-record-be-an-employers-first-impression/ban-the-box-ignores-employers-legitimate-concerns
+  comments-3-nunn.md:
+    citation: 'Reader comments on Dorsey Nunn, "Ban the Box Keeps Families and Communities Together". The New York Times, Room for Debate, April–May 2016.'
+    url: https://www.nytimes.com/roomfordebate/2016/04/13/should-a-jail-record-be-an-employers-first-impression/ban-the-box-keeps-families-and-communities-together
+  comments-4-stoll.md:
+    citation: 'Reader comments on Michael A. Stoll, "Ban the Box Could Unintentionally Hurt Job Seekers". The New York Times, Room for Debate, April 2016.'
+    url: https://www.nytimes.com/roomfordebate/2016/04/13/should-a-jail-record-be-an-employers-first-impression/ban-the-box-could-unintentionally-hurt-job-seekers
+  comments-5-holden.md:
+    citation: 'Reader comments on Mark Holden, "Employers Should Decide on Their Own to Ban the Box". The New York Times, Room for Debate, April–May 2016.'
+    url: https://www.nytimes.com/roomfordebate/2016/04/13/should-a-jail-record-be-an-employers-first-impression/employers-should-decide-on-their-own-to-ban-the-box

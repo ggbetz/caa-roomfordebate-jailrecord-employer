@@ -8,6 +8,7 @@
 [![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
 [![Open in GitHub Codespaces](https://img.shields.io/badge/open%20in-Codespaces-24292f?logo=github)](https://codespaces.new/ggbetz/caa-roomfordebate-jailrecord-employer)
 [![Built with argunauts-starter](https://img.shields.io/badge/built%20with-argunauts--starter-6f42c1)](https://github.com/debatelab/argunauts-starter)
+[![View in argunauts-atlas](https://img.shields.io/badge/view_in-argunauts--atlas-3e8eaf)](https://debatelab.github.io/argunauts-atlas/caa/ggbetz-caa-roomfordebate-jailrecord-employer-showcase-1/)
 
 </div>
 
@@ -108,7 +109,7 @@ The analysis is published as the agents left it. Known errors, found by reading 
 - **Test.** Making `[Remove the Box]` a premise of `<Uniform Mandatory vs Voluntary>` as well, in a copy of the map, puts the 15 arguments on both sides, as expected of common ground.
 - **Not caught by the workflow.** All 13 validators pass, and the agents' own review declared the spec met. The checks test relations one by one; none asks whether the map as a whole places the authors on the right side.
 
-"Bears on" here means following support and attack relations through the compiled map. This is a structural reading, not a logical one: attacking a reason for a claim does not support its negation.
+"Bears on" here means following support and attack relations through the compiled map, as [`map-structure.mjs`](docs/comparison/map-structure.mjs) does. This is a structural reading, not a logical one: attacking a reason for a claim does not support its negation.
 
 By contrast, the map's low connectivity is not in itself a defect. The six articles hardly address each other and many comments stand alone, so most arguments meet only in the central claims.
 
